@@ -1,0 +1,29 @@
+# 每天从 openprice.club 同步一次价格快照，生成 README.md、data/ 和 docs/（GitHub Pages 网页），有变化就提交。
+# 也可以在 Actions 页面手动点 “Run workflow”。
+name: 每日同步价格
+
+on:
+  schedule:
+    - cron: '20 1 * * *' # 北京时间 9:20
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/build.mjs
+      - name: 提交
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "每日同步价格 $(TZ=Asia/Shanghai date +%F)"
+          git push

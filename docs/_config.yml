@@ -1,0 +1,10 @@
+title: AI 订阅比价 · 卡网最低价与中转站倍率
+description: ChatGPT Plus、Claude、Gemini、Grok 等 AI 订阅在各家卡网的最低价（代充、成品号、卡密、车位）和 API 中转站倍率，每日同步自 OpenPrice（openprice.club）。
+lang: zh-CN
+markdown: kramdown
+kramdown:
+  input: GFM
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
