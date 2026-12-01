@@ -39,7 +39,8 @@ if (!Array.isArray(relay.families) || !relay.families.length) throw new Error('r
 
 const yuan = n => (n == null ? '—' : `¥${n >= 100 ? Math.round(n) : Number(n).toFixed(2).replace(/\.00$/, '').replace(/(\.\d)0$/, '$1')}`);
 const ratio = n => (n == null ? '—' : `${n}x`);
-const updated = new Date(plans.updatedAt).toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai', hour12: false }).replace(/\//g, '-').slice(0, 16);
+// 用 sv-SE 格式拿到补零的 “YYYY-MM-DD HH:mm”（zh-CN 的月、日不补零，截取会切坏）
+const updated = new Date(plans.updatedAt).toLocaleString('sv-SE', { timeZone: 'Asia/Shanghai', hour12: false }).slice(0, 16);
 const ranked = [...plans.plans].filter(p => p.lowest != null).sort((a, b) => b.inStockShops - a.inStockShops);
 
 const planTable = rows => [
