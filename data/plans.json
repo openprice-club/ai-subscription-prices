@@ -3,48 +3,48 @@
   "url": "https://openprice.club/open-data",
   "license": "CC BY 4.0（署名：OpenPrice，openprice.club）",
   "currency": "CNY",
-  "updatedAt": "2026-12-01T17:27:08.155Z",
-  "shops": 1756,
-  "offers": 49907,
+  "updatedAt": "2026-12-02T22:25:14.510Z",
+  "shops": 1766,
+  "offers": 51770,
   "plans": [
     {
       "id": "api-gateway",
       "name": "中转站",
       "page": "https://openprice.club/subscriptions/api-gateway",
       "lowest": 7.7,
-      "inStockShops": 861,
-      "inStockOffers": 5073,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 866,
+      "inStockOffers": 5152,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 9,
-          "shops": 30
+          "shops": 38
         },
         "topup": {
           "label": "代充",
           "lowest": 9.9,
-          "shops": 289
+          "shops": 290
         },
         "cdk": {
           "label": "卡密",
           "lowest": 7.7,
-          "shops": 213
+          "shops": 215
         },
         "seat": {
           "label": "车位 / 拼车",
-          "lowest": 10,
-          "shops": 24
+          "lowest": 9,
+          "shops": 26
         },
         "invite": {
           "label": "邀请码",
           "lowest": 10,
-          "shops": 21
+          "shops": 24
         },
         "warranty": {
           "label": "长质保",
           "lowest": 19,
-          "shops": 76
+          "shops": 75
         }
       }
     },
@@ -53,19 +53,19 @@
       "name": "Apple ID",
       "page": "https://openprice.club/subscriptions/apple-id",
       "lowest": 1.5,
-      "inStockShops": 37,
-      "inStockOffers": 165,
-      "updatedAt": "2026-12-01T17:15:59.241Z",
+      "inStockShops": 30,
+      "inStockOffers": 148,
+      "updatedAt": "2026-12-02T22:25:06.885Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 2,
-          "shops": 24
+          "shops": 14
         },
         "seat": {
           "label": "车位 / 拼车",
           "lowest": 1.9,
-          "shops": 3
+          "shops": 2
         }
       }
     },
@@ -74,19 +74,19 @@
       "name": "Canva",
       "page": "https://openprice.club/subscriptions/canva",
       "lowest": 54.06,
-      "inStockShops": 24,
-      "inStockOffers": 24,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 25,
+      "inStockOffers": 25,
+      "updatedAt": "2026-12-02T22:24:38.351Z",
       "byDelivery": {
         "topup": {
           "label": "代充",
           "lowest": 54.06,
-          "shops": 14
+          "shops": 15
         },
         "warranty": {
           "label": "长质保",
           "lowest": 54.06,
-          "shops": 14
+          "shops": 15
         }
       }
     },
@@ -97,7 +97,7 @@
       "lowest": 26.4,
       "inStockShops": 78,
       "inStockOffers": 153,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "updatedAt": "2026-12-02T22:24:45.899Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
@@ -107,7 +107,7 @@
         "topup": {
           "label": "代充",
           "lowest": 140,
-          "shops": 30
+          "shops": 31
         },
         "seat": {
           "label": "车位 / 拼车",
@@ -126,14 +126,14 @@
       "name": "Claude Free",
       "page": "https://openprice.club/subscriptions/claude-free",
       "lowest": 0.9,
-      "inStockShops": 144,
-      "inStockOffers": 315,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 145,
+      "inStockOffers": 321,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 0.9,
-          "shops": 144
+          "shops": 145
         }
       }
     },
@@ -142,24 +142,24 @@
       "name": "Claude Max 20x",
       "page": "https://openprice.club/subscriptions/claude-max-20x",
       "lowest": 1050,
-      "inStockShops": 220,
-      "inStockOffers": 506,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 219,
+      "inStockOffers": 517,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 1050,
-          "shops": 86
+          "shops": 84
         },
         "topup": {
           "label": "代充",
-          "lowest": 1499,
-          "shops": 173
+          "lowest": 1509,
+          "shops": 171
         },
         "cdk": {
           "label": "卡密",
           "lowest": 1658.8,
-          "shops": 4
+          "shops": 5
         },
         "warranty": {
           "label": "长质保",
@@ -174,13 +174,13 @@
       "page": "https://openprice.club/subscriptions/claude-max-5x",
       "lowest": 490,
       "inStockShops": 282,
-      "inStockOffers": 618,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockOffers": 630,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 490,
-          "shops": 75
+          "shops": 76
         },
         "topup": {
           "label": "代充",
@@ -189,8 +189,8 @@
         },
         "cdk": {
           "label": "卡密",
-          "lowest": 780,
-          "shops": 23
+          "lowest": 766,
+          "shops": 25
         },
         "seat": {
           "label": "车位 / 拼车",
@@ -208,35 +208,35 @@
       "id": "claude-pro",
       "name": "Claude Pro",
       "page": "https://openprice.club/subscriptions/claude-pro",
-      "lowest": 139.85,
-      "inStockShops": 219,
-      "inStockOffers": 460,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "lowest": 139.2,
+      "inStockShops": 221,
+      "inStockOffers": 468,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
-          "lowest": 179.4,
-          "shops": 134
+          "lowest": 173.88,
+          "shops": 126
         },
         "topup": {
           "label": "代充",
-          "lowest": 139.85,
-          "shops": 99
+          "lowest": 139.2,
+          "shops": 100
         },
         "cdk": {
           "label": "卡密",
           "lowest": 140,
-          "shops": 36
+          "shops": 37
         },
         "seat": {
           "label": "车位 / 拼车",
           "lowest": 339,
-          "shops": 1
+          "shops": 4
         },
         "warranty": {
           "label": "长质保",
-          "lowest": 139.85,
-          "shops": 125
+          "lowest": 150,
+          "shops": 127
         }
       }
     },
@@ -245,14 +245,14 @@
       "name": "Claude Team",
       "page": "https://openprice.club/subscriptions/claude-team",
       "lowest": 1230,
-      "inStockShops": 9,
-      "inStockOffers": 18,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 8,
+      "inStockOffers": 17,
+      "updatedAt": "2026-12-02T01:47:52.480Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
-          "lowest": 1590,
-          "shops": 2
+          "lowest": 1999,
+          "shops": 1
         },
         "seat": {
           "label": "车位 / 拼车",
@@ -268,7 +268,7 @@
       "lowest": 1,
       "inStockShops": 7,
       "inStockOffers": 10,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "updatedAt": "2026-12-02T18:53:53.023Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
@@ -287,19 +287,19 @@
       "name": "Cursor",
       "page": "https://openprice.club/subscriptions/cursor",
       "lowest": 25,
-      "inStockShops": 102,
-      "inStockOffers": 255,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 101,
+      "inStockOffers": 262,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 25,
-          "shops": 63
+          "shops": 62
         },
         "topup": {
           "label": "代充",
           "lowest": 65,
-          "shops": 16
+          "shops": 17
         },
         "cdk": {
           "label": "卡密",
@@ -309,7 +309,7 @@
         "warranty": {
           "label": "长质保",
           "lowest": 68,
-          "shops": 65
+          "shops": 64
         }
       }
     },
@@ -318,9 +318,9 @@
       "name": "DeepSeek",
       "page": "https://openprice.club/subscriptions/deepseek",
       "lowest": 1.98,
-      "inStockShops": 28,
-      "inStockOffers": 57,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 29,
+      "inStockOffers": 58,
+      "updatedAt": "2026-12-02T18:55:30.285Z",
       "byDelivery": {}
     },
     {
@@ -328,29 +328,29 @@
       "name": "Gemini",
       "page": "https://openprice.club/subscriptions/gemini",
       "lowest": 3.9,
-      "inStockShops": 230,
-      "inStockOffers": 396,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 236,
+      "inStockOffers": 427,
+      "updatedAt": "2026-12-02T22:24:38.351Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 3.9,
-          "shops": 75
+          "shops": 82
         },
         "topup": {
           "label": "代充",
-          "lowest": 125,
-          "shops": 15
+          "lowest": 11.25,
+          "shops": 18
         },
         "cdk": {
           "label": "卡密",
           "lowest": 6.5,
-          "shops": 14
+          "shops": 19
         },
         "seat": {
           "label": "车位 / 拼车",
           "lowest": 150,
-          "shops": 7
+          "shops": 12
         },
         "warranty": {
           "label": "长质保",
@@ -364,9 +364,9 @@
       "name": "Gemini Plus",
       "page": "https://openprice.club/subscriptions/gemini-plus",
       "lowest": 1.5,
-      "inStockShops": 152,
-      "inStockOffers": 210,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 107,
+      "inStockOffers": 130,
+      "updatedAt": "2026-12-02T22:24:12.141Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
@@ -381,17 +381,17 @@
         "cdk": {
           "label": "卡密",
           "lowest": 1.5,
-          "shops": 114
+          "shops": 47
         },
         "seat": {
           "label": "车位 / 拼车",
           "lowest": 38.5,
-          "shops": 3
+          "shops": 4
         },
         "warranty": {
           "label": "长质保",
           "lowest": 42,
-          "shops": 6
+          "shops": 5
         }
       }
     },
@@ -400,34 +400,34 @@
       "name": "Gemini Pro",
       "page": "https://openprice.club/subscriptions/gemini-pro",
       "lowest": 18,
-      "inStockShops": 374,
-      "inStockOffers": 921,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 384,
+      "inStockOffers": 1012,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 18,
-          "shops": 67
+          "shops": 74
         },
         "topup": {
           "label": "代充",
           "lowest": 25,
-          "shops": 78
+          "shops": 87
         },
         "cdk": {
           "label": "卡密",
           "lowest": 20,
-          "shops": 3
+          "shops": 4
         },
         "seat": {
           "label": "车位 / 拼车",
           "lowest": 20,
-          "shops": 29
+          "shops": 33
         },
         "warranty": {
           "label": "长质保",
-          "lowest": 44.8,
-          "shops": 86
+          "lowest": 99,
+          "shops": 84
         }
       }
     },
@@ -436,33 +436,33 @@
       "name": "Gemini Ultra 20x",
       "page": "https://openprice.club/subscriptions/gemini-ultra-20x",
       "lowest": 125,
-      "inStockShops": 363,
-      "inStockOffers": 951,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 365,
+      "inStockOffers": 1002,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
-          "lowest": 530,
-          "shops": 120
+          "lowest": 475,
+          "shops": 124
         },
         "topup": {
           "label": "代充",
           "lowest": 188.99,
-          "shops": 184
+          "shops": 192
         },
         "cdk": {
           "label": "卡密",
-          "lowest": 540,
+          "lowest": 475,
           "shops": 48
         },
         "seat": {
           "label": "车位 / 拼车",
           "lowest": 169,
-          "shops": 153
+          "shops": 154
         },
         "warranty": {
           "label": "长质保",
-          "lowest": 169.99,
+          "lowest": 178,
           "shops": 292
         }
       }
@@ -472,34 +472,34 @@
       "name": "Gemini Ultra 5x",
       "page": "https://openprice.club/subscriptions/gemini-ultra-5x",
       "lowest": 100,
-      "inStockShops": 389,
-      "inStockOffers": 924,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 388,
+      "inStockOffers": 959,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 100,
-          "shops": 133
+          "shops": 135
         },
         "topup": {
           "label": "代充",
           "lowest": 115,
-          "shops": 255
+          "shops": 256
         },
         "cdk": {
           "label": "卡密",
           "lowest": 350,
-          "shops": 28
+          "shops": 26
         },
         "seat": {
           "label": "车位 / 拼车",
-          "lowest": 145,
-          "shops": 124
+          "lowest": 147,
+          "shops": 121
         },
         "warranty": {
           "label": "长质保",
           "lowest": 125,
-          "shops": 312
+          "shops": 306
         }
       }
     },
@@ -508,18 +508,18 @@
       "name": "Gmail",
       "page": "https://openprice.club/subscriptions/gmail",
       "lowest": 0.02,
-      "inStockShops": 478,
-      "inStockOffers": 2078,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 521,
+      "inStockOffers": 2133,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 0.2,
-          "shops": 345
+          "shops": 363
         },
         "topup": {
           "label": "代充",
-          "lowest": 42.98,
+          "lowest": 48.35,
           "shops": 1
         },
         "cdk": {
@@ -544,33 +544,33 @@
       "name": "ChatGPT",
       "page": "https://openprice.club/subscriptions/gpt",
       "lowest": 8.8,
-      "inStockShops": 343,
-      "inStockOffers": 1248,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 342,
+      "inStockOffers": 1270,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
-          "lowest": 9.14,
-          "shops": 60
+          "lowest": 9.99,
+          "shops": 58
         },
         "topup": {
           "label": "代充",
           "lowest": 9.91,
-          "shops": 140
+          "shops": 144
         },
         "cdk": {
           "label": "卡密",
           "lowest": 10,
-          "shops": 71
+          "shops": 74
         },
         "seat": {
           "label": "车位 / 拼车",
           "lowest": 14.9,
-          "shops": 10
+          "shops": 11
         },
         "warranty": {
           "label": "长质保",
-          "lowest": 59,
+          "lowest": 69,
           "shops": 115
         }
       }
@@ -579,15 +579,15 @@
       "id": "gpt-free",
       "name": "ChatGPT Free",
       "page": "https://openprice.club/subscriptions/gpt-free",
-      "lowest": 0.02,
-      "inStockShops": 319,
-      "inStockOffers": 1318,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "lowest": 0.03,
+      "inStockShops": 322,
+      "inStockOffers": 1339,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
-          "lowest": 0.02,
-          "shops": 276
+          "lowest": 0.03,
+          "shops": 277
         },
         "topup": {
           "label": "代充",
@@ -602,7 +602,7 @@
         "seat": {
           "label": "车位 / 拼车",
           "lowest": 1.73,
-          "shops": 53
+          "shops": 54
         },
         "warranty": {
           "label": "长质保",
@@ -616,9 +616,9 @@
       "name": "ChatGPT Go",
       "page": "https://openprice.club/subscriptions/gpt-go",
       "lowest": 18.75,
-      "inStockShops": 391,
-      "inStockOffers": 766,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 393,
+      "inStockOffers": 803,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
@@ -628,12 +628,12 @@
         "topup": {
           "label": "代充",
           "lowest": 26,
-          "shops": 271
+          "shops": 272
         },
         "cdk": {
           "label": "卡密",
           "lowest": 27.5,
-          "shops": 152
+          "shops": 155
         },
         "warranty": {
           "label": "长质保",
@@ -646,20 +646,20 @@
       "id": "gpt-plus",
       "name": "ChatGPT Plus",
       "page": "https://openprice.club/subscriptions/gpt-plus",
-      "lowest": 11.8,
-      "inStockShops": 1178,
-      "inStockOffers": 9327,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "lowest": 11.88,
+      "inStockShops": 1187,
+      "inStockOffers": 9715,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
-          "lowest": 11.8,
-          "shops": 553
+          "lowest": 11.88,
+          "shops": 560
         },
         "topup": {
           "label": "代充",
           "lowest": 39,
-          "shops": 892
+          "shops": 902
         },
         "cdk": {
           "label": "卡密",
@@ -673,8 +673,8 @@
         },
         "warranty": {
           "label": "长质保",
-          "lowest": 15.92,
-          "shops": 892
+          "lowest": 15.91,
+          "shops": 898
         }
       }
     },
@@ -683,24 +683,24 @@
       "name": "ChatGPT Pro",
       "page": "https://openprice.club/subscriptions/gpt-pro",
       "lowest": 331.5,
-      "inStockShops": 198,
-      "inStockOffers": 490,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 200,
+      "inStockOffers": 504,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 331.5,
-          "shops": 12
+          "shops": 11
         },
         "topup": {
           "label": "代充",
           "lowest": 615,
-          "shops": 93
+          "shops": 96
         },
         "cdk": {
           "label": "卡密",
           "lowest": 610,
-          "shops": 116
+          "shops": 120
         },
         "seat": {
           "label": "车位 / 拼车",
@@ -710,7 +710,7 @@
         "warranty": {
           "label": "长质保",
           "lowest": 439.19,
-          "shops": 103
+          "shops": 105
         }
       }
     },
@@ -719,14 +719,14 @@
       "name": "ChatGPT Pro 100",
       "page": "https://openprice.club/subscriptions/gpt-pro-100",
       "lowest": 369,
-      "inStockShops": 884,
-      "inStockOffers": 3245,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 899,
+      "inStockOffers": 3446,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 369,
-          "shops": 72
+          "shops": 76
         },
         "topup": {
           "label": "代充",
@@ -736,12 +736,12 @@
         "cdk": {
           "label": "卡密",
           "lowest": 590,
-          "shops": 212
+          "shops": 240
         },
         "warranty": {
           "label": "长质保",
           "lowest": 426.8,
-          "shops": 590
+          "shops": 618
         }
       }
     },
@@ -750,14 +750,14 @@
       "name": "ChatGPT Pro 200",
       "page": "https://openprice.club/subscriptions/gpt-pro-200",
       "lowest": 594,
-      "inStockShops": 907,
-      "inStockOffers": 3200,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 908,
+      "inStockOffers": 3325,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 600,
-          "shops": 84
+          "shops": 83
         },
         "topup": {
           "label": "代充",
@@ -767,7 +767,7 @@
         "cdk": {
           "label": "卡密",
           "lowest": 610,
-          "shops": 256
+          "shops": 260
         },
         "seat": {
           "label": "车位 / 拼车",
@@ -777,7 +777,7 @@
         "warranty": {
           "label": "长质保",
           "lowest": 594,
-          "shops": 575
+          "shops": 576
         }
       }
     },
@@ -785,25 +785,25 @@
       "id": "gpt-pro-500",
       "name": "ChatGPT Pro 500",
       "page": "https://openprice.club/subscriptions/gpt-pro-500",
-      "lowest": 1242,
-      "inStockShops": 406,
-      "inStockOffers": 1199,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "lowest": 1500,
+      "inStockShops": 401,
+      "inStockOffers": 1246,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
-          "lowest": 1242,
-          "shops": 40
+          "lowest": 1500,
+          "shops": 32
         },
         "topup": {
           "label": "代充",
-          "lowest": 2900,
-          "shops": 294
+          "lowest": 2930,
+          "shops": 292
         },
         "cdk": {
           "label": "卡密",
           "lowest": 2900,
-          "shops": 95
+          "shops": 99
         },
         "seat": {
           "label": "车位 / 拼车",
@@ -813,7 +813,7 @@
         "warranty": {
           "label": "长质保",
           "lowest": 1900,
-          "shops": 276
+          "shops": 272
         }
       }
     },
@@ -821,35 +821,35 @@
       "id": "gpt-team",
       "name": "ChatGPT Team",
       "page": "https://openprice.club/subscriptions/gpt-team",
-      "lowest": 7.5,
-      "inStockShops": 360,
-      "inStockOffers": 1355,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "lowest": 11.29,
+      "inStockShops": 391,
+      "inStockOffers": 1469,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
-          "lowest": 8.8,
-          "shops": 74
+          "lowest": 11.29,
+          "shops": 85
         },
         "topup": {
           "label": "代充",
-          "lowest": 130,
-          "shops": 6
+          "lowest": 71.5,
+          "shops": 7
         },
         "cdk": {
           "label": "卡密",
-          "lowest": 95,
+          "lowest": 69,
           "shops": 23
         },
         "seat": {
           "label": "车位 / 拼车",
-          "lowest": 7.5,
-          "shops": 242
+          "lowest": 13,
+          "shops": 258
         },
         "warranty": {
           "label": "长质保",
-          "lowest": 44,
-          "shops": 173
+          "lowest": 48,
+          "shops": 174
         }
       }
     },
@@ -857,15 +857,15 @@
       "id": "gpt-team-5x",
       "name": "ChatGPT Team 5x",
       "page": "https://openprice.club/subscriptions/gpt-team-5x",
-      "lowest": 33,
-      "inStockShops": 73,
-      "inStockOffers": 145,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "lowest": 14,
+      "inStockShops": 129,
+      "inStockOffers": 279,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
-          "lowest": 33,
-          "shops": 41
+          "lowest": 14,
+          "shops": 109
         },
         "seat": {
           "label": "车位 / 拼车",
@@ -884,9 +884,9 @@
       "name": "Grok",
       "page": "https://openprice.club/subscriptions/grok",
       "lowest": 0.02,
-      "inStockShops": 33,
-      "inStockOffers": 50,
-      "updatedAt": "2026-12-01T17:26:21.501Z",
+      "inStockShops": 31,
+      "inStockOffers": 48,
+      "updatedAt": "2026-12-02T22:23:45.532Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
@@ -915,14 +915,14 @@
       "name": "Grok Free",
       "page": "https://openprice.club/subscriptions/grok-free",
       "lowest": 0.02,
-      "inStockShops": 95,
-      "inStockOffers": 130,
-      "updatedAt": "2026-12-01T17:26:21.501Z",
+      "inStockShops": 97,
+      "inStockOffers": 134,
+      "updatedAt": "2026-12-02T22:25:02.347Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 0.02,
-          "shops": 93
+          "shops": 95
         }
       }
     },
@@ -931,29 +931,29 @@
       "name": "Grok Plus",
       "page": "https://openprice.club/subscriptions/grok-plus",
       "lowest": 50,
-      "inStockShops": 285,
-      "inStockOffers": 568,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 283,
+      "inStockOffers": 574,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
-          "lowest": 70,
-          "shops": 25
+          "lowest": 71.5,
+          "shops": 24
         },
         "topup": {
           "label": "代充",
-          "lowest": 52,
-          "shops": 152
+          "lowest": 54,
+          "shops": 150
         },
         "cdk": {
           "label": "卡密",
           "lowest": 50,
-          "shops": 95
+          "shops": 94
         },
         "warranty": {
           "label": "长质保",
           "lowest": 50,
-          "shops": 155
+          "shops": 156
         }
       }
     },
@@ -962,34 +962,34 @@
       "name": "Grok Premium",
       "page": "https://openprice.club/subscriptions/grok-premium",
       "lowest": 93.09,
-      "inStockShops": 240,
-      "inStockOffers": 419,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 233,
+      "inStockOffers": 409,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 149.04,
-          "shops": 13
+          "shops": 12
         },
         "topup": {
           "label": "代充",
           "lowest": 128,
-          "shops": 97
+          "shops": 92
         },
         "cdk": {
           "label": "卡密",
-          "lowest": 100,
-          "shops": 90
+          "lowest": 145,
+          "shops": 85
         },
         "seat": {
           "label": "车位 / 拼车",
-          "lowest": 86,
+          "lowest": 89.76,
           "shops": 12
         },
         "warranty": {
           "label": "长质保",
           "lowest": 138,
-          "shops": 103
+          "shops": 97
         }
       }
     },
@@ -997,30 +997,30 @@
       "id": "grok-super",
       "name": "Grok Super",
       "page": "https://openprice.club/subscriptions/grok-super",
-      "lowest": 412.5,
-      "inStockShops": 190,
-      "inStockOffers": 324,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "lowest": 418,
+      "inStockShops": 191,
+      "inStockOffers": 328,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 450,
-          "shops": 14
+          "shops": 12
         },
         "topup": {
           "label": "代充",
           "lowest": 418,
-          "shops": 103
+          "shops": 104
         },
         "cdk": {
           "label": "卡密",
-          "lowest": 412.5,
-          "shops": 68
+          "lowest": 660,
+          "shops": 67
         },
         "warranty": {
           "label": "长质保",
           "lowest": 418,
-          "shops": 101
+          "shops": 102
         }
       }
     },
@@ -1029,29 +1029,29 @@
       "name": "Grok Ultra",
       "page": "https://openprice.club/subscriptions/grok-ultra",
       "lowest": 513,
-      "inStockShops": 215,
-      "inStockOffers": 415,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 217,
+      "inStockOffers": 396,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 513,
-          "shops": 49
+          "shops": 48
         },
         "topup": {
           "label": "代充",
           "lowest": 780,
-          "shops": 107
+          "shops": 109
         },
         "cdk": {
           "label": "卡密",
-          "lowest": 792,
+          "lowest": 1270,
           "shops": 38
         },
         "warranty": {
           "label": "长质保",
           "lowest": 610,
-          "shops": 101
+          "shops": 103
         }
       }
     },
@@ -1061,17 +1061,17 @@
       "page": "https://openprice.club/subscriptions/icloud",
       "lowest": 0.02,
       "inStockShops": 223,
-      "inStockOffers": 591,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockOffers": 598,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 0.02,
-          "shops": 100
+          "shops": 101
         },
         "topup": {
           "label": "代充",
-          "lowest": 47.98,
+          "lowest": 53.98,
           "shops": 1
         },
         "cdk": {
@@ -1098,7 +1098,7 @@
       "lowest": 3,
       "inStockShops": 6,
       "inStockOffers": 14,
-      "updatedAt": "2026-12-01T17:23:48.200Z",
+      "updatedAt": "2026-12-02T01:48:22.245Z",
       "byDelivery": {}
     },
     {
@@ -1106,14 +1106,14 @@
       "name": "Kiro",
       "page": "https://openprice.club/subscriptions/kiro",
       "lowest": 70,
-      "inStockShops": 67,
+      "inStockShops": 68,
       "inStockOffers": 148,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "updatedAt": "2026-12-02T22:24:22.520Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 70,
-          "shops": 44
+          "shops": 43
         },
         "cdk": {
           "label": "卡密",
@@ -1127,14 +1127,14 @@
       "name": "Kling 可灵",
       "page": "https://openprice.club/subscriptions/kling",
       "lowest": 42.77,
-      "inStockShops": 43,
-      "inStockOffers": 43,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 45,
+      "inStockOffers": 45,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 42.77,
-          "shops": 29
+          "shops": 30
         }
       }
     },
@@ -1142,19 +1142,19 @@
       "id": "kyc",
       "name": "KYC",
       "page": "https://openprice.club/subscriptions/kyc",
-      "lowest": 55,
-      "inStockShops": 229,
-      "inStockOffers": 1098,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "lowest": 57.3,
+      "inStockShops": 215,
+      "inStockOffers": 1076,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 72,
-          "shops": 143
+          "shops": 148
         },
         "topup": {
           "label": "代充",
-          "lowest": 150,
+          "lowest": 159,
           "shops": 18
         },
         "cdk": {
@@ -1165,7 +1165,7 @@
         "warranty": {
           "label": "长质保",
           "lowest": 240,
-          "shops": 44
+          "shops": 42
         }
       }
     },
@@ -1176,7 +1176,7 @@
       "lowest": 80,
       "inStockShops": 3,
       "inStockOffers": 3,
-      "updatedAt": "2026-12-01T15:38:50.681Z",
+      "updatedAt": "2026-12-02T22:23:48.276Z",
       "byDelivery": {
         "topup": {
           "label": "代充",
@@ -1196,8 +1196,8 @@
       "page": "https://openprice.club/subscriptions/minimax",
       "lowest": 40,
       "inStockShops": 5,
-      "inStockOffers": 19,
-      "updatedAt": "2026-12-01T17:11:34.840Z",
+      "inStockOffers": 18,
+      "updatedAt": "2026-12-02T18:56:21.630Z",
       "byDelivery": {}
     },
     {
@@ -1205,14 +1205,14 @@
       "name": "Muse",
       "page": "https://openprice.club/subscriptions/muse",
       "lowest": 0.02,
-      "inStockShops": 318,
-      "inStockOffers": 1150,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 322,
+      "inStockOffers": 1227,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 0.2,
-          "shops": 290
+          "shops": 292
         },
         "topup": {
           "label": "代充",
@@ -1222,17 +1222,17 @@
         "cdk": {
           "label": "卡密",
           "lowest": 2.63,
-          "shops": 44
+          "shops": 45
         },
         "seat": {
           "label": "车位 / 拼车",
           "lowest": 0.02,
-          "shops": 4
+          "shops": 5
         },
         "invite": {
           "label": "邀请码",
           "lowest": 0.02,
-          "shops": 23
+          "shops": 26
         },
         "warranty": {
           "label": "长质保",
@@ -1246,14 +1246,14 @@
       "name": "Netflix",
       "page": "https://openprice.club/subscriptions/netflix",
       "lowest": 46.93,
-      "inStockShops": 5,
-      "inStockOffers": 20,
-      "updatedAt": "2026-12-01T15:40:49.099Z",
+      "inStockShops": 4,
+      "inStockOffers": 17,
+      "updatedAt": "2026-12-02T22:25:06.885Z",
       "byDelivery": {
         "seat": {
           "label": "车位 / 拼车",
           "lowest": 30,
-          "shops": 4
+          "shops": 3
         }
       }
     },
@@ -1263,8 +1263,8 @@
       "page": "https://openprice.club/subscriptions/notion",
       "lowest": 5.28,
       "inStockShops": 100,
-      "inStockOffers": 135,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockOffers": 136,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "topup": {
           "label": "代充",
@@ -1287,30 +1287,30 @@
       "id": "outlook",
       "name": "Outlook",
       "page": "https://openprice.club/subscriptions/outlook",
-      "lowest": 0.02,
-      "inStockShops": 334,
-      "inStockOffers": 1542,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "lowest": 0.03,
+      "inStockShops": 337,
+      "inStockOffers": 1566,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 0.05,
-          "shops": 171
+          "shops": 172
         },
         "topup": {
           "label": "代充",
-          "lowest": 13.16,
+          "lowest": 16.86,
           "shops": 1
         },
         "cdk": {
           "label": "卡密",
           "lowest": 0.55,
-          "shops": 7
+          "shops": 6
         },
         "seat": {
           "label": "车位 / 拼车",
           "lowest": 20,
-          "shops": 8
+          "shops": 6
         },
         "warranty": {
           "label": "长质保",
@@ -1326,7 +1326,7 @@
       "lowest": 8,
       "inStockShops": 4,
       "inStockOffers": 4,
-      "updatedAt": "2026-12-01T17:20:35.402Z",
+      "updatedAt": "2026-12-02T22:23:49.822Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
@@ -1345,9 +1345,9 @@
       "name": "Perplexity",
       "page": "https://openprice.club/subscriptions/perplexity",
       "lowest": 13.2,
-      "inStockShops": 29,
-      "inStockOffers": 31,
-      "updatedAt": "2026-12-01T17:25:19.003Z",
+      "inStockShops": 30,
+      "inStockOffers": 32,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {}
     },
     {
@@ -1355,24 +1355,24 @@
       "name": "接码",
       "page": "https://openprice.club/subscriptions/phone-verification",
       "lowest": 0.015,
-      "inStockShops": 756,
-      "inStockOffers": 6659,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 766,
+      "inStockOffers": 6595,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 0.015,
-          "shops": 688
+          "shops": 700
         },
         "topup": {
           "label": "代充",
           "lowest": 4.5,
-          "shops": 75
+          "shops": 76
         },
         "cdk": {
           "label": "卡密",
           "lowest": 0.45,
-          "shops": 168
+          "shops": 169
         },
         "seat": {
           "label": "车位 / 拼车",
@@ -1382,7 +1382,7 @@
         "warranty": {
           "label": "长质保",
           "lowest": 36.9,
-          "shops": 128
+          "shops": 134
         }
       }
     },
@@ -1393,11 +1393,11 @@
       "lowest": 180,
       "inStockShops": 36,
       "inStockOffers": 53,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "updatedAt": "2026-12-02T22:23:50.647Z",
       "byDelivery": {
         "cdk": {
           "label": "卡密",
-          "lowest": 619.5,
+          "lowest": 620,
           "shops": 14
         }
       }
@@ -1407,14 +1407,19 @@
       "name": "Seedance / 即梦",
       "page": "https://openprice.club/subscriptions/seedance",
       "lowest": 53.77,
-      "inStockShops": 70,
-      "inStockOffers": 279,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 68,
+      "inStockOffers": 292,
+      "updatedAt": "2026-12-02T22:23:36.875Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 53.77,
-          "shops": 52
+          "shops": 51
+        },
+        "topup": {
+          "label": "代充",
+          "lowest": 69.3,
+          "shops": 1
         },
         "warranty": {
           "label": "长质保",
@@ -1430,7 +1435,7 @@
       "lowest": 30,
       "inStockShops": 1,
       "inStockOffers": 1,
-      "updatedAt": "2026-12-01T15:40:23.515Z",
+      "updatedAt": "2026-12-02T22:24:45.899Z",
       "byDelivery": {
         "invite": {
           "label": "邀请码",
@@ -1444,14 +1449,14 @@
       "name": "Suno",
       "page": "https://openprice.club/subscriptions/suno",
       "lowest": 58,
-      "inStockShops": 20,
-      "inStockOffers": 27,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 21,
+      "inStockOffers": 29,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
-          "lowest": 185,
-          "shops": 1
+          "lowest": 110.7,
+          "shops": 2
         },
         "topup": {
           "label": "代充",
@@ -1477,7 +1482,7 @@
       "lowest": 396,
       "inStockShops": 6,
       "inStockOffers": 6,
-      "updatedAt": "2026-12-01T17:25:19.003Z",
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "topup": {
           "label": "代充",
@@ -1500,20 +1505,20 @@
       "id": "telegram",
       "name": "Telegram",
       "page": "https://openprice.club/subscriptions/telegram",
-      "lowest": 0.18,
-      "inStockShops": 38,
-      "inStockOffers": 98,
-      "updatedAt": "2026-12-01T17:26:21.501Z",
+      "lowest": 3.66,
+      "inStockShops": 32,
+      "inStockOffers": 220,
+      "updatedAt": "2026-12-02T22:25:06.885Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 4,
-          "shops": 10
+          "shops": 11
         },
         "topup": {
           "label": "代充",
           "lowest": 6.1,
-          "shops": 6
+          "shops": 7
         },
         "cdk": {
           "label": "卡密",
@@ -1526,15 +1531,15 @@
       "id": "tiktok",
       "name": "TikTok",
       "page": "https://openprice.club/subscriptions/tiktok",
-      "lowest": 1.38,
-      "inStockShops": 74,
-      "inStockOffers": 178,
-      "updatedAt": "2026-12-01T17:26:21.501Z",
+      "lowest": 0.0545,
+      "inStockShops": 77,
+      "inStockOffers": 375,
+      "updatedAt": "2026-12-02T22:25:06.885Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 3.25,
-          "shops": 44
+          "shops": 47
         }
       }
     },
@@ -1543,14 +1548,14 @@
       "name": "虚拟卡",
       "page": "https://openprice.club/subscriptions/vcc",
       "lowest": 9,
-      "inStockShops": 81,
-      "inStockOffers": 247,
-      "updatedAt": "2026-12-01T17:27:08.155Z",
+      "inStockShops": 82,
+      "inStockOffers": 250,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "topup": {
           "label": "代充",
           "lowest": 9.99,
-          "shops": 51
+          "shops": 52
         },
         "cdk": {
           "label": "卡密",
@@ -1560,7 +1565,7 @@
         "warranty": {
           "label": "长质保",
           "lowest": 125,
-          "shops": 39
+          "shops": 40
         }
       }
     },
@@ -1571,7 +1576,7 @@
       "lowest": 0.15,
       "inStockShops": 1,
       "inStockOffers": 1,
-      "updatedAt": "2026-12-01T12:45:51.493Z",
+      "updatedAt": "2026-12-02T01:51:26.806Z",
       "byDelivery": {}
     },
     {
@@ -1579,14 +1584,14 @@
       "name": "X",
       "page": "https://openprice.club/subscriptions/x",
       "lowest": 0.4,
-      "inStockShops": 53,
-      "inStockOffers": 121,
-      "updatedAt": "2026-12-01T17:26:21.501Z",
+      "inStockShops": 57,
+      "inStockOffers": 137,
+      "updatedAt": "2026-12-02T22:25:14.510Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
           "lowest": 0.4,
-          "shops": 52
+          "shops": 56
         },
         "topup": {
           "label": "代充",
@@ -1602,7 +1607,7 @@
       "lowest": 65,
       "inStockShops": 4,
       "inStockOffers": 6,
-      "updatedAt": "2026-12-01T17:11:08.833Z",
+      "updatedAt": "2026-12-02T22:23:48.651Z",
       "byDelivery": {
         "topup": {
           "label": "代充",
@@ -1615,30 +1620,30 @@
       "id": "youtube",
       "name": "YouTube",
       "page": "https://openprice.club/subscriptions/youtube",
-      "lowest": 67,
-      "inStockShops": 19,
-      "inStockOffers": 77,
-      "updatedAt": "2026-12-01T17:17:42.304Z",
+      "lowest": 9.6356,
+      "inStockShops": 35,
+      "inStockOffers": 189,
+      "updatedAt": "2026-12-02T22:25:06.885Z",
       "byDelivery": {
         "account": {
           "label": "成品号",
-          "lowest": 118.71,
-          "shops": 3
+          "lowest": 27.5,
+          "shops": 5
         },
         "topup": {
           "label": "代充",
           "lowest": 84.8,
-          "shops": 13
+          "shops": 15
         },
         "cdk": {
           "label": "卡密",
-          "lowest": 67,
-          "shops": 2
+          "lowest": 40,
+          "shops": 14
         },
         "warranty": {
           "label": "长质保",
           "lowest": 84.8,
-          "shops": 13
+          "shops": 15
         }
       }
     }

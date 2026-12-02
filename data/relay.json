@@ -3,48 +3,48 @@
   "url": "https://openprice.club/relay",
   "license": "CC BY 4.0（署名：OpenPrice，openprice.club）",
   "unit": "实际倍率：每消耗 1 美元官方额度需要支付的人民币",
-  "updatedAt": "2026-12-01T17:04:24.824Z",
-  "onlineSites": 4069,
+  "updatedAt": "2026-12-02T22:45:31.474Z",
+  "onlineSites": 4073,
   "families": [
     {
       "family": "Claude",
-      "sites": 2672,
+      "sites": 2671,
       "lowest": 0.1,
       "median": 0.6
     },
     {
       "family": "GPT",
-      "sites": 2892,
+      "sites": 2897,
       "lowest": 0.1,
       "median": 0.3
     },
     {
       "family": "Gemini",
-      "sites": 2089,
+      "sites": 2099,
       "lowest": 0.1,
       "median": 0.8
     },
     {
       "family": "Grok",
-      "sites": 1785,
+      "sites": 1780,
       "lowest": 0.1,
       "median": 0.3
     },
     {
       "family": "DeepSeek",
-      "sites": 2255,
+      "sites": 2265,
       "lowest": 0.05,
       "median": 0.5
     },
     {
       "family": "GLM",
-      "sites": 1885,
+      "sites": 1893,
       "lowest": 0.05,
       "median": 0.6
     },
     {
       "family": "Kimi",
-      "sites": 1776,
+      "sites": 1784,
       "lowest": 0.05,
       "median": 0.6
     },
@@ -52,7 +52,7 @@
       "family": "Qwen",
       "sites": 1188,
       "lowest": 0.05,
-      "median": 0.8
+      "median": 0.72
     }
   ]
 }
