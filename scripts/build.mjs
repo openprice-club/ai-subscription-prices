@@ -3,7 +3,7 @@
  * GitHub Actions 每天跑一次（.github/workflows/sync.yml）；本地也能跑：node scripts/build.mjs
  * 只用 Node 自带的 fetch，不装依赖。
  */
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, rm, writeFile } from 'node:fs/promises';
 
 const SITE = 'https://openprice.club';
 // 本地验证时可以指向预览地址：OPENPRICE_SOURCE=http://127.0.0.1:3301 node scripts/build.mjs（生成的链接仍写正式网址）
@@ -52,7 +52,7 @@ const planTable = rows => [
 const relayTable = [
   '| 模型系列 | 在线中转站 | 最低倍率 | 中位倍率 |',
   '| --- | ---: | ---: | ---: |',
-  ...relay.families.map(f => `| ${f.family} | ${f.sites} | ${ratio(f.lowest)} | ${ratio(f.median)} |`),
+  ...relay.families.map(f => `| [${f.family}](${SITE}/relay/${f.family.toLowerCase()}) | ${f.sites} | ${ratio(f.lowest)} | ${ratio(f.median)} |`),
 ].join('\n');
 
 const intro = [
@@ -66,7 +66,7 @@ const body = [
   '',
   planTable(ranked.slice(0, TOP_README)),
   '',
-  `全部 ${ranked.length} 个套餐：[${SITE}/subscriptions](${SITE}/subscriptions) · 每条报价的店铺、库存、更新时间都在网页上。`,
+  `全部 ${ranked.length} 个套餐：[${SITE}](${SITE}/) · 每条报价的店铺、库存、更新时间都在网页上。`,
   '',
   '## API 中转站：各模型系列倍率',
   '',
@@ -92,9 +92,69 @@ const body = [
   '',
 ];
 
-const readme = ['# AI 订阅比价：ChatGPT Plus、Claude、Gemini 卡网最低价与中转站倍率（每日更新）', '', ...intro, '', `在线浏览：[${PAGES}](${PAGES})`, '', ...body].join('\n');
 
 const front = (title, description) => ['---', `title: "${title}"`, `description: "${description.replace(/"/g, '\\"')}"`, '---', ''].join('\n');
+
+/*
+ * 专题页（GitHub Pages）：热门 AI 订阅每个一页，标题直接回答“X 多少钱 / 哪里买便宜”，表格按买法列最低价，
+ * 每行链回 openprice.club 对应的比价页。只做 AI 订阅（不做邮箱、接码这类账号），有货店铺少于 20 家的不做，
+ * 免费号和“全部档位合并”的大类也不做（最低价是免费号，会误导）。每天整目录重写，掉出名单的页自动删除。
+ */
+const TOPIC_MIN_SHOPS = 20;
+const TOPIC_ID = /^(gpt|claude|gemini|grok|supergrok|cursor|kiro|seedance|kling|runway|perplexity|suno|midjourney|copilot|windsurf|kimi|minimax|sora)(-|$)/;
+const TOPIC_SKIP = new Set(['gpt', 'claude', 'gemini', 'grok', 'gpt-free', 'claude-free', 'grok-free']);
+const TOPIC_DELIVERY = [['topup', '代充', '用你自己的账号开通或续费'], ['account', '成品号', '店家给一个已开通的账号'], ['cdk', '卡密', '兑换码，自己去官网兑换'], ['seat', '车位 / 拼车', '和别人合用一个会员'], ['warranty', '长质保', '商品写明质保 28 天以上']];
+const officialIds = new Set((await get('/sitemap-official-price.xml').catch(() => '')).match(/\/official\/[\w-]+(?=<)/g)?.map(p => p.slice('/official/'.length)) ?? []);
+// 没有按买法拆出价格的（如 Perplexity）表格会是空的，不做
+const topics = ranked.filter(p => TOPIC_ID.test(p.id) && !TOPIC_SKIP.has(p.id) && p.inStockShops >= TOPIC_MIN_SHOPS
+  && TOPIC_DELIVERY.some(([k]) => p.byDelivery?.[k]?.lowest != null));
+const topicUrl = p => `${PAGES}${p.id}/`;
+const day = updated.slice(0, 10);
+const cheapestWay = p => Object.entries(p.byDelivery ?? {}).filter(([k, v]) => v?.lowest === p.lowest && TOPIC_DELIVERY.some(([d]) => d === k)).map(([, v]) => v.label)[0];
+const topicPage = p => {
+  const rows = TOPIC_DELIVERY.filter(([k]) => p.byDelivery?.[k]?.lowest != null);
+  const way = cheapestWay(p);
+  const family = p.id.split('-')[0].replace('supergrok', 'grok');
+  const siblings = topics.filter(q => q.id !== p.id && q.id.split('-')[0].replace('supergrok', 'grok') === family);
+  const lead = `截至 ${updated}（北京时间），[OpenPrice](${SITE}) 统计到 **${p.inStockShops} 家卡网店铺有 ${p.name} 现货**（${p.inStockOffers} 条有货报价），有货最低 **${yuan(p.lowest)}**${way ? `（${way}）` : ''}。`;
+  return [
+    front(`${p.name} 多少钱？卡网最低 ${yuan(p.lowest)}，代充 / 成品号 / 卡密价格对比（${day}）`,
+      `${p.name} 在 ${p.inStockShops} 家卡网有货，最低 ${yuan(p.lowest)}。${rows.map(([k, l]) => `${l}最低 ${yuan(p.byDelivery[k].lowest)}`).join('，')}。每日同步自 OpenPrice（openprice.club）。`),
+    `# ${p.name} 卡网价格（每日更新）`,
+    '',
+    lead,
+    '',
+    '| 买法 | 是什么 | 有货最低价 | 有货店铺 | 逐家比价 |',
+    '| --- | --- | ---: | ---: | --- |',
+    ...rows.map(([k, label, what]) => {
+      const d = p.byDelivery[k];
+      const link = d.shops >= 3 ? `[${p.name} ${label}比价](${p.page}/${k})` : `[全部报价](${p.page})`;
+      return `| ${label} | ${what} | ${yuan(d.lowest)} | ${d.shops} | ${link} |`;
+    }),
+    '',
+    `每家店的价格、库存、核对时间和购买链接：**[OpenPrice · ${p.name} 价格对比](${p.page})**（每小时更新）。`,
+    ...(officialIds.has(p.id) ? ['', `官方订阅在各国家和地区的价格（App Store、官网）：[${p.name} 官方地区价](${SITE}/official/${p.id})。`] : []),
+    '',
+    '## 常见问题',
+    '',
+    `**${p.name} 在卡网最便宜多少钱？**  `,
+    `${day} 有货最低 ${yuan(p.lowest)}${way ? `，是${way}` : ''}。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。`,
+    '',
+    `**代充、成品号、卡密有什么区别？**  `,
+    `代充是给你自己的账号开通，账号和记录都是你的；成品号是店家给的现成账号，便宜但账号不归你；卡密是兑换码。详细对比见 [代充、成品号、卡密、车位有什么区别](${SITE}/guide/delivery-types)。`,
+    '',
+    `**这些价格从哪来？**  `,
+    `来自 [OpenPrice（openprice.club）](${SITE}) 每小时采集的 ${plans.shops} 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](${SITE}/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。`,
+    '',
+    ...(siblings.length ? ['## 同系列', '', ...siblings.map(q => `- [${q.name} 多少钱](${topicUrl(q)})：有货最低 ${yuan(q.lowest)}，${q.inStockShops} 家有货`), ''] : []),
+    `[← 全部 AI 订阅卡网最低价](${PAGES}) · [OpenPrice 首页](${SITE}/) · [购买指南](${SITE}/guide)`,
+    '',
+  ].join('\n');
+};
+const topicList = topics.map(p => `- [${p.name} 多少钱](${topicUrl(p)})：卡网最低 ${yuan(p.lowest)}，${p.inStockShops} 家有货`);
+
+const readme = ['# AI 订阅比价：ChatGPT Plus、Claude、Gemini 卡网最低价与中转站倍率（每日更新）', '', ...intro, '', `在线浏览：[${PAGES}](${PAGES})`, '', ...body, '## 各订阅专题页', '', ...topicList, ''].join('\n');
+
 const page = [
   front('AI 订阅比价：卡网最低价与中转站倍率（每日更新）', `ChatGPT Plus、Claude、Gemini 等 ${ranked.length} 个 AI 订阅套餐在 ${plans.shops} 家卡网的最低价，分代充、成品号、卡密、车位；附 API 中转站倍率。每日同步自 OpenPrice。`),
   ...intro,
@@ -102,6 +162,10 @@ const page = [
   `## 全部 ${ranked.length} 个套餐`,
   '',
   planTable(ranked),
+  '',
+  '## 各订阅专题页',
+  '',
+  ...topicList,
   '',
   ...body.slice(body.indexOf('## API 中转站：各模型系列倍率')).map(l => l.replace('(data/', `(https://github.com/${OWNER}/${REPO}/blob/main/data/`)),
 ].join('\n');
@@ -128,4 +192,7 @@ await writeFile('data/relay.json', `${JSON.stringify(relay, null, 2)}\n`);
 await writeFile('README.md', readme);
 await writeFile('docs/index.md', page);
 await writeFile('docs/_config.yml', pagesConfig);
-console.log(`ok：${updated}，${ranked.length} 个套餐，${relay.families.length} 个中转系列`);
+await rm('docs/plans', { recursive: true, force: true });
+await mkdir('docs/plans', { recursive: true });
+for (const p of topics) await writeFile(`docs/plans/${p.id}.md`, topicPage(p).replace('---\n', `---\npermalink: /${p.id}/\n`));
+console.log(`ok：${updated}，${ranked.length} 个套餐，${topics.length} 个专题页，${relay.families.length} 个中转系列`);
