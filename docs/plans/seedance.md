@@ -1,30 +1,30 @@
 ---
 permalink: /seedance/
-title: "Seedance / 即梦 多少钱？卡网最低 ¥53.77，代充 / 成品号 / 卡密价格对比（2026-12-03）"
-description: "Seedance / 即梦 在 68 家卡网有货，最低 ¥53.77。代充最低 ¥69.3，成品号最低 ¥53.77，长质保最低 ¥143。每日同步自 OpenPrice（openprice.club）。"
+title: "Seedance / 即梦 多少钱？卡网最低 ¥53.77，代充 / 成品号 / 卡密价格对比（2026-12-04）"
+description: "Seedance / 即梦 在 69 家卡网有货，最低 ¥53.77。代充最低 ¥69.3，成品号最低 ¥53.77，长质保最低 ¥130。每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Seedance / 即梦 卡网价格（每日更新）
 
-截至 2026-12-03 19:22（北京时间），[OpenPrice](https://openprice.club) 统计到 **68 家卡网店铺有 Seedance / 即梦 现货**（292 条有货报价），有货最低 **¥53.77**（成品号）。
+截至 2026-12-04 08:54（北京时间），[OpenPrice](https://openprice.club) 统计到 **69 家卡网店铺有 Seedance / 即梦 现货**（294 条有货报价），有货最低 **¥53.77**（成品号）。
 
 | 买法 | 是什么 | 有货最低价 | 有货店铺 | 逐家比价 |
 | --- | --- | ---: | ---: | --- |
 | 代充 | 用你自己的账号开通或续费 | ¥69.3 | 1 | [全部报价](https://openprice.club/subscriptions/seedance) |
-| 成品号 | 店家给一个已开通的账号 | ¥53.77 | 51 | [Seedance / 即梦 成品号比价](https://openprice.club/subscriptions/seedance/account) |
-| 长质保 | 商品写明质保 28 天以上 | ¥143 | 58 | [Seedance / 即梦 长质保比价](https://openprice.club/subscriptions/seedance/warranty) |
+| 成品号 | 店家给一个已开通的账号 | ¥53.77 | 50 | [Seedance / 即梦 成品号比价](https://openprice.club/subscriptions/seedance/account) |
+| 长质保 | 商品写明质保 28 天以上 | ¥130 | 59 | [Seedance / 即梦 长质保比价](https://openprice.club/subscriptions/seedance/warranty) |
 
 每家店的价格、库存、核对时间和购买链接：**[OpenPrice · Seedance / 即梦 价格对比](https://openprice.club/subscriptions/seedance)**（每小时更新）。
 
 ## 常见问题
 
 **Seedance / 即梦 在卡网最便宜多少钱？**  
-2026-12-03 有货最低 ¥53.77，是成品号。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
+2026-12-04 有货最低 ¥53.77，是成品号。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
 
 **代充、成品号、卡密有什么区别？**  
 代充是给你自己的账号开通，账号和记录都是你的；成品号是店家给的现成账号，便宜但账号不归你；卡密是兑换码。详细对比见 [代充、成品号、卡密、车位有什么区别](https://openprice.club/guide/delivery-types)。
 
 **这些价格从哪来？**  
-来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1767 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
+来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1777 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
 
 [← 全部 AI 订阅卡网最低价](https://openprice-club.github.io/ai-subscription-prices/) · [OpenPrice 首页](https://openprice.club/) · [购买指南](https://openprice.club/guide)
