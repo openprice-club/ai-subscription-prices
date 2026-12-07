@@ -1,58 +1,58 @@
 {
   "source": "OpenPrice",
-  "url": "https://openprice.club/relay",
+  "url": "https://openprice.club/",
   "license": "CC BY 4.0（署名：OpenPrice，openprice.club）",
   "unit": "实际倍率：每消耗 1 美元官方额度需要支付的人民币",
-  "updatedAt": "2026-12-06T08:57:04.472Z",
-  "onlineSites": 4048,
+  "updatedAt": "2026-12-07T09:54:28.510Z",
+  "onlineSites": 4039,
   "families": [
     {
       "family": "Claude",
-      "sites": 2646,
+      "sites": 2647,
       "lowest": 0.1,
       "median": 0.6
     },
     {
       "family": "GPT",
-      "sites": 2872,
+      "sites": 2875,
       "lowest": 0.1,
       "median": 0.3
     },
     {
       "family": "Gemini",
-      "sites": 2101,
+      "sites": 2108,
       "lowest": 0.1,
-      "median": 0.75
+      "median": 0.73
     },
     {
       "family": "Grok",
-      "sites": 1770,
+      "sites": 1782,
       "lowest": 0.1,
       "median": 0.3
     },
     {
       "family": "DeepSeek",
-      "sites": 2250,
+      "sites": 2254,
       "lowest": 0.05,
       "median": 0.5
     },
     {
       "family": "GLM",
-      "sites": 1888,
+      "sites": 1897,
       "lowest": 0.05,
-      "median": 0.58
+      "median": 0.55
     },
     {
       "family": "Kimi",
-      "sites": 1792,
+      "sites": 1796,
       "lowest": 0.05,
-      "median": 0.59
+      "median": 0.584
     },
     {
       "family": "Qwen",
-      "sites": 1199,
+      "sites": 1193,
       "lowest": 0.05,
-      "median": 0.7
+      "median": 0.705
     }
   ]
 }
