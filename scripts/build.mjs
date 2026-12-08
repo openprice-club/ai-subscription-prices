@@ -49,10 +49,12 @@ const planTable = rows => [
   ...rows.map(p => `| [${p.name}](${p.page}) | ${yuan(p.lowest)} | ${DELIVERY.map(([k]) => yuan(p.byDelivery?.[k]?.lowest)).join(' | ')} | ${p.inStockShops} |`),
 ].join('\n');
 
+const relaySlug = f => f.family.toLowerCase();
+const relayTopicUrl = slug => `${PAGES}relay/${slug}/`;
 const relayTable = [
-  '| 模型系列 | 在线中转站 | 最低倍率 | 中位倍率 |',
-  '| --- | ---: | ---: | ---: |',
-  ...relay.families.map(f => `| [${f.family}](${SITE}/relay/${f.family.toLowerCase()}) | ${f.sites} | ${ratio(f.lowest)} | ${ratio(f.median)} |`),
+  '| 模型系列 | 在线中转站 | 最低倍率 | 中位倍率 | 前 20 名 |',
+  '| --- | ---: | ---: | ---: | --- |',
+  ...relay.families.map(f => `| [${f.family}](${f.page || `${SITE}/relay/${relaySlug(f)}`}) | ${f.sites} | ${ratio(f.lowest)} | ${ratio(f.median)} | [${f.family} 中转站价格](${relayTopicUrl(relaySlug(f))}) |`),
 ].join('\n');
 
 const intro = [
@@ -72,7 +74,7 @@ const body = [
   '',
   relayTable,
   '',
-  `实际倍率 = 每消耗官方 1 美元额度要付的人民币。完整榜单：[${SITE}/relay](${SITE}/relay) · [Claude Code 榜](${SITE}/relay/claude-code) · [Codex 榜](${SITE}/relay/codex)`,
+  `实际倍率 = 每消耗官方 1 美元额度要付的人民币。完整榜单：[OpenPrice 中转站价格榜](${SITE}/) · [Claude Code 榜](${SITE}/relay/claude-code) · [Codex 榜](${SITE}/relay/codex) · 各系列前 20 名：[中转站价格行情](${PAGES}relay/)`,
   '',
   '## 数据文件',
   '',
@@ -87,7 +89,7 @@ const body = [
   '## 口径',
   '',
   '- 卡网价格从各店铺公开的商品页每小时采集，只算有货的报价；按商品名识别买法（代充 / 成品号 / 卡密 / 车位）。',
-  '- 不收任何店铺或中转站的钱，不做置顶，列表按价格排。',
+  '- 本仓库的数据只按价格和倍率排，不含任何付费位置；OpenPrice 网站上的付费位置（广告横幅、中转站“官方合作”、卡网“合作”店铺）都单独标注，不改数字。',
   '- 价格仅供参考，购买和售后都在各店铺完成，第三方渠道有封号、退款风险，请先小额试。',
   '',
 ];
@@ -153,7 +155,119 @@ const topicPage = p => {
 };
 const topicList = topics.map(p => `- [${p.name} 多少钱](${topicUrl(p)})：卡网最低 ${yuan(p.lowest)}，${p.inStockShops} 家有货`);
 
-const readme = ['# AI 订阅比价：ChatGPT Plus、Claude、Gemini 卡网最低价与中转站倍率（每日更新）', '', ...intro, '', `在线浏览：[${PAGES}](${PAGES})`, '', ...body, '## 各订阅专题页', '', ...topicList, ''].join('\n');
+/*
+ * 中转站专题页（12-08 起）：总览 /relay/、8 个模型系列 /relay/<系列>/、Claude Code 和 Codex /relay/<工具>/。
+ * 标题按“X 中转站价格行情（年月）：最低、中位、前 20 名”写，回答“X 中转站哪家便宜 / 多少钱”；每行链回 openprice.club 的站点详情页。
+ * 数字来自 /open-data/relay.json（和网站榜单同一口径），合作位不占名次、不列。每天整目录重写。
+ */
+const month = `${day.slice(0, 4)}年${Number(day.slice(5, 7))}月`;
+const num = n => Number(n).toLocaleString('en-US');
+const pct = n => (n == null ? '—' : `${Math.round(n)}%`);
+const cnyM = n => (n == null ? '—' : `¥${n >= 10 ? Number(n).toFixed(1) : n >= 1 ? Number(n).toFixed(2) : Number(n).toFixed(3)}`.replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, ''));
+const RELAY_USE = {
+  Claude: 'Claude Code、Cursor、Cherry Studio', GPT: 'Codex、Cursor、各类 OpenAI 兼容客户端', Gemini: 'Gemini CLI、Cherry Studio',
+  Grok: 'OpenAI 兼容客户端', DeepSeek: 'Claude Code（Anthropic 兼容接口）、Cline', GLM: 'Claude Code（Anthropic 兼容接口）、Cline',
+  Kimi: 'Claude Code（Anthropic 兼容接口）、Cline', Qwen: 'Qwen Code、Cline',
+};
+const relayFamilies = relay.families.filter(f => f.top?.length);
+const relayTools = (relay.tools ?? []).filter(t => t.top?.length);
+const toolSlug = t => t.tool.toLowerCase().replace(/\s+/g, '-');
+const relayNav = () => [
+  '## 其他系列',
+  '',
+  [...relayTools.map(t => `[${t.tool}](${relayTopicUrl(toolSlug(t))})`), ...relayFamilies.map(f => `[${f.family}](${relayTopicUrl(relaySlug(f))})`)].join(' · '),
+  '',
+  `[← 中转站价格行情总览](${PAGES}relay/) · [OpenPrice 中转站价格榜](${SITE}/) · [倍率怎么算](${SITE}/guide/relay-ratio) · [中转站靠不靠谱](${SITE}/guide/relay-safety)`,
+  '',
+];
+const familyPage = f => {
+  const top3 = f.top.slice(0, 3).map(r => `${r.name}（${r.host}，${ratio(r.ratio)}）`).join('、');
+  return [
+    front(`${f.family} 中转站价格行情（${month}）：最低 ${ratio(f.lowest)}、中位 ${ratio(f.median)}，前 20 家实际倍率`,
+      `${f.family} API 中转站哪家便宜：${num(f.sites)} 家在线中转站支持 ${f.family}，实际倍率最低 ${ratio(f.lowest)}、中位 ${ratio(f.median)}。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。`),
+    `# ${f.family} 中转站价格行情（${month}）`,
+    '',
+    `截至 ${updated}（北京时间），[OpenPrice](${SITE}) 收录的 ${num(relay.onlineSites)} 家在线 API 中转站里，**${num(f.sites)} 家支持 ${f.family}**，实际倍率**最低 ${ratio(f.lowest)}、中位 ${ratio(f.median)}**。最便宜的三家：${top3}。`,
+    '',
+    '> 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。',
+    '',
+    `## ${f.family} 中转站前 20 名`,
+    '',
+    '| 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |',
+    '| ---: | --- | ---: | ---: | ---: | ---: |',
+    ...f.top.map(r => `| ${r.rank} | [${r.name}](${r.page})（${r.host}） | ${ratio(r.ratio)} | ${r.vsMedian > 0 ? `${r.vsMedian}%` : '—'} | ${pct(r.availability)} | ${r.models} |`),
+    '',
+    `完整排名（${num(f.rankedSites)} 家）、每家的分组价格和官方价对照：**[OpenPrice · ${f.family} API 中转站排行](${f.page})**（每小时更新）。`,
+    '',
+    '## 常见问题',
+    '',
+    `**哪家 ${f.family} 中转站最便宜？**  `,
+    `${day} 实际倍率最低的是 ${top3}。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。`,
+    '',
+    `**${f.family} 中转站能接哪些工具？**  `,
+    `常见用法：${RELAY_USE[f.family] || 'OpenAI 兼容客户端'}。接 Claude Code 见 [Claude Code 怎么接中转站](${SITE}/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](${SITE}/guide/codex-relay)。`,
+    '',
+    `**倍率远低于中位数的站靠谱吗？**  `,
+    `不一定。便宜三到六成的站很多，便宜九成以上的要警惕体验分组、号池或掺假。先小额充值试用，见 [API 中转站靠谱吗](${SITE}/guide/relay-safety)。`,
+    '',
+    ...relayNav(),
+  ].join('\n');
+};
+const toolPage = t => {
+  const top3 = t.top.slice(0, 3).map(r => `${r.name}（${r.host}，输入 ${cnyM(r.input)}）`).join('、');
+  return [
+    front(`${t.tool} 中转站价格行情（${month}）：${t.model} 最低 ${cnyM(t.lowest?.input)} / 百万词元，前 20 家`,
+      `${t.tool} 用哪家中转站便宜：${num(t.sites)} 家中转站有 ${t.model} 报价，每百万词元输入最低 ${cnyM(t.lowest?.input)}、中位 ${cnyM(t.median?.input)}，官方 ${cnyM(t.official.input)}。前 20 家的输入、输出、缓存价，每日同步自 OpenPrice。`),
+    `# ${t.tool} 中转站价格行情（${month}）`,
+    '',
+    `截至 ${updated}（北京时间），**${num(t.sites)} 家中转站有 ${t.model} 的有效报价**。按每百万词元（token）人民币价格：官方输入 ${cnyM(t.official.input)}、输出 ${cnyM(t.official.output)}；中转**最低输入 ${cnyM(t.lowest?.input)}**、中位 ${cnyM(t.median?.input)}。最便宜的三家：${top3}。`,
+    '',
+    `## ${t.tool} 中转站前 20 名（${t.model}，元 / 百万词元）`,
+    '',
+    '| 排名 | 中转站 | 输入 | 输出 | 缓存读取 | 可用性 |',
+    '| ---: | --- | ---: | ---: | ---: | ---: |',
+    ...t.top.map(r => `| ${r.rank} | [${r.name}](${r.page})（${r.host}） | ${cnyM(r.input)} | ${cnyM(r.output)} | ${cnyM(r.cacheRead)} | ${pct(r.availability)} |`),
+    '',
+    `完整排名和第二档模型的价格：**[OpenPrice · ${t.tool} 中转站价格榜](${t.page})**（每小时更新）。${t.tool} 的长任务里缓存读取占大部分用量，缓存价比输入价更影响月花费。`,
+    '',
+    '## 怎么接',
+    '',
+    t.tool === 'Codex'
+      ? `在 \`~/.codex/config.toml\` 里加一个自定义 model_provider（base_url 带 /v1、wire_api = "responses"），中转站必须支持 /v1/responses。完整配置和报错见 [Codex 怎么接中转站](${SITE}/guide/codex-relay)。`
+      : `设置 \`ANTHROPIC_BASE_URL\`（中转站地址，不带 /v1）和 \`ANTHROPIC_AUTH_TOKEN\`（令牌），写进 \`~/.claude/settings.json\` 的 env 长期生效。完整配置和报错见 [Claude Code 怎么接中转站](${SITE}/guide/claude-code-relay)。`,
+    '',
+    ...relayNav(),
+  ].join('\n');
+};
+const relayHub = [
+  front(`API 中转站价格行情（${month}）：Claude、GPT、Gemini 等 ${relayFamilies.length} 个系列最低与中位倍率`,
+    `${num(relay.onlineSites)} 家在线 API 中转站的实际倍率行情：Claude、GPT（Codex）、Gemini、Grok、DeepSeek、GLM、Kimi、Qwen 各系列最低和中位倍率、前 20 名，Claude Code 和 Codex 专项价格。每日同步自 OpenPrice（openprice.club）。`),
+  `# API 中转站价格行情（${month}）`,
+  '',
+  `截至 ${updated}（北京时间），[OpenPrice](${SITE}) 收录 **${num(relay.onlineSites)} 家在线 API 中转站**${relay.stableSites ? `，其中 ${num(relay.stableSites)} 家近期可用性 99% 以上` : ''}。各模型系列的实际倍率（每消耗官方 1 美元额度付多少人民币）：`,
+  '',
+  relayTable,
+  '',
+  '## 按工具',
+  '',
+  ...relayTools.map(t => `- [${t.tool} 中转站价格行情](${relayTopicUrl(toolSlug(t))})：${t.model} 每百万词元输入最低 ${cnyM(t.lowest?.input)}，${num(t.sites)} 家有报价`),
+  '',
+  '## 数据与口径',
+  '',
+  `- 每小时读取各中转站公开的定价接口，实际倍率 = 充值比例 × 分组倍率；Claude、GPT、Gemini、Grok 低于 0.1x、其余低于 0.05x 的分组不计入。规则见 [数据说明](${SITE}/methodology)。`,
+  `- 数据文件：[relay.json](https://github.com/${OWNER}/${REPO}/blob/main/data/relay.json)（CC BY 4.0，署名 OpenPrice）。`,
+  `- 指南：[中转站倍率怎么算](${SITE}/guide/relay-ratio) · [Claude Code 怎么接中转站](${SITE}/guide/claude-code-relay) · [Codex 怎么接中转站](${SITE}/guide/codex-relay) · [中转站靠不靠谱](${SITE}/guide/relay-safety) · [中转站比价网站有哪些](${SITE}/guide/relay-price-sites)`,
+  '',
+  `[← AI 订阅卡网最低价](${PAGES}) · [OpenPrice 中转站价格榜](${SITE}/)`,
+  '',
+].join('\n');
+const relayTopicList = [
+  `- [API 中转站价格行情总览](${PAGES}relay/)`,
+  ...relayTools.map(t => `- [${t.tool} 中转站价格行情](${relayTopicUrl(toolSlug(t))})`),
+  ...relayFamilies.map(f => `- [${f.family} 中转站价格行情](${relayTopicUrl(relaySlug(f))})：最低 ${ratio(f.lowest)}，中位 ${ratio(f.median)}`),
+];
+
+const readme = ['# AI 订阅比价：ChatGPT Plus、Claude、Gemini 卡网最低价与中转站倍率（每日更新）', '', ...intro, '', `在线浏览：[${PAGES}](${PAGES})`, '', ...body, '## 中转站价格行情', '', ...relayTopicList, '', '## 各订阅专题页', '', ...topicList, ''].join('\n');
 
 const page = [
   front('AI 订阅比价：卡网最低价与中转站倍率（每日更新）', `ChatGPT Plus、Claude、Gemini 等 ${ranked.length} 个 AI 订阅套餐在 ${plans.shops} 家卡网的最低价，分代充、成品号、卡密、车位；附 API 中转站倍率。每日同步自 OpenPrice。`),
@@ -162,6 +276,10 @@ const page = [
   `## 全部 ${ranked.length} 个套餐`,
   '',
   planTable(ranked),
+  '',
+  '## 中转站价格行情',
+  '',
+  ...relayTopicList,
   '',
   '## 各订阅专题页',
   '',
@@ -195,4 +313,10 @@ await writeFile('docs/_config.yml', pagesConfig);
 await rm('docs/plans', { recursive: true, force: true });
 await mkdir('docs/plans', { recursive: true });
 for (const p of topics) await writeFile(`docs/plans/${p.id}.md`, topicPage(p).replace('---\n', `---\npermalink: /${p.id}/\n`));
-console.log(`ok：${updated}，${ranked.length} 个套餐，${topics.length} 个专题页，${relay.families.length} 个中转系列`);
+await rm('docs/relay', { recursive: true, force: true });
+await mkdir('docs/relay', { recursive: true });
+const withLink = (md, slug) => md.replace('---\n', `---\npermalink: /relay/${slug}\n`);
+await writeFile('docs/relay/index.md', withLink(relayHub, ''));
+for (const f of relayFamilies) await writeFile(`docs/relay/${relaySlug(f)}.md`, withLink(familyPage(f), `${relaySlug(f)}/`));
+for (const t of relayTools) await writeFile(`docs/relay/${toolSlug(t)}.md`, withLink(toolPage(t), `${toolSlug(t)}/`));
+console.log(`ok：${updated}，${ranked.length} 个套餐，${topics.length} 个专题页，${relay.families.length} 个中转系列，${relayFamilies.length + relayTools.length + 1} 个中转站专题页`);
