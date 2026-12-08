@@ -1,12 +1,12 @@
 ---
 permalink: /relay/gemini/
 title: "Gemini 中转站价格行情（2026年12月）：最低 0.1x、中位 0.73x，前 20 家实际倍率"
-description: "Gemini API 中转站哪家便宜：2,114 家在线中转站支持 Gemini，实际倍率最低 0.1x、中位 0.73x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+description: "Gemini API 中转站哪家便宜：2,119 家在线中转站支持 Gemini，实际倍率最低 0.1x、中位 0.73x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Gemini 中转站价格行情（2026年12月）
 
-截至 2026-12-08 18:00（北京时间），[OpenPrice](https://openprice.club) 收录的 4,036 家在线 API 中转站里，**2,114 家支持 Gemini**，实际倍率**最低 0.1x、中位 0.73x**。最便宜的三家：Offices AI（officesai.top，0.1x）、夜总会（api.yezonghui.org，0.1x）、Coder API（api2.qlhazycoder.top，0.1x）。
+截至 2026-12-08 19:43（北京时间），[OpenPrice](https://openprice.club) 收录的 4,039 家在线 API 中转站里，**2,119 家支持 Gemini**，实际倍率**最低 0.1x、中位 0.73x**。最便宜的三家：Offices AI（officesai.top，0.1x）、夜总会（api.yezonghui.org，0.1x）、Coder API（api2.qlhazycoder.top，0.1x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -22,20 +22,20 @@ description: "Gemini API 中转站哪家便宜：2,114 家在线中转站支持 
 | 6 | [NikoAPI](https://openprice.club/relay/site/nikoapi-xyz)（nikoapi.xyz） | 0.1x | 86% | 100% | 86 |
 | 7 | [天才第一步-歪歪纸尿裤](https://openprice.club/relay/site/ai-939593-xyz)（ai.939593.xyz） | 0.1x | 86% | 100% | 76 |
 | 8 | [XingWan Club](https://openprice.club/relay/site/tz-xingwan-store)（tz.xingwan.store） | 0.1x | 86% | 100% | 45 |
-| 9 | [章鱼公益平台](https://openprice.club/relay/site/zhangyuapi-com)（zhangyuapi.com） | 0.1x | 86% | 100% | 80 |
+| 9 | [章鱼公益平台](https://openprice.club/relay/site/zhangyuapi-com)（zhangyuapi.com） | 0.1x | 86% | 100% | 79 |
 | 10 | [水果的API](https://openprice.club/relay/site/newapi-wad4614-cn)（newapi.wad4614.cn） | 0.1x | 86% | 100% | 52 |
 | 11 | [6345ywz API](https://openprice.club/relay/site/6345ywz-cn)（api.6345ywz.cn） | 0.1x | 86% | 100% | 177 |
 | 12 | [Neonode API](https://openprice.club/relay/site/newapi-neonode-cloud)（newapi.neonode.cloud） | 0.1x | 86% | 100% | 185 |
 | 13 | [哈基米API](https://openprice.club/relay/site/hilxyo-cn)（api.hilxyo.cn） | 0.1x | 86% | 100% | 88 |
-| 14 | [New API](https://openprice.club/relay/site/xiaoyaoxx-cn)（api.xiaoyaoxx.cn） | 0.1x | 86% | 99% | 137 |
-| 15 | [云枢AI](https://openprice.club/relay/site/yunshuaiapi-com)（yunshuaiapi.com） | 0.1x | 86% | 99% | 153 |
+| 14 | [云枢AI](https://openprice.club/relay/site/yunshuaiapi-com)（yunshuaiapi.com） | 0.1x | 86% | 99% | 156 |
+| 15 | [New API](https://openprice.club/relay/site/xiaoyaoxx-cn)（api.xiaoyaoxx.cn） | 0.1x | 86% | 99% | 137 |
 | 16 | [NLAPI](https://openprice.club/relay/site/newapi-relayport17-asia)（newapi.relayport17.asia） | 0.1x | 86% | 95% | 87 |
-| 17 | [极客API中转站](https://openprice.club/relay/site/xckjj-com)（xckjj.com） | 0.1x | 86% | 90% | 102 |
+| 17 | [极客API中转站](https://openprice.club/relay/site/xckjj-com)（xckjj.com） | 0.1x | 86% | 91% | 102 |
 | 18 | [超参池](https://openprice.club/relay/site/cc2-cx)（cc2.cx） | 0.105x | 86% | 93% | 325 |
 | 19 | [Aoen API](https://openprice.club/relay/site/newapi-aoenan-com)（newapi.aoenan.com） | 0.11x | 85% | 100% | 55 |
 | 20 | [主站 aabao.ai](https://openprice.club/relay/site/aabao-ai)（api.aabao.ai） | 0.1194x | 84% | 100% | 266 |
 
-完整排名（1,577 家）、每家的分组价格和官方价对照：**[OpenPrice · Gemini API 中转站排行](https://openprice.club/relay/gemini)**（每小时更新）。
+完整排名（1,579 家）、每家的分组价格和官方价对照：**[OpenPrice · Gemini API 中转站排行](https://openprice.club/relay/gemini)**（每小时更新）。
 
 ## 常见问题
 

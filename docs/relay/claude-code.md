@@ -6,7 +6,7 @@ description: "Claude Code 用哪家中转站便宜：1,705 家中转站有 Opus 
 
 # Claude Code 中转站价格行情（2026年12月）
 
-截至 2026-12-08 18:00（北京时间），**1,705 家中转站有 Opus 5.5 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥26.7、输出 ¥133.6；中转**最低输入 ¥0.6**、中位 ¥2.68。最便宜的三家：ZLKpro api（zlkpro.tech，输入 ¥0.6）、Oba ai（api.oba.net，输入 ¥0.6）、77code（doce.77code.fun，输入 ¥0.6）。
+截至 2026-12-08 19:43（北京时间），**1,705 家中转站有 Opus 5.5 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥26.7、输出 ¥133.6；中转**最低输入 ¥0.6**、中位 ¥2.68。最便宜的三家：ZLKpro api（zlkpro.tech，输入 ¥0.6）、Oba ai（api.oba.net，输入 ¥0.6）、77code（doce.77code.fun，输入 ¥0.6）。
 
 ## Claude Code 中转站前 20 名（Opus 5.5，元 / 百万词元）
 

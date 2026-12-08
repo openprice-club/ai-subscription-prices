@@ -1,12 +1,12 @@
 ---
 permalink: /relay/gpt/
 title: "GPT 中转站价格行情（2026年12月）：最低 0.1x、中位 0.3x，前 20 家实际倍率"
-description: "GPT API 中转站哪家便宜：2,873 家在线中转站支持 GPT，实际倍率最低 0.1x、中位 0.3x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+description: "GPT API 中转站哪家便宜：2,874 家在线中转站支持 GPT，实际倍率最低 0.1x、中位 0.3x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # GPT 中转站价格行情（2026年12月）
 
-截至 2026-12-08 18:00（北京时间），[OpenPrice](https://openprice.club) 收录的 4,036 家在线 API 中转站里，**2,873 家支持 GPT**，实际倍率**最低 0.1x、中位 0.3x**。最便宜的三家：良心 API（liangxinapi.top，0.1x）、deepkey.top（us.deepkey.top，0.1x）、OpenLux（api.openlux.ai，0.1x）。
+截至 2026-12-08 19:43（北京时间），[OpenPrice](https://openprice.club) 收录的 4,039 家在线 API 中转站里，**2,874 家支持 GPT**，实际倍率**最低 0.1x、中位 0.3x**。最便宜的三家：良心 API（liangxinapi.top，0.1x）、deepkey.top（us.deepkey.top，0.1x）、OpenLux（api.openlux.ai，0.1x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -18,24 +18,24 @@ description: "GPT API 中转站哪家便宜：2,873 家在线中转站支持 GPT
 | 2 | [deepkey.top](https://openprice.club/relay/site/us-deepkey-top)（us.deepkey.top） | 0.1x | 67% | 100% | 377 |
 | 3 | [OpenLux](https://openprice.club/relay/site/openlux-ai)（api.openlux.ai） | 0.1x | 67% | 100% | 283 |
 | 4 | [深流 API](https://openprice.club/relay/site/deepflowapi-com)（api.deepflowapi.com） | 0.1x | 67% | 100% | 283 |
-| 5 | [ZhongY API](https://openprice.club/relay/site/ai-zhongygod-com)（ai.zhongygod.com） | 0.1x | 67% | 100% | 207 |
-| 6 | [星盘](https://openprice.club/relay/site/xingpan-site)（xingpan.site） | 0.1x | 67% | 100% | 169 |
-| 7 | [汪汪の中转站](https://openprice.club/relay/site/hyhawang-com)（api.hyhawang.com） | 0.1x | 67% | 100% | 165 |
-| 8 | [极刻 · ZeekAI](https://openprice.club/relay/site/zeekai-cc)（api.zeekai.cc） | 0.1x | 67% | 100% | 163 |
-| 9 | [x-llm](https://openprice.club/relay/site/x-llm-cc)（x-llm.cc） | 0.1x | 67% | 100% | 142 |
-| 10 | [EthanCode](https://openprice.club/relay/site/ethancode-xyz)（api.ethancode.xyz） | 0.1x | 67% | 100% | 136 |
-| 11 | [AI-ONE](https://openprice.club/relay/site/ai-one-vip)（ai-one.vip） | 0.1x | 67% | 100% | 130 |
-| 12 | [Coder API](https://openprice.club/relay/site/api2-qlhazycoder-top)（api2.qlhazycoder.top） | 0.1x | 67% | 100% | 127 |
-| 13 | [Pixel API](https://openprice.club/relay/site/ai-pixel-online)（api.ai-pixel.online） | 0.1x | 67% | 100% | 123 |
-| 14 | [云影 API](https://openprice.club/relay/site/zl-yyapi-cloud)（zl.yyapi.cloud） | 0.1x | 67% | 100% | 117 |
-| 15 | [羚羊AI](https://openprice.club/relay/site/mv88-cn)（mv88.cn） | 0.1x | 67% | 100% | 115 |
-| 16 | [DunDun · 吨吨](https://openprice.club/relay/site/dunduntoken-com)（dunduntoken.com） | 0.1x | 67% | 100% | 112 |
-| 17 | [GreatWall Link](https://openprice.club/relay/site/gwlink-cc)（gwlink.cc） | 0.1x | 67% | 100% | 112 |
-| 18 | [ZLKpro api](https://openprice.club/relay/site/zlkpro-tech)（zlkpro.tech） | 0.1x | 67% | 100% | 111 |
-| 19 | [RelayCat](https://openprice.club/relay/site/relaycat-best)（relaycat.best） | 0.1x | 67% | 100% | 105 |
+| 5 | [TokCoding](https://openprice.club/relay/site/tokcoding-cc)（tokcoding.cc） | 0.1x | 67% | 100% | 220 |
+| 6 | [ZhongY API](https://openprice.club/relay/site/ai-zyyun-xyz)（ai.zyyun.xyz） | 0.1x | 67% | 100% | 207 |
+| 7 | [星盘](https://openprice.club/relay/site/xingpan-site)（xingpan.site） | 0.1x | 67% | 100% | 169 |
+| 8 | [汪汪の中转站](https://openprice.club/relay/site/hyhawang-com)（api.hyhawang.com） | 0.1x | 67% | 100% | 165 |
+| 9 | [极刻 · ZeekAI](https://openprice.club/relay/site/zeekai-cc)（api.zeekai.cc） | 0.1x | 67% | 100% | 163 |
+| 10 | [x-llm](https://openprice.club/relay/site/x-llm-cc)（x-llm.cc） | 0.1x | 67% | 100% | 142 |
+| 11 | [EthanCode](https://openprice.club/relay/site/ethancode-xyz)（api.ethancode.xyz） | 0.1x | 67% | 100% | 136 |
+| 12 | [AI-ONE](https://openprice.club/relay/site/ai-one-vip)（ai-one.vip） | 0.1x | 67% | 100% | 130 |
+| 13 | [Coder API](https://openprice.club/relay/site/api2-qlhazycoder-top)（api2.qlhazycoder.top） | 0.1x | 67% | 100% | 127 |
+| 14 | [Pixel API](https://openprice.club/relay/site/ai-pixel-online)（api.ai-pixel.online） | 0.1x | 67% | 100% | 123 |
+| 15 | [云影 API](https://openprice.club/relay/site/zl-yyapi-cloud)（zl.yyapi.cloud） | 0.1x | 67% | 100% | 117 |
+| 16 | [羚羊AI](https://openprice.club/relay/site/mv88-cn)（mv88.cn） | 0.1x | 67% | 100% | 115 |
+| 17 | [DunDun · 吨吨](https://openprice.club/relay/site/dunduntoken-com)（dunduntoken.com） | 0.1x | 67% | 100% | 112 |
+| 18 | [GreatWall Link](https://openprice.club/relay/site/greatwalllink-top)（greatwalllink.top） | 0.1x | 67% | 100% | 112 |
+| 19 | [ZLKpro api](https://openprice.club/relay/site/zlkpro-tech)（zlkpro.tech） | 0.1x | 67% | 100% | 111 |
 | 20 | [豆角API](https://openprice.club/relay/site/apihub-hangfeizk-com)（apihub.hangfeizk.com） | 0.1x | 67% | 100% | 105 |
 
-完整排名（2,159 家）、每家的分组价格和官方价对照：**[OpenPrice · GPT API 中转站排行](https://openprice.club/relay/gpt)**（每小时更新）。
+完整排名（2,158 家）、每家的分组价格和官方价对照：**[OpenPrice · GPT API 中转站排行](https://openprice.club/relay/gpt)**（每小时更新）。
 
 ## 常见问题
 

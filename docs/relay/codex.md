@@ -6,7 +6,7 @@ description: "Codex 用哪家中转站便宜：1,675 家中转站有 GPT-6.2 Sol
 
 # Codex 中转站价格行情（2026年12月）
 
-截至 2026-12-08 18:00（北京时间），**1,675 家中转站有 GPT-6.2 Sol 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥13.4、输出 ¥66.8；中转**最低输入 ¥0.2**、中位 ¥0.5。最便宜的三家：Pixel API（api.ai-pixel.online，输入 ¥0.2）、1pkAPI（1pkapi.com，输入 ¥0.2）、ACEO AI（aceoai.com，输入 ¥0.2）。
+截至 2026-12-08 19:43（北京时间），**1,675 家中转站有 GPT-6.2 Sol 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥13.4、输出 ¥66.8；中转**最低输入 ¥0.2**、中位 ¥0.5。最便宜的三家：Pixel API（api.ai-pixel.online，输入 ¥0.2）、1pkAPI（1pkapi.com，输入 ¥0.2）、ACEO AI（aceoai.com，输入 ¥0.2）。
 
 ## Codex 中转站前 20 名（GPT-6.2 Sol，元 / 百万词元）
 
