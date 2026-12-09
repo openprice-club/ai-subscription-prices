@@ -1,42 +1,42 @@
 ---
 permalink: /gpt-pro/
-title: "ChatGPT Pro 多少钱？卡网最低 ¥330，代充 / 成品号 / 卡密价格对比（2026-12-08）"
-description: "ChatGPT Pro 在 218 家卡网有货，最低 ¥330。代充最低 ¥615，成品号最低 ¥330，卡密最低 ¥610，车位 / 拼车最低 ¥699，长质保最低 ¥430。每日同步自 OpenPrice（openprice.club）。"
+title: "ChatGPT Pro 多少钱？卡网最低 ¥311，代充 / 成品号 / 卡密价格对比（2026-12-09）"
+description: "ChatGPT Pro 在 217 家卡网有货，最低 ¥311。代充最低 ¥615，成品号最低 ¥311，卡密最低 ¥610，车位 / 拼车最低 ¥699，长质保最低 ¥432。每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # ChatGPT Pro 卡网价格（每日更新）
 
-截至 2026-12-08 19:43（北京时间），[OpenPrice](https://openprice.club) 统计到 **218 家卡网店铺有 ChatGPT Pro 现货**（552 条有货报价），有货最低 **¥330**（成品号）。
+截至 2026-12-09 20:24（北京时间），[OpenPrice](https://openprice.club) 统计到 **217 家卡网店铺有 ChatGPT Pro 现货**（540 条有货报价），有货最低 **¥311**（成品号）。
 
 | 买法 | 是什么 | 有货最低价 | 有货店铺 | 逐家比价 |
 | --- | --- | ---: | ---: | --- |
-| 代充 | 用你自己的账号开通或续费 | ¥615 | 107 | [ChatGPT Pro 代充比价](https://openprice.club/subscriptions/gpt-pro/topup) |
-| 成品号 | 店家给一个已开通的账号 | ¥330 | 15 | [ChatGPT Pro 成品号比价](https://openprice.club/subscriptions/gpt-pro/account) |
-| 卡密 | 兑换码，自己去官网兑换 | ¥610 | 126 | [ChatGPT Pro 卡密比价](https://openprice.club/subscriptions/gpt-pro/cdk) |
+| 代充 | 用你自己的账号开通或续费 | ¥615 | 106 | [ChatGPT Pro 代充比价](https://openprice.club/subscriptions/gpt-pro/topup) |
+| 成品号 | 店家给一个已开通的账号 | ¥311 | 18 | [ChatGPT Pro 成品号比价](https://openprice.club/subscriptions/gpt-pro/account) |
+| 卡密 | 兑换码，自己去官网兑换 | ¥610 | 125 | [ChatGPT Pro 卡密比价](https://openprice.club/subscriptions/gpt-pro/cdk) |
 | 车位 / 拼车 | 和别人合用一个会员 | ¥699 | 1 | [全部报价](https://openprice.club/subscriptions/gpt-pro) |
-| 长质保 | 商品写明质保 28 天以上 | ¥430 | 113 | [ChatGPT Pro 长质保比价](https://openprice.club/subscriptions/gpt-pro/warranty) |
+| 长质保 | 商品写明质保 28 天以上 | ¥432 | 112 | [ChatGPT Pro 长质保比价](https://openprice.club/subscriptions/gpt-pro/warranty) |
 
 每家店的价格、库存、核对时间和购买链接：**[OpenPrice · ChatGPT Pro 价格对比](https://openprice.club/subscriptions/gpt-pro)**（每小时更新）。
 
 ## 常见问题
 
 **ChatGPT Pro 在卡网最便宜多少钱？**  
-2026-12-08 有货最低 ¥330，是成品号。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
+2026-12-09 有货最低 ¥311，是成品号。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
 
 **代充、成品号、卡密有什么区别？**  
 代充是给你自己的账号开通，账号和记录都是你的；成品号是店家给的现成账号，便宜但账号不归你；卡密是兑换码。详细对比见 [代充、成品号、卡密、车位有什么区别](https://openprice.club/guide/delivery-types)。
 
 **这些价格从哪来？**  
-来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1799 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
+来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1789 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
 
 ## 同系列
 
-- [ChatGPT Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-plus/)：有货最低 ¥11.88，1186 家有货
-- [ChatGPT Pro 100 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-100/)：有货最低 ¥400，932 家有货
-- [ChatGPT Pro 200 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-200/)：有货最低 ¥585，918 家有货
+- [ChatGPT Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-plus/)：有货最低 ¥11.7，1190 家有货
+- [ChatGPT Pro 100 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-100/)：有货最低 ¥375，918 家有货
+- [ChatGPT Pro 200 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-200/)：有货最低 ¥590，916 家有货
 - [ChatGPT Go 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-go/)：有货最低 ¥18，429 家有货
-- [ChatGPT Team 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-team/)：有货最低 ¥8，422 家有货
-- [ChatGPT Pro 500 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-500/)：有货最低 ¥1242，417 家有货
-- [ChatGPT Team 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-team-5x/)：有货最低 ¥36，67 家有货
+- [ChatGPT Pro 500 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-500/)：有货最低 ¥1500，406 家有货
+- [ChatGPT Team 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-team/)：有货最低 ¥5.5，395 家有货
+- [ChatGPT Team 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-team-5x/)：有货最低 ¥27.76，112 家有货
 
 [← 全部 AI 订阅卡网最低价](https://openprice-club.github.io/ai-subscription-prices/) · [OpenPrice 首页](https://openprice.club/) · [购买指南](https://openprice.club/guide)
