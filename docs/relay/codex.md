@@ -1,12 +1,12 @@
 ---
 permalink: /relay/codex/
 title: "Codex 中转站价格行情（2026年12月）：GPT-6.2 Sol 最低 ¥0.2 / 百万词元，前 20 家"
-description: "Codex 用哪家中转站便宜：1,677 家中转站有 GPT-6.2 Sol 报价，每百万词元输入最低 ¥0.2、中位 ¥0.5，官方 ¥13.4。前 20 家的输入、输出、缓存价，每日同步自 OpenPrice。"
+description: "Codex 用哪家中转站便宜：1,680 家中转站有 GPT-6.2 Sol 报价，每百万词元输入最低 ¥0.2、中位 ¥0.5，官方 ¥13.4。前 20 家的输入、输出、缓存价，每日同步自 OpenPrice。"
 ---
 
 # Codex 中转站价格行情（2026年12月）
 
-截至 2026-12-09 20:24（北京时间），**1,677 家中转站有 GPT-6.2 Sol 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥13.4、输出 ¥66.8；中转**最低输入 ¥0.2**、中位 ¥0.5。最便宜的三家：Pixel API（api.ai-pixel.online，输入 ¥0.2）、1pkAPI（1pkapi.com，输入 ¥0.2）、ACEO AI（aceoai.com，输入 ¥0.2）。
+截至 2026-12-10 00:04（北京时间），**1,680 家中转站有 GPT-6.2 Sol 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥13.4、输出 ¥66.8；中转**最低输入 ¥0.2**、中位 ¥0.5。最便宜的三家：Pixel API（api.ai-pixel.online，输入 ¥0.2）、1pkAPI（1pkapi.com，输入 ¥0.2）、ACEO AI（aceoai.com，输入 ¥0.2）。
 
 ## Codex 中转站前 20 名（GPT-6.2 Sol，元 / 百万词元）
 
@@ -26,12 +26,12 @@ description: "Codex 用哪家中转站便宜：1,677 家中转站有 GPT-6.2 Sol
 | 12 | [DuckCoding](https://openprice.club/relay/site/duckcoding-ai)（www.duckcoding.ai） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 13 | [EthanCode](https://openprice.club/relay/site/ethancode-xyz)（api.ethancode.xyz） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 14 | [Feng API](https://openprice.club/relay/site/fengai-cloud)（fengai.cloud） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 15 | [GreatWall Link](https://openprice.club/relay/site/gwlink-cc)（gwlink.cc） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 16 | [Hoviw API](https://openprice.club/relay/site/ai-hoviw-com)（ai.hoviw.com） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 17 | [iKun AI](https://openprice.club/relay/site/ikunai-xyz)（ikunai.xyz） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 18 | [JBB 金贝贝](https://openprice.club/relay/site/fc-bdu-pages-dev)（fc-bdu.pages.dev） | ¥0.2 | ¥1 | ¥0.02 | 100% |
-| 19 | [MeMe API](https://openprice.club/relay/site/memeapi-top)（memeapi.top） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 20 | [ModNex](https://openprice.club/relay/site/modnex-cc)（modnex.cc） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 15 | [FURRY API](https://openprice.club/relay/site/furryforum-com)（api.furryforum.com） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 16 | [GreatWall Link](https://openprice.club/relay/site/gwlink-cc)（gwlink.cc） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 17 | [Hoviw API](https://openprice.club/relay/site/ai-hoviw-com)（ai.hoviw.com） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 18 | [iKun AI](https://openprice.club/relay/site/ikunai-xyz)（ikunai.xyz） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 19 | [JBB 金贝贝](https://openprice.club/relay/site/fc-bdu-pages-dev)（fc-bdu.pages.dev） | ¥0.2 | ¥1 | ¥0.02 | 100% |
+| 20 | [MeMe API](https://openprice.club/relay/site/memeapi-top)（memeapi.top） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 
 完整排名和第二档模型的价格：**[OpenPrice · Codex 中转站价格榜](https://openprice.club/relay/codex)**（每小时更新）。Codex 的长任务里缓存读取占大部分用量，缓存价比输入价更影响月花费。
 
