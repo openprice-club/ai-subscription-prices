@@ -60,7 +60,7 @@ const relayTable = [
 const intro = [
   `> ChatGPT Plus、Claude Pro / Max、Gemini、Grok、Cursor 等 AI 订阅在各家卡网（发卡网）的最低价，按代充、成品号、卡密、车位分开列；另附 API 中转站各模型系列的倍率。数据来自 [OpenPrice](${SITE})（AI 订阅比价，每小时采集 ${plans.shops} 家店铺、${plans.offers} 条报价），本仓库每天自动同步一次。`,
   '',
-  `数据更新：${updated}（北京时间） · 网页版：[openprice.club](${SITE}) · 许可：CC BY 4.0（署名 OpenPrice，附链接）`,
+  `数据更新：${updated}（北京时间） · 网页版：[openprice.club](${SITE}) · 许可：[CC BY-NC 4.0](https://github.com/${OWNER}/${REPO}/blob/main/LICENSE)（署名 OpenPrice，附链接；仅限非商业使用）`,
 ];
 
 const body = [
@@ -255,7 +255,7 @@ const relayHub = [
   '## 数据与口径',
   '',
   `- 每小时读取各中转站公开的定价接口，实际倍率 = 充值比例 × 分组倍率；Claude、GPT、Gemini、Grok 低于 0.1x、其余低于 0.05x 的分组不计入。规则见 [数据说明](${SITE}/methodology)。`,
-  `- 数据文件：[relay.json](https://github.com/${OWNER}/${REPO}/blob/main/data/relay.json)（CC BY 4.0，署名 OpenPrice）。`,
+  `- 数据文件：[relay.json](https://github.com/${OWNER}/${REPO}/blob/main/data/relay.json)（CC BY-NC 4.0，署名 OpenPrice，仅限非商业使用）。`,
   `- 指南：[中转站倍率怎么算](${SITE}/guide/relay-ratio) · [Claude Code 怎么接中转站](${SITE}/guide/claude-code-relay) · [Codex 怎么接中转站](${SITE}/guide/codex-relay) · [中转站靠不靠谱](${SITE}/guide/relay-safety) · [中转站比价网站有哪些](${SITE}/guide/relay-price-sites)`,
   '',
   `[← AI 订阅卡网最低价](${PAGES}) · [OpenPrice 中转站价格榜](${SITE}/)`,

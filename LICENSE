@@ -1,6 +1,11 @@
-CC BY 4.0（署名：OpenPrice，https://openprice.club）
+CC BY-NC 4.0（署名—非商业性使用：OpenPrice，https://openprice.club）
 
-本仓库的数据和文字按 Creative Commons Attribution 4.0 International 许可发布：
-https://creativecommons.org/licenses/by/4.0/deed.zh-hans
+自 2026-12-10 起，本仓库的数据和文字按 Creative Commons Attribution-NonCommercial 4.0 International 许可发布：
+https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans
+法律文本：https://creativecommons.org/licenses/by-nc/4.0/legalcode.zh-hans
 
-转载、引用请注明来源 OpenPrice 并附 https://openprice.club 链接。scripts/ 下的代码按 MIT 许可。
+可以：个人研究、学习、写文章或做非商业分析时复制、转载、改编，须注明来源 OpenPrice 并附 https://openprice.club 链接。
+不可以：用于商业用途，包括但不限于搬到其他比价站、卡网导航、中转站导航，或用来给自己的店铺、中转站定价和引流。
+商业使用请先联系：yanwancy@qq.com
+
+scripts/ 下的代码仍按 MIT 许可。

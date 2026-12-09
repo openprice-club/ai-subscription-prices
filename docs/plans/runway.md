@@ -1,12 +1,12 @@
 ---
 permalink: /runway/
-title: "Runway 多少钱？卡网最低 ¥180，代充 / 成品号 / 卡密价格对比（2026-12-09）"
+title: "Runway 多少钱？卡网最低 ¥180，代充 / 成品号 / 卡密价格对比（2026-12-10）"
 description: "Runway 在 30 家卡网有货，最低 ¥180。卡密最低 ¥605，长质保最低 ¥432。每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Runway 卡网价格（每日更新）
 
-截至 2026-12-09 20:24（北京时间），[OpenPrice](https://openprice.club) 统计到 **30 家卡网店铺有 Runway 现货**（41 条有货报价），有货最低 **¥180**。
+截至 2026-12-10 00:04（北京时间），[OpenPrice](https://openprice.club) 统计到 **30 家卡网店铺有 Runway 现货**（41 条有货报价），有货最低 **¥180**。
 
 | 买法 | 是什么 | 有货最低价 | 有货店铺 | 逐家比价 |
 | --- | --- | ---: | ---: | --- |
@@ -18,12 +18,12 @@ description: "Runway 在 30 家卡网有货，最低 ¥180。卡密最低 ¥605�
 ## 常见问题
 
 **Runway 在卡网最便宜多少钱？**  
-2026-12-09 有货最低 ¥180。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
+2026-12-10 有货最低 ¥180。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
 
 **代充、成品号、卡密有什么区别？**  
 代充是给你自己的账号开通，账号和记录都是你的；成品号是店家给的现成账号，便宜但账号不归你；卡密是兑换码。详细对比见 [代充、成品号、卡密、车位有什么区别](https://openprice.club/guide/delivery-types)。
 
 **这些价格从哪来？**  
-来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1789 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
+来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1783 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
 
 [← 全部 AI 订阅卡网最低价](https://openprice-club.github.io/ai-subscription-prices/) · [OpenPrice 首页](https://openprice.club/) · [购买指南](https://openprice.club/guide)
