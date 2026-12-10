@@ -1,12 +1,12 @@
 ---
 permalink: /relay/claude-code/
 title: "Claude Code 中转站价格行情（2026年12月）：Opus 5.5 最低 ¥0.6 / 百万词元，前 20 家"
-description: "Claude Code 用哪家中转站便宜：1,711 家中转站有 Opus 5.5 报价，每百万词元输入最低 ¥0.6、中位 ¥2.68，官方 ¥26.7。前 20 家的输入、输出、缓存价，每日同步自 OpenPrice。"
+description: "Claude Code 用哪家中转站便宜：1,709 家中转站有 Opus 5.5 报价，每百万词元输入最低 ¥0.6、中位 ¥2.78，官方 ¥26.7。前 20 家的输入、输出、缓存价，每日同步自 OpenPrice。"
 ---
 
 # Claude Code 中转站价格行情（2026年12月）
 
-截至 2026-12-10 00:04（北京时间），**1,711 家中转站有 Opus 5.5 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥26.7、输出 ¥133.7；中转**最低输入 ¥0.6**、中位 ¥2.68。最便宜的三家：ZLKpro api（zlkpro.tech，输入 ¥0.6）、Oba ai（api.oba.net，输入 ¥0.6）、77code（doce.77code.fun，输入 ¥0.6）。
+截至 2026-12-10 23:19（北京时间），**1,709 家中转站有 Opus 5.5 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥26.7、输出 ¥133.7；中转**最低输入 ¥0.6**、中位 ¥2.78。最便宜的三家：ZLKpro api（zlkpro.tech，输入 ¥0.6）、Oba ai（api.oba.net，输入 ¥0.6）、77code（doce.77code.fun，输入 ¥0.6）。
 
 ## Claude Code 中转站前 20 名（Opus 5.5，元 / 百万词元）
 
