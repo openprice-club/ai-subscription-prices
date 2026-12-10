@@ -1,12 +1,12 @@
 ---
 permalink: /relay/kimi/
-title: "Kimi 中转站价格行情（2026年12月）：最低 0.05x、中位 0.584x，前 20 家实际倍率"
-description: "Kimi API 中转站哪家便宜：1,787 家在线中转站支持 Kimi，实际倍率最低 0.05x、中位 0.584x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+title: "Kimi 中转站价格行情（2026年12月）：最低 0.05x、中位 0.6x，前 20 家实际倍率"
+description: "Kimi API 中转站哪家便宜：1,785 家在线中转站支持 Kimi，实际倍率最低 0.05x、中位 0.6x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Kimi 中转站价格行情（2026年12月）
 
-截至 2026-12-10 00:04（北京时间），[OpenPrice](https://openprice.club) 收录的 4,030 家在线 API 中转站里，**1,787 家支持 Kimi**，实际倍率**最低 0.05x、中位 0.584x**。最便宜的三家：ZhongY API（ai.zyyun.xyz，0.05x）、momo（momoapi.xin，0.05x）、Sixoner AI中转站（sub.sixoner.com，0.05x）。
+截至 2026-12-10 23:19（北京时间），[OpenPrice](https://openprice.club) 收录的 4,023 家在线 API 中转站里，**1,785 家支持 Kimi**，实际倍率**最低 0.05x、中位 0.6x**。最便宜的三家：ZhongY API（ai.zyyun.xyz，0.05x）、momo（momoapi.xin，0.05x）、Sixoner AI中转站（sub.sixoner.com，0.05x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -14,28 +14,28 @@ description: "Kimi API 中转站哪家便宜：1,787 家在线中转站支持 Ki
 
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [ZhongY API](https://openprice.club/relay/site/ai-zyyun-xyz)（ai.zyyun.xyz） | 0.05x | 91% | 100% | 212 |
-| 2 | [momo](https://openprice.club/relay/site/momoapi-xin)（momoapi.xin） | 0.05x | 91% | 100% | 190 |
-| 3 | [Sixoner AI中转站](https://openprice.club/relay/site/sub-sixoner-com)（sub.sixoner.com） | 0.05x | 91% | 100% | 149 |
-| 4 | [ZLKpro api](https://openprice.club/relay/site/zlkpro-tech)（zlkpro.tech） | 0.05x | 91% | 100% | 124 |
-| 5 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | 0.05x | 91% | 100% | 85 |
-| 6 | [派大星](https://openprice.club/relay/site/aigo0-com)（api.aigo0.com） | 0.05x | 91% | 100% | 83 |
-| 7 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.05x | 91% | 100% | 59 |
-| 8 | [Sub2API](https://openprice.club/relay/site/qwer069-com)（qwer069.com） | 0.05x | 91% | 100% | 20 |
-| 9 | [百分之五](https://openprice.club/relay/site/ai-hdd-sb)（ai.hdd.sb） | 0.05x | 91% | 100% | 15 |
-| 10 | [木瓜 API](https://openprice.club/relay/site/mugua-link)（api.mugua.link） | 0.05x | 91% | 100% | 48 |
-| 11 | [毛豆API](https://openprice.club/relay/site/maodouapi-cc)（maodouapi.cc） | 0.05x | 91% | 100% | 76 |
-| 12 | [星舟API](https://openprice.club/relay/site/ai-070798-xyz)（ai.070798.xyz） | 0.05x | 91% | 100% | 61 |
-| 13 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 91% | 100% | 179 |
-| 14 | [421](https://openprice.club/relay/site/token-54421666-xyz)（token.54421666.xyz） | 0.05x | 91% | 100% | 72 |
-| 15 | [Kimera奇美拉 API](https://openprice.club/relay/site/kimera-cc)（kimera.cc） | 0.05x | 91% | 100% | 126 |
-| 16 | [AI算力超市](https://openprice.club/relay/site/aiapi-market)（aiapi.market） | 0.05x | 91% | 100% | 327 |
-| 17 | [olithm.com](https://openprice.club/relay/site/olithm-com)（olithm.com） | 0.05x | 91% | 91% | 49 |
-| 18 | [平价api](https://openprice.club/relay/site/asdfas-party)（api.asdfas.party） | 0.05x | 91% | 84% | 90 |
-| 19 | [DD批发站](https://openprice.club/relay/site/ddl-ddpapi-top)（ddl.ddpapi.top） | 0.055x | 91% | 99% | 176 |
-| 20 | [世界树-艾朵](https://openprice.club/relay/site/eido-top)（api.eido.top） | 0.0559x | 90% | 100% | 1490 |
+| 1 | [ZhongY API](https://openprice.club/relay/site/ai-zyyun-xyz)（ai.zyyun.xyz） | 0.05x | 92% | 100% | 213 |
+| 2 | [momo](https://openprice.club/relay/site/momoapi-xin)（momoapi.xin） | 0.05x | 92% | 100% | 189 |
+| 3 | [Sixoner AI中转站](https://openprice.club/relay/site/sub-sixoner-com)（sub.sixoner.com） | 0.05x | 92% | 100% | 144 |
+| 4 | [ZLKpro api](https://openprice.club/relay/site/zlkpro-tech)（zlkpro.tech） | 0.05x | 92% | 100% | 124 |
+| 5 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | 0.05x | 92% | 100% | 85 |
+| 6 | [派大星](https://openprice.club/relay/site/aigo0-com)（api.aigo0.com） | 0.05x | 92% | 100% | 83 |
+| 7 | [Sub2API](https://openprice.club/relay/site/qwer069-com)（qwer069.com） | 0.05x | 92% | 100% | 20 |
+| 8 | [百分之五](https://openprice.club/relay/site/ai-hdd-sb)（ai.hdd.sb） | 0.05x | 92% | 100% | 15 |
+| 9 | [木瓜 API](https://openprice.club/relay/site/mugua-link)（api.mugua.link） | 0.05x | 92% | 100% | 48 |
+| 10 | [毛豆API](https://openprice.club/relay/site/maodouapi-cc)（maodouapi.cc） | 0.05x | 92% | 100% | 76 |
+| 11 | [星舟API](https://openprice.club/relay/site/ai-070798-xyz)（ai.070798.xyz） | 0.05x | 92% | 100% | 61 |
+| 12 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 92% | 100% | 179 |
+| 13 | [Mcapple HUB](https://openprice.club/relay/site/mcapple-top)（api.mcapple.top） | 0.05x | 92% | 100% | 82 |
+| 14 | [421](https://openprice.club/relay/site/token-54421666-xyz)（token.54421666.xyz） | 0.05x | 92% | 100% | 72 |
+| 15 | [Kimera奇美拉 API](https://openprice.club/relay/site/kimera-cc)（kimera.cc） | 0.05x | 92% | 100% | 126 |
+| 16 | [AI算力超市](https://openprice.club/relay/site/aiapi-market)（aiapi.market） | 0.05x | 92% | 100% | 336 |
+| 17 | [olithm.com](https://openprice.club/relay/site/olithm-com)（olithm.com） | 0.05x | 92% | 97% | 49 |
+| 18 | [平价api](https://openprice.club/relay/site/asdfas-party)（api.asdfas.party） | 0.05x | 92% | 96% | 90 |
+| 19 | [世界树-艾朵](https://openprice.club/relay/site/eido-top)（api.eido.top） | 0.0559x | 91% | 100% | 1490 |
+| 20 | [Super Subscribe](https://openprice.club/relay/site/supersubscribe689-com)（supersubscribe689.com） | 0.057x | 91% | 100% | 51 |
 
-完整排名（1,314 家）、每家的分组价格和官方价对照：**[OpenPrice · Kimi API 中转站排行](https://openprice.club/relay/kimi)**（每小时更新）。
+完整排名（1,309 家）、每家的分组价格和官方价对照：**[OpenPrice · Kimi API 中转站排行](https://openprice.club/relay/kimi)**（每小时更新）。
 
 ## 常见问题
 
