@@ -6,7 +6,7 @@ description: "Claude API 中转站哪家便宜：2,636 家在线中转站支持 
 
 # Claude 中转站价格行情（2026年12月）
 
-截至 2026-12-10 23:19（北京时间），[OpenPrice](https://openprice.club) 收录的 4,023 家在线 API 中转站里，**2,636 家支持 Claude**，实际倍率**最低 0.1x、中位 0.6x**。最便宜的三家：RouteEasy（api.routeeasy.ai，0.1x）、deepkey.top（us.deepkey.top，0.1x）、词元神 - 全球AI聚合平台（api.ciyuanshen.top，0.1x）。
+截至 2026-12-12 00:20（北京时间），[OpenPrice](https://openprice.club) 收录的 4,015 家在线 API 中转站里，**2,636 家支持 Claude**，实际倍率**最低 0.1x、中位 0.6x**。最便宜的三家：RouteEasy（api.routeeasy.ai，0.1x）、deepkey.top（us.deepkey.top，0.1x）、词元神 - 全球AI聚合平台（api.ciyuanshen.top，0.1x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -15,32 +15,32 @@ description: "Claude API 中转站哪家便宜：2,636 家在线中转站支持 
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
 | 1 | [RouteEasy](https://openprice.club/relay/site/routeeasy-ai)（api.routeeasy.ai） | 0.1x | 83% | 100% | 515 |
-| 2 | [deepkey.top](https://openprice.club/relay/site/us-deepkey-top)（us.deepkey.top） | 0.1x | 83% | 100% | 383 |
-| 3 | [词元神 - 全球AI聚合平台](https://openprice.club/relay/site/ciyuanshen-top)（api.ciyuanshen.top） | 0.1x | 83% | 100% | 266 |
-| 4 | [ZhongY API](https://openprice.club/relay/site/ai-zyyun-xyz)（ai.zyyun.xyz） | 0.1x | 83% | 100% | 213 |
-| 5 | [河图](https://openprice.club/relay/site/hetune-top)（api.hetune.top） | 0.1x | 83% | 100% | 192 |
-| 6 | [VibeLearning](https://openprice.club/relay/site/vibelearning-top)（api.vibelearning.top） | 0.1x | 83% | 100% | 183 |
+| 2 | [deepkey.top](https://openprice.club/relay/site/us-deepkey-top)（us.deepkey.top） | 0.1x | 83% | 100% | 397 |
+| 3 | [词元神 - 全球AI聚合平台](https://openprice.club/relay/site/ciyuanshen-top)（api.ciyuanshen.top） | 0.1x | 83% | 100% | 270 |
+| 4 | [ZhongY API](https://openprice.club/relay/site/ai-zyyun-xyz)（ai.zyyun.xyz） | 0.1x | 83% | 100% | 206 |
+| 5 | [河图](https://openprice.club/relay/site/hetune-top)（api.hetune.top） | 0.1x | 83% | 100% | 194 |
+| 6 | [VibeLearning](https://openprice.club/relay/site/vibelearning-top)（api.vibelearning.top） | 0.1x | 83% | 100% | 189 |
 | 7 | [ClaudeHub](https://openprice.club/relay/site/qinzhiai-com)（qinzhiai.com） | 0.1x | 83% | 100% | 177 |
-| 8 | [神盾 API](https://openprice.club/relay/site/shendun-vip)（shendun.vip） | 0.1x | 83% | 100% | 167 |
-| 9 | [夜总会](https://openprice.club/relay/site/yezonghui-org)（api.yezonghui.org） | 0.1x | 83% | 100% | 164 |
-| 10 | [YUapi](https://openprice.club/relay/site/yuaiapi-com)（yuaiapi.com） | 0.1x | 83% | 100% | 163 |
-| 11 | [codex666ai](https://openprice.club/relay/site/codex666ai-com)（api.codex666ai.com） | 0.1x | 83% | 100% | 155 |
-| 12 | [Token101](https://openprice.club/relay/site/token101-site)（token101.site） | 0.1x | 83% | 100% | 150 |
-| 13 | [Sixoner AI中转站](https://openprice.club/relay/site/sub-sixoner-com)（sub.sixoner.com） | 0.1x | 83% | 100% | 144 |
-| 14 | [PureAI](https://openprice.club/relay/site/pureai-ink)（api.pureai.ink） | 0.1x | 83% | 100% | 128 |
-| 15 | [WorldCodes](https://openprice.club/relay/site/worldcodes-online)（worldcodes.online） | 0.1x | 83% | 100% | 128 |
-| 16 | [Model101](https://openprice.club/relay/site/model101-cf-cdn-site)（model101.cf-cdn.site） | 0.1x | 83% | 100% | 125 |
-| 17 | [ZLKpro api](https://openprice.club/relay/site/zlkpro-tech)（zlkpro.tech） | 0.1x | 83% | 100% | 124 |
-| 18 | [EthanCode](https://openprice.club/relay/site/ethancode-xyz)（api.ethancode.xyz） | 0.1x | 83% | 100% | 119 |
-| 19 | [Pixel API](https://openprice.club/relay/site/ai-pixel-online)（api.ai-pixel.online） | 0.1x | 83% | 100% | 115 |
-| 20 | [GreatWall Link](https://openprice.club/relay/site/gwlink-cc)（gwlink.cc） | 0.1x | 83% | 100% | 113 |
+| 8 | [夜总会](https://openprice.club/relay/site/yezonghui-org)（api.yezonghui.org） | 0.1x | 83% | 100% | 164 |
+| 9 | [YUapi](https://openprice.club/relay/site/yuaiapi-com)（api.yuaiapi.com） | 0.1x | 83% | 100% | 163 |
+| 10 | [codex666ai](https://openprice.club/relay/site/codex666ai-com)（codex666ai.com） | 0.1x | 83% | 100% | 159 |
+| 11 | [Token101](https://openprice.club/relay/site/token101-site)（token101.site） | 0.1x | 83% | 100% | 149 |
+| 12 | [Sixoner AI中转站](https://openprice.club/relay/site/sub-sixoner-com)（sub.sixoner.com） | 0.1x | 83% | 100% | 146 |
+| 13 | [CaMeL ToB](https://openprice.club/relay/site/b-kr777-top)（b.kr777.top） | 0.1x | 83% | 100% | 130 |
+| 14 | [WorldCodes](https://openprice.club/relay/site/worldcodes-online)（worldcodes.online） | 0.1x | 83% | 100% | 128 |
+| 15 | [Model101](https://openprice.club/relay/site/model101-cf-cdn-site)（model101.cf-cdn.site） | 0.1x | 83% | 100% | 123 |
+| 16 | [EthanCode](https://openprice.club/relay/site/ethancode-xyz)（api.ethancode.xyz） | 0.1x | 83% | 100% | 120 |
+| 17 | [Pixel API](https://openprice.club/relay/site/ai-pixel-online)（api.ai-pixel.online） | 0.1x | 83% | 100% | 118 |
+| 18 | [GreatWall Link](https://openprice.club/relay/site/gwlink-cc)（gwlink.cc） | 0.1x | 83% | 100% | 113 |
+| 19 | [Codework 按量计费站](https://openprice.club/relay/site/coding101-site)（coding101.site） | 0.1x | 83% | 100% | 104 |
+| 20 | [Codework API 订阅站](https://openprice.club/relay/site/codeworksta-com)（codeworksta.com） | 0.1x | 83% | 100% | 101 |
 
-完整排名（1,969 家）、每家的分组价格和官方价对照：**[OpenPrice · Claude API 中转站排行](https://openprice.club/relay/claude)**（每小时更新）。
+完整排名（1,973 家）、每家的分组价格和官方价对照：**[OpenPrice · Claude API 中转站排行](https://openprice.club/relay/claude)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 Claude 中转站最便宜？**  
-2026-12-10 实际倍率最低的是 RouteEasy（api.routeeasy.ai，0.1x）、deepkey.top（us.deepkey.top，0.1x）、词元神 - 全球AI聚合平台（api.ciyuanshen.top，0.1x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2026-12-12 实际倍率最低的是 RouteEasy（api.routeeasy.ai，0.1x）、deepkey.top（us.deepkey.top，0.1x）、词元神 - 全球AI聚合平台（api.ciyuanshen.top，0.1x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **Claude 中转站能接哪些工具？**  
 常见用法：Claude Code、Cursor、Cherry Studio。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。
