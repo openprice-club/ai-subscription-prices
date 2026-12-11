@@ -1,28 +1,28 @@
 ---
 permalink: /relay/
 title: "API 中转站价格行情（2026年12月）：Claude、GPT、Gemini 等 8 个系列最低与中位倍率"
-description: "4,023 家在线 API 中转站的实际倍率行情：Claude、GPT（Codex）、Gemini、Grok、DeepSeek、GLM、Kimi、Qwen 各系列最低和中位倍率、前 20 名，Claude Code 和 Codex 专项价格。每日同步自 OpenPrice（openprice.club）。"
+description: "4,015 家在线 API 中转站的实际倍率行情：Claude、GPT（Codex）、Gemini、Grok、DeepSeek、GLM、Kimi、Qwen 各系列最低和中位倍率、前 20 名，Claude Code 和 Codex 专项价格。每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # API 中转站价格行情（2026年12月）
 
-截至 2026-12-10 23:19（北京时间），[OpenPrice](https://openprice.club) 收录 **4,023 家在线 API 中转站**，其中 3,642 家近期可用性 99% 以上。各模型系列的实际倍率（每消耗官方 1 美元额度付多少人民币）：
+截至 2026-12-12 00:20（北京时间），[OpenPrice](https://openprice.club) 收录 **4,015 家在线 API 中转站**，其中 3,572 家近期可用性 99% 以上。各模型系列的实际倍率（每消耗官方 1 美元额度付多少人民币）：
 
 | 模型系列 | 在线中转站 | 最低倍率 | 中位倍率 | 前 20 名 |
 | --- | ---: | ---: | ---: | --- |
 | [Claude](https://openprice.club/relay/claude) | 2636 | 0.1x | 0.6x | [Claude 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/claude/) |
-| [GPT](https://openprice.club/relay/gpt) | 2853 | 0.1x | 0.3x | [GPT 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/gpt/) |
-| [Gemini](https://openprice.club/relay/gemini) | 2129 | 0.1x | 0.75x | [Gemini 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/gemini/) |
-| [Grok](https://openprice.club/relay/grok) | 1768 | 0.1x | 0.3x | [Grok 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/grok/) |
-| [DeepSeek](https://openprice.club/relay/deepseek) | 2249 | 0.05x | 0.5x | [DeepSeek 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/deepseek/) |
-| [GLM](https://openprice.club/relay/glm) | 1884 | 0.05x | 0.55x | [GLM 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/glm/) |
-| [Kimi](https://openprice.club/relay/kimi) | 1785 | 0.05x | 0.6x | [Kimi 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/kimi/) |
-| [Qwen](https://openprice.club/relay/qwen) | 1181 | 0.05x | 0.7x | [Qwen 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/qwen/) |
+| [GPT](https://openprice.club/relay/gpt) | 2851 | 0.1x | 0.3x | [GPT 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/gpt/) |
+| [Gemini](https://openprice.club/relay/gemini) | 2126 | 0.1x | 0.8x | [Gemini 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/gemini/) |
+| [Grok](https://openprice.club/relay/grok) | 1772 | 0.1x | 0.3x | [Grok 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/grok/) |
+| [DeepSeek](https://openprice.club/relay/deepseek) | 2233 | 0.05x | 0.5x | [DeepSeek 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/deepseek/) |
+| [GLM](https://openprice.club/relay/glm) | 1877 | 0.05x | 0.5x | [GLM 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/glm/) |
+| [Kimi](https://openprice.club/relay/kimi) | 1773 | 0.05x | 0.54x | [Kimi 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/kimi/) |
+| [Qwen](https://openprice.club/relay/qwen) | 1178 | 0.05x | 0.75x | [Qwen 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/qwen/) |
 
 ## 按工具
 
-- [Claude Code 中转站价格行情](https://openprice-club.github.io/ai-subscription-prices/relay/claude-code/)：Opus 5.5 每百万词元输入最低 ¥0.6，1,709 家有报价
-- [Codex 中转站价格行情](https://openprice-club.github.io/ai-subscription-prices/relay/codex/)：GPT-6.2 Sol 每百万词元输入最低 ¥0.2，1,690 家有报价
+- [Claude Code 中转站价格行情](https://openprice-club.github.io/ai-subscription-prices/relay/claude-code/)：Opus 5.5 每百万词元输入最低 ¥0.6，1,720 家有报价
+- [Codex 中转站价格行情](https://openprice-club.github.io/ai-subscription-prices/relay/codex/)：GPT-6.2 Sol 每百万词元输入最低 ¥0.2，1,701 家有报价
 
 ## 数据与口径
 

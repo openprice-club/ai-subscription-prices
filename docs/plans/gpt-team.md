@@ -1,42 +1,42 @@
 ---
 permalink: /gpt-team/
-title: "ChatGPT Team 多少钱？卡网最低 ¥5.25，代充 / 成品号 / 卡密价格对比（2026-12-10）"
-description: "ChatGPT Team 在 399 家卡网有货，最低 ¥5.25。代充最低 ¥67.5，成品号最低 ¥5.25，卡密最低 ¥130，车位 / 拼车最低 ¥5.5，长质保最低 ¥28.6。每日同步自 OpenPrice（openprice.club）。"
+title: "ChatGPT Team 多少钱？卡网最低 ¥5.25，代充 / 成品号 / 卡密价格对比（2026-12-12）"
+description: "ChatGPT Team 在 386 家卡网有货，最低 ¥5.25。代充最低 ¥67.5，成品号最低 ¥6.38，卡密最低 ¥130，车位 / 拼车最低 ¥5.25，长质保最低 ¥12。每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # ChatGPT Team 卡网价格（每日更新）
 
-截至 2026-12-10 23:19（北京时间），[OpenPrice](https://openprice.club) 统计到 **399 家卡网店铺有 ChatGPT Team 现货**（1827 条有货报价），有货最低 **¥5.25**（成品号）。
+截至 2026-12-12 00:20（北京时间），[OpenPrice](https://openprice.club) 统计到 **386 家卡网店铺有 ChatGPT Team 现货**（1802 条有货报价），有货最低 **¥5.25**（车位 / 拼车）。
 
 | 买法 | 是什么 | 有货最低价 | 有货店铺 | 逐家比价 |
 | --- | --- | ---: | ---: | --- |
 | 代充 | 用你自己的账号开通或续费 | ¥67.5 | 10 | [ChatGPT Team 代充比价](https://openprice.club/subscriptions/gpt-team/topup) |
-| 成品号 | 店家给一个已开通的账号 | ¥5.25 | 119 | [ChatGPT Team 成品号比价](https://openprice.club/subscriptions/gpt-team/account) |
+| 成品号 | 店家给一个已开通的账号 | ¥6.38 | 152 | [ChatGPT Team 成品号比价](https://openprice.club/subscriptions/gpt-team/account) |
 | 卡密 | 兑换码，自己去官网兑换 | ¥130 | 21 | [ChatGPT Team 卡密比价](https://openprice.club/subscriptions/gpt-team/cdk) |
-| 车位 / 拼车 | 和别人合用一个会员 | ¥5.5 | 314 | [ChatGPT Team 车位 / 拼车比价](https://openprice.club/subscriptions/gpt-team/seat) |
-| 长质保 | 商品写明质保 28 天以上 | ¥28.6 | 195 | [ChatGPT Team 长质保比价](https://openprice.club/subscriptions/gpt-team/warranty) |
+| 车位 / 拼车 | 和别人合用一个会员 | ¥5.25 | 281 | [ChatGPT Team 车位 / 拼车比价](https://openprice.club/subscriptions/gpt-team/seat) |
+| 长质保 | 商品写明质保 28 天以上 | ¥12 | 173 | [ChatGPT Team 长质保比价](https://openprice.club/subscriptions/gpt-team/warranty) |
 
 每家店的价格、库存、核对时间和购买链接：**[OpenPrice · ChatGPT Team 价格对比](https://openprice.club/subscriptions/gpt-team)**（每小时更新）。
 
 ## 常见问题
 
 **ChatGPT Team 在卡网最便宜多少钱？**  
-2026-12-10 有货最低 ¥5.25，是成品号。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
+2026-12-12 有货最低 ¥5.25，是车位 / 拼车。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
 
 **代充、成品号、卡密有什么区别？**  
 代充是给你自己的账号开通，账号和记录都是你的；成品号是店家给的现成账号，便宜但账号不归你；卡密是兑换码。详细对比见 [代充、成品号、卡密、车位有什么区别](https://openprice.club/guide/delivery-types)。
 
 **这些价格从哪来？**  
-来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1775 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
+来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1779 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
 
 ## 同系列
 
-- [ChatGPT Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-plus/)：有货最低 ¥11.7，1193 家有货
-- [ChatGPT Pro 100 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-100/)：有货最低 ¥375，920 家有货
-- [ChatGPT Pro 200 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-200/)：有货最低 ¥585，916 家有货
-- [ChatGPT Go 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-go/)：有货最低 ¥18，433 家有货
-- [ChatGPT Pro 500 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-500/)：有货最低 ¥1595，406 家有货
-- [ChatGPT Pro 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro/)：有货最低 ¥311，220 家有货
-- [ChatGPT Team 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-team-5x/)：有货最低 ¥32，154 家有货
+- [ChatGPT Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-plus/)：有货最低 ¥11.5，1194 家有货
+- [ChatGPT Pro 100 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-100/)：有货最低 ¥375，907 家有货
+- [ChatGPT Pro 200 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-200/)：有货最低 ¥590，890 家有货
+- [ChatGPT Go 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-go/)：有货最低 ¥18，429 家有货
+- [ChatGPT Pro 500 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-500/)：有货最低 ¥1595，404 家有货
+- [ChatGPT Pro 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro/)：有货最低 ¥311，219 家有货
+- [ChatGPT Team 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-team-5x/)：有货最低 ¥35.09，144 家有货
 
 [← 全部 AI 订阅卡网最低价](https://openprice-club.github.io/ai-subscription-prices/) · [OpenPrice 首页](https://openprice.club/) · [购买指南](https://openprice.club/guide)
