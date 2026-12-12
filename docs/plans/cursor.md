@@ -1,17 +1,17 @@
 ---
 permalink: /cursor/
 title: "Cursor 多少钱？卡网最低 ¥49.9，代充 / 成品号 / 卡密价格对比（2026-12-12）"
-description: "Cursor 在 111 家卡网有货，最低 ¥49.9。代充最低 ¥68，成品号最低 ¥75.77，卡密最低 ¥228，长质保最低 ¥68。每日同步自 OpenPrice（openprice.club）。"
+description: "Cursor 在 113 家卡网有货，最低 ¥49.9。代充最低 ¥68，成品号最低 ¥65.87，卡密最低 ¥228，长质保最低 ¥68。每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Cursor 卡网价格（每日更新）
 
-截至 2026-12-12 00:20（北京时间），[OpenPrice](https://openprice.club) 统计到 **111 家卡网店铺有 Cursor 现货**（339 条有货报价），有货最低 **¥49.9**。
+截至 2026-12-12 23:00（北京时间），[OpenPrice](https://openprice.club) 统计到 **113 家卡网店铺有 Cursor 现货**（337 条有货报价），有货最低 **¥49.9**。
 
 | 买法 | 是什么 | 有货最低价 | 有货店铺 | 逐家比价 |
 | --- | --- | ---: | ---: | --- |
 | 代充 | 用你自己的账号开通或续费 | ¥68 | 14 | [Cursor 代充比价](https://openprice.club/subscriptions/cursor/topup) |
-| 成品号 | 店家给一个已开通的账号 | ¥75.77 | 76 | [Cursor 成品号比价](https://openprice.club/subscriptions/cursor/account) |
+| 成品号 | 店家给一个已开通的账号 | ¥65.87 | 76 | [Cursor 成品号比价](https://openprice.club/subscriptions/cursor/account) |
 | 卡密 | 兑换码，自己去官网兑换 | ¥228 | 2 | [全部报价](https://openprice.club/subscriptions/cursor) |
 | 长质保 | 商品写明质保 28 天以上 | ¥68 | 68 | [Cursor 长质保比价](https://openprice.club/subscriptions/cursor/warranty) |
 
@@ -26,6 +26,6 @@ description: "Cursor 在 111 家卡网有货，最低 ¥49.9。代充最低 ¥68
 代充是给你自己的账号开通，账号和记录都是你的；成品号是店家给的现成账号，便宜但账号不归你；卡密是兑换码。详细对比见 [代充、成品号、卡密、车位有什么区别](https://openprice.club/guide/delivery-types)。
 
 **这些价格从哪来？**  
-来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1779 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
+来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1803 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
 
 [← 全部 AI 订阅卡网最低价](https://openprice-club.github.io/ai-subscription-prices/) · [OpenPrice 首页](https://openprice.club/) · [购买指南](https://openprice.club/guide)
