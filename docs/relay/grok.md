@@ -1,12 +1,12 @@
 ---
 permalink: /relay/grok/
 title: "Grok 中转站价格行情（2026年12月）：最低 0.1x、中位 0.3x，前 20 家实际倍率"
-description: "Grok API 中转站哪家便宜：1,751 家在线中转站支持 Grok，实际倍率最低 0.1x、中位 0.3x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+description: "Grok API 中转站哪家便宜：1,748 家在线中转站支持 Grok，实际倍率最低 0.1x、中位 0.3x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Grok 中转站价格行情（2026年12月）
 
-截至 2026-12-12 23:00（北京时间），[OpenPrice](https://openprice.club) 收录的 3,999 家在线 API 中转站里，**1,751 家支持 Grok**，实际倍率**最低 0.1x、中位 0.3x**。最便宜的三家：deepkey.top（us.deepkey.top，0.1x）、CKF AI TECH 小鸡农场（api2.68886868.xyz，0.1x）、ModuRelay（ai.zhihengxiangyu.com，0.1x）。
+截至 2026-12-13 22:00（北京时间），[OpenPrice](https://openprice.club) 收录的 3,990 家在线 API 中转站里，**1,748 家支持 Grok**，实际倍率**最低 0.1x、中位 0.3x**。最便宜的三家：deepkey.top（us.deepkey.top，0.1x）、CKF AI TECH 小鸡农场（api2.68886868.xyz，0.1x）、ModuRelay（ai.zhihengxiangyu.com，0.1x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -15,32 +15,32 @@ description: "Grok API 中转站哪家便宜：1,751 家在线中转站支持 Gr
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
 | 1 | [deepkey.top](https://openprice.club/relay/site/us-deepkey-top)（us.deepkey.top） | 0.1x | 67% | 100% | 398 |
-| 2 | [CKF AI TECH 小鸡农场](https://openprice.club/relay/site/api2-68886868-xyz)（api2.68886868.xyz） | 0.1x | 67% | 100% | 190 |
+| 2 | [CKF AI TECH 小鸡农场](https://openprice.club/relay/site/api2-68886868-xyz)（api2.68886868.xyz） | 0.1x | 67% | 100% | 189 |
 | 3 | [ModuRelay](https://openprice.club/relay/site/ai-zhihengxiangyu-com)（ai.zhihengxiangyu.com） | 0.1x | 67% | 100% | 92 |
 | 4 | [DuckCoding](https://openprice.club/relay/site/duckcoding-ai)（www.duckcoding.ai） | 0.1x | 67% | 100% | 86 |
-| 5 | [LingxiCode](https://openprice.club/relay/site/new-050602-xyz)（new.050602.xyz） | 0.1x | 67% | 100% | 73 |
+| 5 | [LingxiCode](https://openprice.club/relay/site/new-050602-xyz)（new.050602.xyz） | 0.1x | 67% | 100% | 76 |
 | 6 | [带派API](https://openprice.club/relay/site/deepsb-com)（api.deepsb.com） | 0.1x | 67% | 100% | 72 |
 | 7 | [BotNio](https://openprice.club/relay/site/onefun-top)（onefun.top） | 0.1x | 67% | 100% | 61 |
 | 8 | [一元模型](https://openprice.club/relay/site/1yapi-com)（1yapi.com） | 0.1x | 67% | 100% | 61 |
 | 9 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.1x | 67% | 100% | 59 |
 | 10 | [鱼鱼连线](https://openprice.club/relay/site/app-yylx-io)（app.yylx.io） | 0.1x | 67% | 100% | 59 |
 | 11 | [TZCODE](https://openprice.club/relay/site/tzcode-top)（tzcode.top） | 0.1x | 67% | 100% | 58 |
-| 12 | [Husky API](https://openprice.club/relay/site/pvpapi-com)（pvpapi.com） | 0.1x | 67% | 100% | 52 |
+| 12 | [Husky API](https://openprice.club/relay/site/pvpapi-com)（pvpapi.com） | 0.1x | 67% | 100% | 53 |
 | 13 | [赞AI](https://openprice.club/relay/site/seanzan-com)（api.seanzan.com） | 0.1x | 67% | 100% | 48 |
-| 14 | [XingWan Club](https://openprice.club/relay/site/tz-xingwan-store)（tz.xingwan.store） | 0.1x | 67% | 100% | 45 |
+| 14 | [XingWan Club](https://openprice.club/relay/site/xingwan-store)（xingwan.store） | 0.1x | 67% | 100% | 45 |
 | 15 | [nexfaro 探索科技](https://openprice.club/relay/site/ai-nexfaro-com)（ai.nexfaro.com） | 0.1x | 67% | 100% | 42 |
 | 16 | [api123.top](https://openprice.club/relay/site/api123-top)（api123.top） | 0.1x | 67% | 100% | 39 |
-| 17 | [77code](https://openprice.club/relay/site/77code-cn)（77code.cn） | 0.1x | 67% | 100% | 27 |
-| 18 | [Seven AI](https://openprice.club/relay/site/sevxn-xyz)（sevxn.xyz） | 0.1x | 67% | 100% | 16 |
-| 19 | [Ant API](https://openprice.club/relay/site/antlinks-cc)（api.antlinks.cc） | 0.1x | 67% | 100% | 15 |
-| 20 | [聚合api服务](https://openprice.club/relay/site/xeduapi-com)（xeduapi.com） | 0.1x | 67% | 100% | 6 |
+| 17 | [77code](https://openprice.club/relay/site/doce-77code-fun)（doce.77code.fun） | 0.1x | 67% | 100% | 27 |
+| 18 | [Ant API](https://openprice.club/relay/site/antlinks-cc)（api.antlinks.cc） | 0.1x | 67% | 100% | 15 |
+| 19 | [聚合api服务](https://openprice.club/relay/site/xeduapi-com)（xeduapi.com） | 0.1x | 67% | 100% | 6 |
+| 20 | [CC API](https://openprice.club/relay/site/ycapi-xyz)（api.ycapi.xyz） | 0.1x | 67% | 100% | 268 |
 
-完整排名（1,295 家）、每家的分组价格和官方价对照：**[OpenPrice · Grok API 中转站排行](https://openprice.club/relay/grok)**（每小时更新）。
+完整排名（1,298 家）、每家的分组价格和官方价对照：**[OpenPrice · Grok API 中转站排行](https://openprice.club/relay/grok)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 Grok 中转站最便宜？**  
-2026-12-12 实际倍率最低的是 deepkey.top（us.deepkey.top，0.1x）、CKF AI TECH 小鸡农场（api2.68886868.xyz，0.1x）、ModuRelay（ai.zhihengxiangyu.com，0.1x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2026-12-13 实际倍率最低的是 deepkey.top（us.deepkey.top，0.1x）、CKF AI TECH 小鸡农场（api2.68886868.xyz，0.1x）、ModuRelay（ai.zhihengxiangyu.com，0.1x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **Grok 中转站能接哪些工具？**  
 常见用法：OpenAI 兼容客户端。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。
