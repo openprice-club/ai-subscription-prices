@@ -1,12 +1,12 @@
 ---
 permalink: /relay/glm/
-title: "GLM 中转站价格行情（2026年12月）：最低 0.05x、中位 0.515x，前 20 家实际倍率"
-description: "GLM API 中转站哪家便宜：1,875 家在线中转站支持 GLM，实际倍率最低 0.05x、中位 0.515x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+title: "GLM 中转站价格行情（2026年12月）：最低 0.05x、中位 0.5x，前 20 家实际倍率"
+description: "GLM API 中转站哪家便宜：1,874 家在线中转站支持 GLM，实际倍率最低 0.05x、中位 0.5x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # GLM 中转站价格行情（2026年12月）
 
-截至 2026-12-16 04:04（北京时间），[OpenPrice](https://openprice.club) 收录的 3,975 家在线 API 中转站里，**1,875 家支持 GLM**，实际倍率**最低 0.05x、中位 0.515x**。最便宜的三家：ZhongY API（ai.zyyun.xyz，0.05x）、Sixoner AI中转站（sub.sixoner.com，0.05x）、派大星（api.aigo0.com，0.05x）。
+截至 2026-12-16 20:12（北京时间），[OpenPrice](https://openprice.club) 收录的 3,976 家在线 API 中转站里，**1,874 家支持 GLM**，实际倍率**最低 0.05x、中位 0.5x**。最便宜的三家：ZhongY API（ai.zyyun.xyz，0.05x）、Sixoner AI中转站（sub.sixoner.com，0.05x）、派大星（api.aigo0.com，0.05x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -14,13 +14,13 @@ description: "GLM API 中转站哪家便宜：1,875 家在线中转站支持 GLM
 
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [ZhongY API](https://openprice.club/relay/site/ai-zyyun-xyz)（ai.zyyun.xyz） | 0.05x | 90% | 100% | 223 |
-| 2 | [Sixoner AI中转站](https://openprice.club/relay/site/sub-sixoner-com)（sub.sixoner.com） | 0.05x | 90% | 100% | 162 |
+| 1 | [ZhongY API](https://openprice.club/relay/site/ai-zyyun-xyz)（ai.zyyun.xyz） | 0.05x | 90% | 100% | 220 |
+| 2 | [Sixoner AI中转站](https://openprice.club/relay/site/sub-sixoner-com)（sub.sixoner.com） | 0.05x | 90% | 100% | 157 |
 | 3 | [派大星](https://openprice.club/relay/site/aigo0-com)（api.aigo0.com） | 0.05x | 90% | 100% | 100 |
 | 4 | [YeToken](https://openprice.club/relay/site/yetoken-vip)（yetoken.vip） | 0.05x | 90% | 100% | 91 |
 | 5 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | 0.05x | 90% | 100% | 87 |
 | 6 | [遂人 API](https://openprice.club/relay/site/haokun-de)（api.haokun.de） | 0.05x | 90% | 100% | 80 |
-| 7 | [星火AI 智能网关](https://openprice.club/relay/site/8xh-pro)（8xh.pro） | 0.05x | 90% | 100% | 72 |
+| 7 | [星火AI 智能网关](https://openprice.club/relay/site/8xh-pro)（8xh.pro） | 0.05x | 90% | 100% | 75 |
 | 8 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.05x | 90% | 100% | 59 |
 | 9 | [Sub2API](https://openprice.club/relay/site/qwer069-com)（qwer069.com） | 0.05x | 90% | 100% | 22 |
 | 10 | [百分之五](https://openprice.club/relay/site/ai-hdd-sb)（ai.hdd.sb） | 0.05x | 90% | 100% | 15 |
@@ -32,10 +32,10 @@ description: "GLM API 中转站哪家便宜：1,875 家在线中转站支持 GLM
 | 16 | [星舟API](https://openprice.club/relay/site/ai-070798-xyz)（ai.070798.xyz） | 0.05x | 90% | 100% | 63 |
 | 17 | [方长](https://openprice.club/relay/site/aikey-top)（aikey.top） | 0.05x | 90% | 100% | 63 |
 | 18 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 90% | 100% | 179 |
-| 19 | [摆烂中转站](https://openprice.club/relay/site/bailan-store)（api.bailan.store） | 0.05x | 90% | 100% | 52 |
-| 20 | [421](https://openprice.club/relay/site/token-54421666-xyz)（token.54421666.xyz） | 0.05x | 90% | 100% | 74 |
+| 19 | [421](https://openprice.club/relay/site/token-54421666-xyz)（token.54421666.xyz） | 0.05x | 90% | 100% | 75 |
+| 20 | [Kimera奇美拉 API](https://openprice.club/relay/site/kimera-cc)（kimera.cc） | 0.05x | 90% | 100% | 116 |
 
-完整排名（1,396 家）、每家的分组价格和官方价对照：**[OpenPrice · GLM API 中转站排行](https://openprice.club/relay/glm)**（每小时更新）。
+完整排名（1,397 家）、每家的分组价格和官方价对照：**[OpenPrice · GLM API 中转站排行](https://openprice.club/relay/glm)**（每小时更新）。
 
 ## 常见问题
 

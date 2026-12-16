@@ -6,14 +6,14 @@ description: "Grok Super 在 245 家卡网有货，最低 ¥404。代充最低 �
 
 # Grok Super 卡网价格（每日更新）
 
-截至 2026-12-16 04:04（北京时间），[OpenPrice](https://openprice.club) 统计到 **245 家卡网店铺有 Grok Super 现货**（530 条有货报价），有货最低 **¥404**（代充）。
+截至 2026-12-16 20:12（北京时间），[OpenPrice](https://openprice.club) 统计到 **245 家卡网店铺有 Grok Super 现货**（531 条有货报价），有货最低 **¥404**（代充）。
 
 | 买法 | 是什么 | 有货最低价 | 有货店铺 | 逐家比价 |
 | --- | --- | ---: | ---: | --- |
 | 代充 | 用你自己的账号开通或续费 | ¥404 | 135 | [Grok Super 代充比价](https://openprice.club/subscriptions/grok-super/topup) |
-| 成品号 | 店家给一个已开通的账号 | ¥450 | 18 | [Grok Super 成品号比价](https://openprice.club/subscriptions/grok-super/account) |
+| 成品号 | 店家给一个已开通的账号 | ¥450 | 19 | [Grok Super 成品号比价](https://openprice.club/subscriptions/grok-super/account) |
 | 卡密 | 兑换码，自己去官网兑换 | ¥660 | 90 | [Grok Super 卡密比价](https://openprice.club/subscriptions/grok-super/cdk) |
-| 长质保 | 商品写明质保 28 天以上 | ¥404 | 133 | [Grok Super 长质保比价](https://openprice.club/subscriptions/grok-super/warranty) |
+| 长质保 | 商品写明质保 28 天以上 | ¥404 | 135 | [Grok Super 长质保比价](https://openprice.club/subscriptions/grok-super/warranty) |
 
 每家店的价格、库存、核对时间和购买链接：**[OpenPrice · Grok Super 价格对比](https://openprice.club/subscriptions/grok-super)**（每小时更新）。
 
@@ -28,12 +28,12 @@ description: "Grok Super 在 245 家卡网有货，最低 ¥404。代充最低 �
 代充是给你自己的账号开通，账号和记录都是你的；成品号是店家给的现成账号，便宜但账号不归你；卡密是兑换码。详细对比见 [代充、成品号、卡密、车位有什么区别](https://openprice.club/guide/delivery-types)。
 
 **这些价格从哪来？**  
-来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1809 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
+来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1816 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
 
 ## 同系列
 
-- [Grok Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-plus/)：有货最低 ¥46.5，333 家有货
-- [Grok Premium 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-premium/)：有货最低 ¥120，276 家有货
-- [Grok Ultra 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-ultra/)：有货最低 ¥558，264 家有货
+- [Grok Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-plus/)：有货最低 ¥46.5，335 家有货
+- [Grok Premium 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-premium/)：有货最低 ¥120，277 家有货
+- [Grok Ultra 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-ultra/)：有货最低 ¥558，263 家有货
 
 [← 全部 AI 订阅卡网最低价](https://openprice-club.github.io/ai-subscription-prices/) · [OpenPrice 首页](https://openprice.club/) · [购买指南](https://openprice.club/guide)
