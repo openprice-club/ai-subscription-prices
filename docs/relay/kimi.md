@@ -1,12 +1,12 @@
 ---
 permalink: /relay/kimi/
-title: "Kimi 中转站价格行情（2026年12月）：最低 0.05x、中位 0.54x，前 20 家实际倍率"
-description: "Kimi API 中转站哪家便宜：1,752 家在线中转站支持 Kimi，实际倍率最低 0.05x、中位 0.54x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+title: "Kimi 中转站价格行情（2026年12月）：最低 0.05x、中位 0.515x，前 20 家实际倍率"
+description: "Kimi API 中转站哪家便宜：1,750 家在线中转站支持 Kimi，实际倍率最低 0.05x、中位 0.515x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Kimi 中转站价格行情（2026年12月）
 
-截至 2026-12-16 20:12（北京时间），[OpenPrice](https://openprice.club) 收录的 3,976 家在线 API 中转站里，**1,752 家支持 Kimi**，实际倍率**最低 0.05x、中位 0.54x**。最便宜的三家：ZhongY API（ai.zyyun.xyz，0.05x）、Sixoner AI中转站（sub.sixoner.com，0.05x）、派大星（api.aigo0.com，0.05x）。
+截至 2026-12-17 15:12（北京时间），[OpenPrice](https://openprice.club) 收录的 3,965 家在线 API 中转站里，**1,750 家支持 Kimi**，实际倍率**最低 0.05x、中位 0.515x**。最便宜的三家：ZhongY API（ai.zyyun.xyz，0.05x）、Sixoner AI中转站（sub.sixoner.com，0.05x）、派大星（api.aigo0.com，0.05x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -14,33 +14,33 @@ description: "Kimi API 中转站哪家便宜：1,752 家在线中转站支持 Ki
 
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [ZhongY API](https://openprice.club/relay/site/ai-zyyun-xyz)（ai.zyyun.xyz） | 0.05x | 91% | 100% | 220 |
-| 2 | [Sixoner AI中转站](https://openprice.club/relay/site/sub-sixoner-com)（sub.sixoner.com） | 0.05x | 91% | 100% | 157 |
-| 3 | [派大星](https://openprice.club/relay/site/aigo0-com)（api.aigo0.com） | 0.05x | 91% | 100% | 100 |
-| 4 | [YeToken](https://openprice.club/relay/site/yetoken-vip)（yetoken.vip） | 0.05x | 91% | 100% | 91 |
-| 5 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | 0.05x | 91% | 100% | 87 |
-| 6 | [星火AI 智能网关](https://openprice.club/relay/site/8xh-pro)（8xh.pro） | 0.05x | 91% | 100% | 75 |
-| 7 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.05x | 91% | 100% | 59 |
-| 8 | [Sub2API](https://openprice.club/relay/site/qwer069-com)（qwer069.com） | 0.05x | 91% | 100% | 22 |
-| 9 | [百分之五](https://openprice.club/relay/site/ai-hdd-sb)（ai.hdd.sb） | 0.05x | 91% | 100% | 15 |
-| 10 | [章鱼公益平台](https://openprice.club/relay/site/zhangyuapi-com)（zhangyuapi.com） | 0.05x | 91% | 100% | 79 |
-| 11 | [木瓜 API](https://openprice.club/relay/site/mugua-link)（api.mugua.link） | 0.05x | 91% | 100% | 50 |
-| 12 | [毛豆API](https://openprice.club/relay/site/maodouapi-cc)（maodouapi.cc） | 0.05x | 91% | 100% | 67 |
-| 13 | [星舟API](https://openprice.club/relay/site/ai-070798-xyz)（ai.070798.xyz） | 0.05x | 91% | 100% | 63 |
-| 14 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 91% | 100% | 179 |
-| 15 | [421](https://openprice.club/relay/site/token-54421666-xyz)（token.54421666.xyz） | 0.05x | 91% | 100% | 75 |
-| 16 | [Kimera奇美拉 API](https://openprice.club/relay/site/kimera-cc)（kimera.cc） | 0.05x | 91% | 100% | 116 |
-| 17 | [AI算力超市](https://openprice.club/relay/site/aiapi-market)（aiapi.market） | 0.05x | 91% | 100% | 321 |
-| 18 | [平价api](https://openprice.club/relay/site/asdfas-party)（api.asdfas.party） | 0.05x | 91% | 100% | 93 |
-| 19 | [Kedaya.ai](https://openprice.club/relay/site/kedaya-ai)（kedaya.ai） | 0.05x | 91% | 100% | 119 |
-| 20 | [ZLKpro api](https://openprice.club/relay/site/zlkpro-tech)（api.zlkpro.tech） | 0.05x | 91% | 100% | 122 |
+| 1 | [ZhongY API](https://openprice.club/relay/site/ai-zyyun-xyz)（ai.zyyun.xyz） | 0.05x | 90% | 100% | 224 |
+| 2 | [Sixoner AI中转站](https://openprice.club/relay/site/sub-sixoner-com)（sub.sixoner.com） | 0.05x | 90% | 100% | 156 |
+| 3 | [派大星](https://openprice.club/relay/site/aigo0-com)（api.aigo0.com） | 0.05x | 90% | 100% | 100 |
+| 4 | [YeToken](https://openprice.club/relay/site/yetoken-vip)（yetoken.vip） | 0.05x | 90% | 100% | 90 |
+| 5 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | 0.05x | 90% | 100% | 86 |
+| 6 | [星火AI 智能网关](https://openprice.club/relay/site/8xh-pro)（8xh.pro） | 0.05x | 90% | 100% | 75 |
+| 7 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.05x | 90% | 100% | 59 |
+| 8 | [Sub2API](https://openprice.club/relay/site/qwer069-com)（qwer069.com） | 0.05x | 90% | 100% | 22 |
+| 9 | [百分之五](https://openprice.club/relay/site/ai-hdd-sb)（ai.hdd.sb） | 0.05x | 90% | 100% | 15 |
+| 10 | [章鱼公益平台](https://openprice.club/relay/site/zhangyuapi-com)（zhangyuapi.com） | 0.05x | 90% | 100% | 77 |
+| 11 | [木瓜 API](https://openprice.club/relay/site/mugua-link)（api.mugua.link） | 0.05x | 90% | 100% | 50 |
+| 12 | [毛豆API](https://openprice.club/relay/site/maodouapi-cc)（maodouapi.cc） | 0.05x | 90% | 100% | 65 |
+| 13 | [星舟API](https://openprice.club/relay/site/ai-070798-xyz)（ai.070798.xyz） | 0.05x | 90% | 100% | 63 |
+| 14 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 90% | 100% | 179 |
+| 15 | [Kimera奇美拉 API](https://openprice.club/relay/site/kimera-cc)（kimera.cc） | 0.05x | 90% | 100% | 116 |
+| 16 | [AI算力超市](https://openprice.club/relay/site/aiapi-market)（aiapi.market） | 0.05x | 90% | 100% | 314 |
+| 17 | [平价api](https://openprice.club/relay/site/asdfas-party)（api.asdfas.party） | 0.05x | 90% | 100% | 76 |
+| 18 | [Kedaya.ai](https://openprice.club/relay/site/kedaya-ai)（kedaya.ai） | 0.05x | 90% | 100% | 119 |
+| 19 | [ZLKpro api](https://openprice.club/relay/site/zlkpro-tech)（api.zlkpro.tech） | 0.05x | 90% | 100% | 131 |
+| 20 | [momo](https://openprice.club/relay/site/momoapi-xin)（momoapi.xin） | 0.05x | 90% | 100% | 179 |
 
-完整排名（1,295 家）、每家的分组价格和官方价对照：**[OpenPrice · Kimi API 中转站排行](https://openprice.club/relay/kimi)**（每小时更新）。
+完整排名（1,297 家）、每家的分组价格和官方价对照：**[OpenPrice · Kimi API 中转站排行](https://openprice.club/relay/kimi)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 Kimi 中转站最便宜？**  
-2026-12-16 实际倍率最低的是 ZhongY API（ai.zyyun.xyz，0.05x）、Sixoner AI中转站（sub.sixoner.com，0.05x）、派大星（api.aigo0.com，0.05x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2026-12-17 实际倍率最低的是 ZhongY API（ai.zyyun.xyz，0.05x）、Sixoner AI中转站（sub.sixoner.com，0.05x）、派大星（api.aigo0.com，0.05x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **Kimi 中转站能接哪些工具？**  
 常见用法：Claude Code（Anthropic 兼容接口）、Cline。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。
