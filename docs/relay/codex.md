@@ -1,12 +1,12 @@
 ---
 permalink: /relay/codex/
 title: "Codex 中转站价格行情（2026年12月）：GPT-6.2 Sol 最低 ¥0.2 / 百万词元，前 20 家"
-description: "Codex 用哪家中转站便宜：1,753 家中转站有 GPT-6.2 Sol 报价，每百万词元输入最低 ¥0.2、中位 ¥0.5，官方 ¥13.4。前 20 家的输入、输出、缓存价，每日同步自 OpenPrice。"
+description: "Codex 用哪家中转站便宜：1,763 家中转站有 GPT-6.2 Sol 报价，每百万词元输入最低 ¥0.2、中位 ¥0.5，官方 ¥13.4。前 20 家的输入、输出、缓存价，每日同步自 OpenPrice。"
 ---
 
 # Codex 中转站价格行情（2026年12月）
 
-截至 2026-12-17 15:12（北京时间），**1,753 家中转站有 GPT-6.2 Sol 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥13.4、输出 ¥67.1；中转**最低输入 ¥0.2**、中位 ¥0.5。最便宜的三家：Pixel API（api.ai-pixel.online，输入 ¥0.2）、1pkAPI（1pkapi.com，输入 ¥0.2）、724codes（ai.724codes.com，输入 ¥0.2）。
+截至 2026-12-18 14:31（北京时间），**1,763 家中转站有 GPT-6.2 Sol 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥13.4、输出 ¥67.1；中转**最低输入 ¥0.2**、中位 ¥0.5。最便宜的三家：Pixel API（api.ai-pixel.online，输入 ¥0.2）、1pkAPI（1pkapi.com，输入 ¥0.2）、AIGC Pro（eo.aigcpro.org，输入 ¥0.2）。
 
 ## Codex 中转站前 20 名（GPT-6.2 Sol，元 / 百万词元）
 
@@ -14,9 +14,9 @@ description: "Codex 用哪家中转站便宜：1,753 家中转站有 GPT-6.2 Sol
 | ---: | --- | ---: | ---: | ---: | ---: |
 | 1 | [Pixel API](https://openprice.club/relay/site/ai-pixel-online)（api.ai-pixel.online） | ¥0.2 | ¥0.75 | ¥0.01 | 100% |
 | 2 | [1pkAPI](https://openprice.club/relay/site/1pkapi-com)（1pkapi.com） | ¥0.2 | ¥1 | — | 100% |
-| 3 | [724codes](https://openprice.club/relay/site/ai-724codes-com)（ai.724codes.com） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 4 | [AIGC Pro](https://openprice.club/relay/site/eo-aigcpro-org)（eo.aigcpro.org） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 5 | [AITonse](https://openprice.club/relay/site/aitonse-com)（api.aitonse.com） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 3 | [AIGC Pro](https://openprice.club/relay/site/eo-aigcpro-org)（eo.aigcpro.org） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 4 | [AITonse](https://openprice.club/relay/site/aitonse-com)（api.aitonse.com） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 5 | [AutoRouter](https://openprice.club/relay/site/autorouter-io)（autorouter.io） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 6 | [cheng](https://openprice.club/relay/site/cheng-pink)（api.cheng.pink） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 7 | [CodePlan](https://openprice.club/relay/site/codeplan-codes)（codeplan.codes） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 8 | [codex666ai](https://openprice.club/relay/site/codex666ai-com)（codex666ai.com） | ¥0.2 | ¥1 | — | 100% |
@@ -24,7 +24,7 @@ description: "Codex 用哪家中转站便宜：1,753 家中转站有 GPT-6.2 Sol
 | 10 | [deepkey.top](https://openprice.club/relay/site/deepkey-top)（deepkey.top） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 11 | [Desuwa小站](https://openprice.club/relay/site/aiapi-satoharakumi-com)（aiapi.satoharakumi.com） | ¥0.2 | ¥1 | ¥0.25 | 100% |
 | 12 | [DuckCoding](https://openprice.club/relay/site/duckcoding-ai)（www.duckcoding.ai） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 13 | [DunDun · 吨吨](https://openprice.club/relay/site/dunduntoken-com)（dunduntoken.com） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 13 | [DunDun  吨吨](https://openprice.club/relay/site/dunduntoken-com)（dunduntoken.com） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 14 | [EthanCode](https://openprice.club/relay/site/ethancode-xyz)（api.ethancode.xyz） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 15 | [Feng API](https://openprice.club/relay/site/fengai-cloud)（fengai.cloud） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 16 | [GreatWall Link](https://openprice.club/relay/site/gwlink-cc)（gwlink.cc） | ¥0.2 | ¥1 | ¥0.01 | 100% |
