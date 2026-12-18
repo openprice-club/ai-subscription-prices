@@ -60,7 +60,7 @@ const relayTable = [
 const intro = [
   `> ChatGPT Plus、Claude Pro / Max、Gemini、Grok、Cursor 等 AI 订阅在各家卡网（发卡网）的最低价，按代充、成品号、卡密、车位分开列；另附 API 中转站各模型系列的倍率。数据来自 [OpenPrice](${SITE})（AI 订阅比价，每小时采集 ${plans.shops} 家店铺、${plans.offers} 条报价），本仓库每天自动同步一次。`,
   '',
-  `数据更新：${updated}（北京时间） · 网页版：[openprice.club](${SITE}) · 许可：[CC BY-NC 4.0](https://github.com/${OWNER}/${REPO}/blob/main/LICENSE)（署名 OpenPrice，附链接；仅限非商业使用）`,
+  `数据更新：${updated}（北京时间） · 网页版：[openprice.club](${SITE}) · 数据、文字及自有脚本：[CC BY-NC 4.0](https://github.com/${OWNER}/${REPO}/blob/main/LICENSE)（署名 OpenPrice，附链接；仅限非商业使用）`,
 ];
 
 const body = [
