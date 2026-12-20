@@ -1,20 +1,20 @@
 ---
 permalink: /gemini-ultra-5x/
-title: "Gemini Ultra 5x 多少钱？卡网最低 ¥252，代充 / 成品号 / 卡密价格对比（2026-12-19）"
-description: "Gemini Ultra 5x 在 351 家卡网有货，最低 ¥252。代充最低 ¥480，成品号最低 ¥310，卡密最低 ¥418，车位 / 拼车最低 ¥252，长质保最低 ¥252。每日同步自 OpenPrice（openprice.club）。"
+title: "Gemini Ultra 5x 多少钱？卡网最低 ¥252，代充 / 成品号 / 卡密价格对比（2026-12-20）"
+description: "Gemini Ultra 5x 在 377 家卡网有货，最低 ¥252。代充最低 ¥480，成品号最低 ¥310，卡密最低 ¥418，车位 / 拼车最低 ¥252，长质保最低 ¥252。每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Gemini Ultra 5x 卡网价格（每日更新）
 
-截至 2026-12-19 14:22（北京时间），[OpenPrice](https://openprice.club) 统计到 **351 家卡网店铺有 Gemini Ultra 5x 现货**（1073 条有货报价），有货最低 **¥252**（车位 / 拼车）。
+截至 2026-12-20 14:22（北京时间），[OpenPrice](https://openprice.club) 统计到 **377 家卡网店铺有 Gemini Ultra 5x 现货**（1193 条有货报价），有货最低 **¥252**（车位 / 拼车）。
 
 | 买法 | 是什么 | 有货最低价 | 有货店铺 | 逐家比价 |
 | --- | --- | ---: | ---: | --- |
-| 代充 | 用你自己的账号开通或续费 | ¥480 | 273 | [Gemini Ultra 5x 代充比价](https://openprice.club/subscriptions/gemini-ultra-5x/topup) |
+| 代充 | 用你自己的账号开通或续费 | ¥480 | 300 | [Gemini Ultra 5x 代充比价](https://openprice.club/subscriptions/gemini-ultra-5x/topup) |
 | 成品号 | 店家给一个已开通的账号 | ¥310 | 83 | [Gemini Ultra 5x 成品号比价](https://openprice.club/subscriptions/gemini-ultra-5x/account) |
-| 卡密 | 兑换码，自己去官网兑换 | ¥418 | 42 | [Gemini Ultra 5x 卡密比价](https://openprice.club/subscriptions/gemini-ultra-5x/cdk) |
+| 卡密 | 兑换码，自己去官网兑换 | ¥418 | 48 | [Gemini Ultra 5x 卡密比价](https://openprice.club/subscriptions/gemini-ultra-5x/cdk) |
 | 车位 / 拼车 | 和别人合用一个会员 | ¥252 | 35 | [Gemini Ultra 5x 车位 / 拼车比价](https://openprice.club/subscriptions/gemini-ultra-5x/seat) |
-| 长质保 | 商品写明质保 28 天以上 | ¥252 | 251 | [Gemini Ultra 5x 长质保比价](https://openprice.club/subscriptions/gemini-ultra-5x/warranty) |
+| 长质保 | 商品写明质保 28 天以上 | ¥252 | 271 | [Gemini Ultra 5x 长质保比价](https://openprice.club/subscriptions/gemini-ultra-5x/warranty) |
 
 每家店的价格、库存、核对时间和购买链接：**[OpenPrice · Gemini Ultra 5x 价格对比](https://openprice.club/subscriptions/gemini-ultra-5x)**（每小时更新）。
 
@@ -23,7 +23,7 @@ description: "Gemini Ultra 5x 在 351 家卡网有货，最低 ¥252。代充最
 ## 常见问题
 
 **Gemini Ultra 5x 在卡网最便宜多少钱？**  
-2026-12-19 有货最低 ¥252，是车位 / 拼车。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
+2026-12-20 有货最低 ¥252，是车位 / 拼车。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
 
 **代充、成品号、卡密有什么区别？**  
 代充是给你自己的账号开通，账号和记录都是你的；成品号是店家给的现成账号，便宜但账号不归你；卡密是兑换码。详细对比见 [代充、成品号、卡密、车位有什么区别](https://openprice.club/guide/delivery-types)。
@@ -33,8 +33,8 @@ description: "Gemini Ultra 5x 在 351 家卡网有货，最低 ¥252。代充最
 
 ## 同系列
 
-- [Gemini Pro 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-pro/)：有货最低 ¥19，574 家有货
-- [Gemini Ultra 20x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-ultra-20x/)：有货最低 ¥295，276 家有货
-- [Gemini Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-plus/)：有货最低 ¥15.97，113 家有货
+- [Gemini Pro 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-pro/)：有货最低 ¥19，575 家有货
+- [Gemini Ultra 20x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-ultra-20x/)：有货最低 ¥362，288 家有货
+- [Gemini Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-plus/)：有货最低 ¥15.97，120 家有货
 
 [← 全部 AI 订阅卡网最低价](https://openprice-club.github.io/ai-subscription-prices/) · [OpenPrice 首页](https://openprice.club/) · [购买指南](https://openprice.club/guide)

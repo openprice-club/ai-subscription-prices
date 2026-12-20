@@ -1,17 +1,17 @@
 ---
 permalink: /claude-pro/
-title: "Claude Pro 多少钱？卡网最低 ¥139，代充 / 成品号 / 卡密价格对比（2026-12-19）"
-description: "Claude Pro 在 293 家卡网有货，最低 ¥139。代充最低 ¥139，成品号最低 ¥174，卡密最低 ¥140，长质保最低 ¥140。每日同步自 OpenPrice（openprice.club）。"
+title: "Claude Pro 多少钱？卡网最低 ¥139，代充 / 成品号 / 卡密价格对比（2026-12-20）"
+description: "Claude Pro 在 293 家卡网有货，最低 ¥139。代充最低 ¥139，成品号最低 ¥145，卡密最低 ¥140，长质保最低 ¥140。每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Claude Pro 卡网价格（每日更新）
 
-截至 2026-12-19 14:22（北京时间），[OpenPrice](https://openprice.club) 统计到 **293 家卡网店铺有 Claude Pro 现货**（1015 条有货报价），有货最低 **¥139**（代充）。
+截至 2026-12-20 14:22（北京时间），[OpenPrice](https://openprice.club) 统计到 **293 家卡网店铺有 Claude Pro 现货**（1033 条有货报价），有货最低 **¥139**（代充）。
 
 | 买法 | 是什么 | 有货最低价 | 有货店铺 | 逐家比价 |
 | --- | --- | ---: | ---: | --- |
-| 代充 | 用你自己的账号开通或续费 | ¥139 | 154 | [Claude Pro 代充比价](https://openprice.club/subscriptions/claude-pro/topup) |
-| 成品号 | 店家给一个已开通的账号 | ¥174 | 208 | [Claude Pro 成品号比价](https://openprice.club/subscriptions/claude-pro/account) |
+| 代充 | 用你自己的账号开通或续费 | ¥139 | 156 | [Claude Pro 代充比价](https://openprice.club/subscriptions/claude-pro/topup) |
+| 成品号 | 店家给一个已开通的账号 | ¥145 | 204 | [Claude Pro 成品号比价](https://openprice.club/subscriptions/claude-pro/account) |
 | 卡密 | 兑换码，自己去官网兑换 | ¥140 | 17 | [Claude Pro 卡密比价](https://openprice.club/subscriptions/claude-pro/cdk) |
 | 长质保 | 商品写明质保 28 天以上 | ¥140 | 177 | [Claude Pro 长质保比价](https://openprice.club/subscriptions/claude-pro/warranty) |
 
@@ -22,7 +22,7 @@ description: "Claude Pro 在 293 家卡网有货，最低 ¥139。代充最低 �
 ## 常见问题
 
 **Claude Pro 在卡网最便宜多少钱？**  
-2026-12-19 有货最低 ¥139，是代充。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
+2026-12-20 有货最低 ¥139，是代充。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
 
 **代充、成品号、卡密有什么区别？**  
 代充是给你自己的账号开通，账号和记录都是你的；成品号是店家给的现成账号，便宜但账号不归你；卡密是兑换码。详细对比见 [代充、成品号、卡密、车位有什么区别](https://openprice.club/guide/delivery-types)。
@@ -32,7 +32,7 @@ description: "Claude Pro 在 293 家卡网有货，最低 ¥139。代充最低 �
 
 ## 同系列
 
-- [Claude Max 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/claude-max-5x/)：有货最低 ¥490，308 家有货
-- [Claude Max 20x 多少钱](https://openprice-club.github.io/ai-subscription-prices/claude-max-20x/)：有货最低 ¥1170，260 家有货
+- [Claude Max 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/claude-max-5x/)：有货最低 ¥490，309 家有货
+- [Claude Max 20x 多少钱](https://openprice-club.github.io/ai-subscription-prices/claude-max-20x/)：有货最低 ¥1170，259 家有货
 
 [← 全部 AI 订阅卡网最低价](https://openprice-club.github.io/ai-subscription-prices/) · [OpenPrice 首页](https://openprice.club/) · [购买指南](https://openprice.club/guide)

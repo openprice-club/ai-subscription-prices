@@ -1,19 +1,19 @@
 ---
 permalink: /grok-plus/
-title: "Grok Plus 多少钱？卡网最低 ¥50，代充 / 成品号 / 卡密价格对比（2026-12-19）"
-description: "Grok Plus 在 308 家卡网有货，最低 ¥50。代充最低 ¥51，成品号最低 ¥50.65，卡密最低 ¥50，长质保最低 ¥50。每日同步自 OpenPrice（openprice.club）。"
+title: "Grok Plus 多少钱？卡网最低 ¥50，代充 / 成品号 / 卡密价格对比（2026-12-20）"
+description: "Grok Plus 在 316 家卡网有货，最低 ¥50。代充最低 ¥51，成品号最低 ¥50.65，卡密最低 ¥50，长质保最低 ¥50。每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Grok Plus 卡网价格（每日更新）
 
-截至 2026-12-19 14:22（北京时间），[OpenPrice](https://openprice.club) 统计到 **308 家卡网店铺有 Grok Plus 现货**（692 条有货报价），有货最低 **¥50**（卡密）。
+截至 2026-12-20 14:22（北京时间），[OpenPrice](https://openprice.club) 统计到 **316 家卡网店铺有 Grok Plus 现货**（727 条有货报价），有货最低 **¥50**（卡密）。
 
 | 买法 | 是什么 | 有货最低价 | 有货店铺 | 逐家比价 |
 | --- | --- | ---: | ---: | --- |
-| 代充 | 用你自己的账号开通或续费 | ¥51 | 177 | [Grok Plus 代充比价](https://openprice.club/subscriptions/grok-plus/topup) |
-| 成品号 | 店家给一个已开通的账号 | ¥50.65 | 31 | [Grok Plus 成品号比价](https://openprice.club/subscriptions/grok-plus/account) |
-| 卡密 | 兑换码，自己去官网兑换 | ¥50 | 118 | [Grok Plus 卡密比价](https://openprice.club/subscriptions/grok-plus/cdk) |
-| 长质保 | 商品写明质保 28 天以上 | ¥50 | 175 | [Grok Plus 长质保比价](https://openprice.club/subscriptions/grok-plus/warranty) |
+| 代充 | 用你自己的账号开通或续费 | ¥51 | 187 | [Grok Plus 代充比价](https://openprice.club/subscriptions/grok-plus/topup) |
+| 成品号 | 店家给一个已开通的账号 | ¥50.65 | 32 | [Grok Plus 成品号比价](https://openprice.club/subscriptions/grok-plus/account) |
+| 卡密 | 兑换码，自己去官网兑换 | ¥50 | 120 | [Grok Plus 卡密比价](https://openprice.club/subscriptions/grok-plus/cdk) |
+| 长质保 | 商品写明质保 28 天以上 | ¥50 | 186 | [Grok Plus 长质保比价](https://openprice.club/subscriptions/grok-plus/warranty) |
 
 每家店的价格、库存、核对时间和购买链接：**[OpenPrice · Grok Plus 价格对比](https://openprice.club/subscriptions/grok-plus)**（每小时更新）。
 
@@ -22,7 +22,7 @@ description: "Grok Plus 在 308 家卡网有货，最低 ¥50。代充最低 ¥5
 ## 常见问题
 
 **Grok Plus 在卡网最便宜多少钱？**  
-2026-12-19 有货最低 ¥50，是卡密。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
+2026-12-20 有货最低 ¥50，是卡密。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
 
 **代充、成品号、卡密有什么区别？**  
 代充是给你自己的账号开通，账号和记录都是你的；成品号是店家给的现成账号，便宜但账号不归你；卡密是兑换码。详细对比见 [代充、成品号、卡密、车位有什么区别](https://openprice.club/guide/delivery-types)。
@@ -32,8 +32,8 @@ description: "Grok Plus 在 308 家卡网有货，最低 ¥50。代充最低 ¥5
 
 ## 同系列
 
-- [Grok Premium 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-premium/)：有货最低 ¥128，266 家有货
-- [Grok Ultra 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-ultra/)：有货最低 ¥558，249 家有货
-- [Grok Super 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-super/)：有货最低 ¥404，231 家有货
+- [Grok Premium 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-premium/)：有货最低 ¥128，275 家有货
+- [Grok Ultra 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-ultra/)：有货最低 ¥558，264 家有货
+- [Grok Super 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-super/)：有货最低 ¥404，240 家有货
 
 [← 全部 AI 订阅卡网最低价](https://openprice-club.github.io/ai-subscription-prices/) · [OpenPrice 首页](https://openprice.club/) · [购买指南](https://openprice.club/guide)

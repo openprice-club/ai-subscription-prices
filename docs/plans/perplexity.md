@@ -1,16 +1,15 @@
 ---
 permalink: /perplexity/
-title: "Perplexity 多少钱？卡网最低 ¥99，代充 / 成品号 / 卡密价格对比（2026-12-19）"
-description: "Perplexity 在 24 家卡网有货，最低 ¥99。卡密最低 ¥138，长质保最低 ¥200。每日同步自 OpenPrice（openprice.club）。"
+title: "Perplexity 多少钱？卡网最低 ¥185，代充 / 成品号 / 卡密价格对比（2026-12-20）"
+description: "Perplexity 在 22 家卡网有货，最低 ¥185。长质保最低 ¥200。每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Perplexity 卡网价格（每日更新）
 
-截至 2026-12-19 14:22（北京时间），[OpenPrice](https://openprice.club) 统计到 **24 家卡网店铺有 Perplexity 现货**（26 条有货报价），有货最低 **¥99**。
+截至 2026-12-20 14:22（北京时间），[OpenPrice](https://openprice.club) 统计到 **22 家卡网店铺有 Perplexity 现货**（24 条有货报价），有货最低 **¥185**。
 
 | 买法 | 是什么 | 有货最低价 | 有货店铺 | 逐家比价 |
 | --- | --- | ---: | ---: | --- |
-| 卡密 | 兑换码，自己去官网兑换 | ¥138 | 1 | [全部报价](https://openprice.club/subscriptions/perplexity) |
 | 长质保 | 商品写明质保 28 天以上 | ¥200 | 1 | [全部报价](https://openprice.club/subscriptions/perplexity) |
 
 每家店的价格、库存、核对时间和购买链接：**[OpenPrice · Perplexity 价格对比](https://openprice.club/subscriptions/perplexity)**（每小时更新）。
@@ -18,7 +17,7 @@ description: "Perplexity 在 24 家卡网有货，最低 ¥99。卡密最低 ¥1
 ## 常见问题
 
 **Perplexity 在卡网最便宜多少钱？**  
-2026-12-19 有货最低 ¥99。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
+2026-12-20 有货最低 ¥185。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
 
 **代充、成品号、卡密有什么区别？**  
 代充是给你自己的账号开通，账号和记录都是你的；成品号是店家给的现成账号，便宜但账号不归你；卡密是兑换码。详细对比见 [代充、成品号、卡密、车位有什么区别](https://openprice.club/guide/delivery-types)。
