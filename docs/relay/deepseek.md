@@ -6,7 +6,7 @@ description: "DeepSeek API 中转站哪家便宜：2,208 家在线中转站支�
 
 # DeepSeek 中转站价格行情（2026年12月）
 
-截至 2026-12-20 14:22（北京时间），[OpenPrice](https://openprice.club) 收录的 3,937 家在线 API 中转站里，**2,208 家支持 DeepSeek**，实际倍率**最低 0.05x、中位 0.5x**。最便宜的三家：ZhongY API（ai.zyyun.xyz，0.05x）、Sixoner AI中转站（sub.sixoner.com，0.05x）、气泡水（qipaoshui.buzz，0.05x）。
+截至 2026-12-21 14:59（北京时间），[OpenPrice](https://openprice.club) 收录的 3,937 家在线 API 中转站里，**2,208 家支持 DeepSeek**，实际倍率**最低 0.05x、中位 0.5x**。最便宜的三家：气泡水（qipaoshui.buzz，0.05x）、Pixel API（api.ai-pixel.online，0.05x）、YeToken（yetoken.vip，0.05x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -14,33 +14,33 @@ description: "DeepSeek API 中转站哪家便宜：2,208 家在线中转站支�
 
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [ZhongY API](https://openprice.club/relay/site/ai-zyyun-xyz)（ai.zyyun.xyz） | 0.05x | 90% | 100% | 236 |
-| 2 | [Sixoner AI中转站](https://openprice.club/relay/site/sub-sixoner-com)（sub.sixoner.com） | 0.05x | 90% | 100% | 187 |
-| 3 | [气泡水](https://openprice.club/relay/site/qipaoshui-buzz)（qipaoshui.buzz） | 0.05x | 90% | 100% | 184 |
-| 4 | [Pixel API](https://openprice.club/relay/site/ai-pixel-online)（api.ai-pixel.online） | 0.05x | 90% | 100% | 120 |
-| 5 | [YeToken](https://openprice.club/relay/site/yetoken-vip)（yetoken.vip） | 0.05x | 90% | 100% | 91 |
-| 6 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | 0.05x | 90% | 100% | 86 |
-| 7 | [派大星](https://openprice.club/relay/site/aigo0-com)（api.aigo0.com） | 0.05x | 90% | 100% | 83 |
-| 8 | [遂人 API](https://openprice.club/relay/site/haokun-de)（api.haokun.de） | 0.05x | 90% | 100% | 80 |
-| 9 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.05x | 90% | 100% | 63 |
-| 10 | [MiloRouter](https://openprice.club/relay/site/milorouter-com)（milorouter.com） | 0.05x | 90% | 100% | 35 |
-| 11 | [Sub2API](https://openprice.club/relay/site/qwer069-com)（qwer069.com） | 0.05x | 90% | 100% | 22 |
-| 12 | [ChooHub](https://openprice.club/relay/site/choohub-net)（choohub.net） | 0.05x | 90% | 100% | 21 |
-| 13 | [百分之五](https://openprice.club/relay/site/ai-hdd-sb)（ai.hdd.sb） | 0.05x | 90% | 100% | 15 |
-| 14 | [Ccode API](https://openprice.club/relay/site/ccode-vip)（api.ccode.vip） | 0.05x | 90% | 100% | 199 |
-| 15 | [章鱼公益平台](https://openprice.club/relay/site/zhangyuapi-com)（zhangyuapi.com） | 0.05x | 90% | 100% | 97 |
-| 16 | [毛豆API](https://openprice.club/relay/site/maodouapi-cc)（maodouapi.cc） | 0.05x | 90% | 100% | 67 |
-| 17 | [星舟API](https://openprice.club/relay/site/ai-070798-xyz)（ai.070798.xyz） | 0.05x | 90% | 100% | 62 |
-| 18 | [星云AI](https://openprice.club/relay/site/faojzoo-cn)（faojzoo.cn） | 0.05x | 90% | 100% | 57 |
-| 19 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 90% | 100% | 180 |
-| 20 | [不良人AI](https://openprice.club/relay/site/buliangrenai-com)（buliangrenai.com） | 0.05x | 90% | 100% | 160 |
+| 1 | [气泡水](https://openprice.club/relay/site/qipaoshui-buzz)（qipaoshui.buzz） | 0.05x | 90% | 100% | 184 |
+| 2 | [Pixel API](https://openprice.club/relay/site/ai-pixel-online)（api.ai-pixel.online） | 0.05x | 90% | 100% | 118 |
+| 3 | [YeToken](https://openprice.club/relay/site/yetoken-vip)（yetoken.vip） | 0.05x | 90% | 100% | 106 |
+| 4 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | 0.05x | 90% | 100% | 85 |
+| 5 | [派大星](https://openprice.club/relay/site/aigo0-com)（api.aigo0.com） | 0.05x | 90% | 100% | 83 |
+| 6 | [遂人 API](https://openprice.club/relay/site/haokun-de)（api.haokun.de） | 0.05x | 90% | 100% | 80 |
+| 7 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.05x | 90% | 100% | 64 |
+| 8 | [MiloRouter](https://openprice.club/relay/site/milorouter-com)（milorouter.com） | 0.05x | 90% | 100% | 34 |
+| 9 | [Sub2API](https://openprice.club/relay/site/qwer069-com)（qwer069.com） | 0.05x | 90% | 100% | 22 |
+| 10 | [ChooHub](https://openprice.club/relay/site/choohub-net)（choohub.net） | 0.05x | 90% | 100% | 21 |
+| 11 | [百分之五](https://openprice.club/relay/site/ai-hdd-sb)（ai.hdd.sb） | 0.05x | 90% | 100% | 15 |
+| 12 | [Ccode API](https://openprice.club/relay/site/ccode-vip)（ccode.vip） | 0.05x | 90% | 100% | 199 |
+| 13 | [章鱼公益平台](https://openprice.club/relay/site/zhangyuapi-com)（zhangyuapi.com） | 0.05x | 90% | 100% | 97 |
+| 14 | [毛豆API](https://openprice.club/relay/site/maodouapi-cc)（maodouapi.cc） | 0.05x | 90% | 100% | 69 |
+| 15 | [星舟API](https://openprice.club/relay/site/ai-070798-xyz)（ai.070798.xyz） | 0.05x | 90% | 100% | 62 |
+| 16 | [星云AI](https://openprice.club/relay/site/faojzoo-cn)（faojzoo.cn） | 0.05x | 90% | 100% | 57 |
+| 17 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 90% | 100% | 180 |
+| 18 | [不良人AI](https://openprice.club/relay/site/buliangrenai-com)（buliangrenai.com） | 0.05x | 90% | 100% | 159 |
+| 19 | [Taffy-Api](https://openprice.club/relay/site/taffcloud-xyz)（api.taffcloud.xyz） | 0.05x | 90% | 100% | 102 |
+| 20 | [Kimera奇美拉 API](https://openprice.club/relay/site/kimera-cc)（kimera.cc） | 0.05x | 90% | 100% | 113 |
 
-完整排名（1,659 家）、每家的分组价格和官方价对照：**[OpenPrice · DeepSeek API 中转站排行](https://openprice.club/relay/deepseek)**（每小时更新）。
+完整排名（1,662 家）、每家的分组价格和官方价对照：**[OpenPrice · DeepSeek API 中转站排行](https://openprice.club/relay/deepseek)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 DeepSeek 中转站最便宜？**  
-2026-12-20 实际倍率最低的是 ZhongY API（ai.zyyun.xyz，0.05x）、Sixoner AI中转站（sub.sixoner.com，0.05x）、气泡水（qipaoshui.buzz，0.05x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2026-12-21 实际倍率最低的是 气泡水（qipaoshui.buzz，0.05x）、Pixel API（api.ai-pixel.online，0.05x）、YeToken（yetoken.vip，0.05x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **DeepSeek 中转站能接哪些工具？**  
 常见用法：Claude Code（Anthropic 兼容接口）、Cline。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。

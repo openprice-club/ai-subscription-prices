@@ -4,14 +4,14 @@
   "license": "CC BY-NC 4.0（署名 OpenPrice，openprice.club；仅限非商业使用）",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
   "unit": "实际倍率：每消耗 1 美元官方额度需要支付的人民币",
-  "updatedAt": "2026-12-20T06:27:11.637Z",
+  "updatedAt": "2026-12-21T07:01:28.410Z",
   "onlineSites": 3937,
-  "stableSites": 3537,
+  "stableSites": 3557,
   "families": [
     {
       "family": "Claude",
-      "sites": 2606,
-      "rankedSites": 1966,
+      "sites": 2609,
+      "rankedSites": 1969,
       "lowest": 0.1,
       "median": 0.6,
       "page": "https://openprice.club/relay/claude",
@@ -33,7 +33,7 @@
           "ratio": 0.1,
           "vsMedian": 83,
           "availability": 100,
-          "models": 393,
+          "models": 424,
           "page": "https://openprice.club/relay/site/deepkey-top"
         },
         {
@@ -43,21 +43,11 @@
           "ratio": 0.1,
           "vsMedian": 83,
           "availability": 100,
-          "models": 269,
+          "models": 270,
           "page": "https://openprice.club/relay/site/ciyuanshen-top"
         },
         {
           "rank": 4,
-          "name": "ZhongY API",
-          "host": "ai.zyyun.xyz",
-          "ratio": 0.1,
-          "vsMedian": 83,
-          "availability": 100,
-          "models": 236,
-          "page": "https://openprice.club/relay/site/ai-zyyun-xyz"
-        },
-        {
-          "rank": 5,
           "name": "YUapi",
           "host": "yuaiapi.com",
           "ratio": 0.1,
@@ -65,6 +55,16 @@
           "availability": 100,
           "models": 216,
           "page": "https://openprice.club/relay/site/yuaiapi-com"
+        },
+        {
+          "rank": 5,
+          "name": "河图",
+          "host": "api.hetune.top",
+          "ratio": 0.1,
+          "vsMedian": 83,
+          "availability": 100,
+          "models": 197,
+          "page": "https://openprice.club/relay/site/hetune-top"
         },
         {
           "rank": 6,
@@ -78,36 +78,16 @@
         },
         {
           "rank": 7,
-          "name": "河图",
-          "host": "api.hetune.top",
-          "ratio": 0.1,
-          "vsMedian": 83,
-          "availability": 100,
-          "models": 190,
-          "page": "https://openprice.club/relay/site/hetune-top"
-        },
-        {
-          "rank": 8,
           "name": "Sixoner AI中转站",
           "host": "sub.sixoner.com",
           "ratio": 0.1,
           "vsMedian": 83,
           "availability": 100,
-          "models": 187,
+          "models": 184,
           "page": "https://openprice.club/relay/site/sub-sixoner-com"
         },
         {
-          "rank": 9,
-          "name": "夜总会",
-          "host": "api.yezonghui.org",
-          "ratio": 0.1,
-          "vsMedian": 83,
-          "availability": 100,
-          "models": 167,
-          "page": "https://openprice.club/relay/site/yezonghui-org"
-        },
-        {
-          "rank": 10,
+          "rank": 8,
           "name": "Model101",
           "host": "model101.site",
           "ratio": 0.1,
@@ -117,9 +97,9 @@
           "page": "https://openprice.club/relay/site/model101-site"
         },
         {
-          "rank": 11,
+          "rank": 9,
           "name": "codex666ai",
-          "host": "codex666ai.com",
+          "host": "api.codex666ai.com",
           "ratio": 0.1,
           "vsMedian": 83,
           "availability": 100,
@@ -127,7 +107,7 @@
           "page": "https://openprice.club/relay/site/codex666ai-com"
         },
         {
-          "rank": 12,
+          "rank": 10,
           "name": "Codework 按量计费站",
           "host": "coding101.cf-cdn.site",
           "ratio": 0.1,
@@ -137,17 +117,17 @@
           "page": "https://openprice.club/relay/site/coding101-cf-cdn-site"
         },
         {
-          "rank": 13,
+          "rank": 11,
           "name": "CodePlan",
           "host": "codeplan.codes",
           "ratio": 0.1,
           "vsMedian": 83,
           "availability": 100,
-          "models": 142,
+          "models": 144,
           "page": "https://openprice.club/relay/site/codeplan-codes"
         },
         {
-          "rank": 14,
+          "rank": 12,
           "name": "Codework API 订阅站",
           "host": "codex101.cf-cdn.site",
           "ratio": 0.1,
@@ -157,7 +137,7 @@
           "page": "https://openprice.club/relay/site/codex101-cf-cdn-site"
         },
         {
-          "rank": 15,
+          "rank": 13,
           "name": "EthanCode",
           "host": "api.ethancode.xyz",
           "ratio": 0.1,
@@ -167,7 +147,7 @@
           "page": "https://openprice.club/relay/site/ethancode-xyz"
         },
         {
-          "rank": 16,
+          "rank": 14,
           "name": "CaMeL ToB",
           "host": "b.kr777.top",
           "ratio": 0.1,
@@ -177,17 +157,17 @@
           "page": "https://openprice.club/relay/site/b-kr777-top"
         },
         {
-          "rank": 17,
+          "rank": 15,
           "name": "Pixel API",
           "host": "api.ai-pixel.online",
           "ratio": 0.1,
           "vsMedian": 83,
           "availability": 100,
-          "models": 120,
+          "models": 118,
           "page": "https://openprice.club/relay/site/ai-pixel-online"
         },
         {
-          "rank": 18,
+          "rank": 16,
           "name": "LLM Hub",
           "host": "llmhub.uk",
           "ratio": 0.1,
@@ -197,54 +177,74 @@
           "page": "https://openprice.club/relay/site/llmhub-uk"
         },
         {
-          "rank": 19,
+          "rank": 17,
+          "name": "夜总会",
+          "host": "api.yezonghui.org",
+          "ratio": 0.1,
+          "vsMedian": 83,
+          "availability": 100,
+          "models": 109,
+          "page": "https://openprice.club/relay/site/yezonghui-org"
+        },
+        {
+          "rank": 18,
           "name": "OnlyCode",
           "host": "ai.realseek.wiki",
           "ratio": 0.1,
           "vsMedian": 83,
           "availability": 100,
-          "models": 98,
+          "models": 97,
           "page": "https://openprice.club/relay/site/ai-realseek-wiki"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "GreatWall Link",
-          "host": "greatwalllink.top",
+          "host": "gwlink.cc",
           "ratio": 0.1,
           "vsMedian": 83,
           "availability": 100,
-          "models": 97,
-          "page": "https://openprice.club/relay/site/greatwalllink-top"
+          "models": 94,
+          "page": "https://openprice.club/relay/site/gwlink-cc"
+        },
+        {
+          "rank": 20,
+          "name": "DuckCoding",
+          "host": "www.duckcoding.ai",
+          "ratio": 0.1,
+          "vsMedian": 83,
+          "availability": 100,
+          "models": 89,
+          "page": "https://openprice.club/relay/site/duckcoding-ai"
         }
       ]
     },
     {
       "family": "GPT",
-      "sites": 2817,
-      "rankedSites": 2142,
+      "sites": 2820,
+      "rankedSites": 2146,
       "lowest": 0.1,
       "median": 0.25,
       "page": "https://openprice.club/relay/gpt",
       "top": [
         {
           "rank": 1,
-          "name": "良心 API",
-          "host": "liangxinapi.top",
-          "ratio": 0.1,
-          "vsMedian": 60,
-          "availability": 100,
-          "models": 407,
-          "page": "https://openprice.club/relay/site/liangxinapi-top"
-        },
-        {
-          "rank": 2,
           "name": "deepkey.top",
           "host": "deepkey.top",
           "ratio": 0.1,
           "vsMedian": 60,
           "availability": 100,
-          "models": 393,
+          "models": 424,
           "page": "https://openprice.club/relay/site/deepkey-top"
+        },
+        {
+          "rank": 2,
+          "name": "良心 API",
+          "host": "liangxinapi.top",
+          "ratio": 0.1,
+          "vsMedian": 60,
+          "availability": 100,
+          "models": 411,
+          "page": "https://openprice.club/relay/site/liangxinapi-top"
         },
         {
           "rank": 3,
@@ -253,7 +253,7 @@
           "ratio": 0.1,
           "vsMedian": 60,
           "availability": 100,
-          "models": 266,
+          "models": 272,
           "page": "https://openprice.club/relay/site/openlux-ai"
         },
         {
@@ -263,33 +263,23 @@
           "ratio": 0.1,
           "vsMedian": 60,
           "availability": 100,
-          "models": 266,
+          "models": 272,
           "page": "https://openprice.club/relay/site/deepflowapi-com"
         },
         {
           "rank": 5,
-          "name": "汪汪の中转站",
-          "host": "api.hyhawang.com",
-          "ratio": 0.1,
-          "vsMedian": 60,
-          "availability": 100,
-          "models": 177,
-          "page": "https://openprice.club/relay/site/hyhawang-com"
-        },
-        {
-          "rank": 6,
           "name": "VC",
           "host": "sub.vcnovb.cn",
           "ratio": 0.1,
           "vsMedian": 60,
           "availability": 100,
-          "models": 174,
+          "models": 176,
           "page": "https://openprice.club/relay/site/sub-vcnovb-cn"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "codex666ai",
-          "host": "codex666ai.com",
+          "host": "api.codex666ai.com",
           "ratio": 0.1,
           "vsMedian": 60,
           "availability": 100,
@@ -297,17 +287,7 @@
           "page": "https://openprice.club/relay/site/codex666ai-com"
         },
         {
-          "rank": 8,
-          "name": "Whale API",
-          "host": "api.open.xiaojingai.com",
-          "ratio": 0.1,
-          "vsMedian": 60,
-          "availability": 100,
-          "models": 160,
-          "page": "https://openprice.club/relay/site/open-xiaojingai-com"
-        },
-        {
-          "rank": 9,
+          "rank": 7,
           "name": "OHLAO AI",
           "host": "fast.ohlao.cfd",
           "ratio": 0.1,
@@ -317,37 +297,37 @@
           "page": "https://openprice.club/relay/site/fast-ohlao-cfd"
         },
         {
-          "rank": 10,
+          "rank": 8,
           "name": "LinkAPI",
           "host": "linkapi.cc",
           "ratio": 0.1,
           "vsMedian": 60,
           "availability": 100,
-          "models": 150,
+          "models": 147,
           "page": "https://openprice.club/relay/site/linkapi-cc"
         },
         {
-          "rank": 11,
+          "rank": 9,
           "name": "CodePlan",
           "host": "codeplan.codes",
           "ratio": 0.1,
           "vsMedian": 60,
           "availability": 100,
-          "models": 142,
+          "models": 144,
           "page": "https://openprice.club/relay/site/codeplan-codes"
         },
         {
-          "rank": 12,
+          "rank": 10,
           "name": "极刻 · ZeekAI",
           "host": "api.zeekai.cc",
           "ratio": 0.1,
           "vsMedian": 60,
           "availability": 100,
-          "models": 140,
+          "models": 141,
           "page": "https://openprice.club/relay/site/zeekai-cc"
         },
         {
-          "rank": 13,
+          "rank": 11,
           "name": "EthanCode",
           "host": "api.ethancode.xyz",
           "ratio": 0.1,
@@ -357,7 +337,7 @@
           "page": "https://openprice.club/relay/site/ethancode-xyz"
         },
         {
-          "rank": 14,
+          "rank": 12,
           "name": "荔枝Ai",
           "host": "sudobug.top",
           "ratio": 0.1,
@@ -367,7 +347,7 @@
           "page": "https://openprice.club/relay/site/sudobug-top"
         },
         {
-          "rank": 15,
+          "rank": 13,
           "name": "x-llm",
           "host": "x-llm.cc",
           "ratio": 0.1,
@@ -377,27 +357,37 @@
           "page": "https://openprice.club/relay/site/x-llm-cc"
         },
         {
-          "rank": 16,
+          "rank": 14,
+          "name": "汪汪の中转站",
+          "host": "api.hyhawang.com",
+          "ratio": 0.1,
+          "vsMedian": 60,
+          "availability": 100,
+          "models": 119,
+          "page": "https://openprice.club/relay/site/hyhawang-com"
+        },
+        {
+          "rank": 15,
           "name": "Pixel API",
           "host": "api.ai-pixel.online",
           "ratio": 0.1,
           "vsMedian": 60,
           "availability": 100,
-          "models": 120,
+          "models": 118,
           "page": "https://openprice.club/relay/site/ai-pixel-online"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "云影 API",
           "host": "yyapi.cloud",
           "ratio": 0.1,
           "vsMedian": 60,
           "availability": 100,
-          "models": 112,
+          "models": 110,
           "page": "https://openprice.club/relay/site/yyapi-cloud"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Lbwnb API",
           "host": "lbwcxknb.ccwu.cc",
           "ratio": 0.1,
@@ -407,7 +397,7 @@
           "page": "https://openprice.club/relay/site/lbwcxknb-ccwu-cc"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "LingShu AI",
           "host": "api.strategyhub.cc",
           "ratio": 0.1,
@@ -417,21 +407,31 @@
           "page": "https://openprice.club/relay/site/strategyhub-cc"
         },
         {
+          "rank": 19,
+          "name": "WINKCHAT",
+          "host": "winkgo.xyz",
+          "ratio": 0.1,
+          "vsMedian": 60,
+          "availability": 100,
+          "models": 98,
+          "page": "https://openprice.club/relay/site/winkgo-xyz"
+        },
+        {
           "rank": 20,
           "name": "OnlyCode",
           "host": "ai.realseek.wiki",
           "ratio": 0.1,
           "vsMedian": 60,
           "availability": 100,
-          "models": 98,
+          "models": 97,
           "page": "https://openprice.club/relay/site/ai-realseek-wiki"
         }
       ]
     },
     {
       "family": "Gemini",
-      "sites": 2129,
-      "rankedSites": 1597,
+      "sites": 2127,
+      "rankedSites": 1599,
       "lowest": 0.1,
       "median": 0.8,
       "page": "https://openprice.club/relay/gemini",
@@ -448,16 +448,6 @@
         },
         {
           "rank": 2,
-          "name": "夜总会",
-          "host": "api.yezonghui.org",
-          "ratio": 0.1,
-          "vsMedian": 88,
-          "availability": 100,
-          "models": 167,
-          "page": "https://openprice.club/relay/site/yezonghui-org"
-        },
-        {
-          "rank": 3,
           "name": "EthanCode",
           "host": "api.ethancode.xyz",
           "ratio": 0.1,
@@ -467,27 +457,27 @@
           "page": "https://openprice.club/relay/site/ethancode-xyz"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "name": "云影 API",
           "host": "yyapi.cloud",
           "ratio": 0.1,
           "vsMedian": 88,
           "availability": 100,
-          "models": 112,
+          "models": 110,
           "page": "https://openprice.club/relay/site/yyapi-cloud"
         },
         {
-          "rank": 5,
-          "name": "NikoAPI",
-          "host": "nikoapi.xyz",
+          "rank": 4,
+          "name": "夜总会",
+          "host": "api.yezonghui.org",
           "ratio": 0.1,
           "vsMedian": 88,
           "availability": 100,
-          "models": 83,
-          "page": "https://openprice.club/relay/site/nikoapi-xyz"
+          "models": 109,
+          "page": "https://openprice.club/relay/site/yezonghui-org"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "name": "天才第一步-歪歪纸尿裤",
           "host": "ai.939593.xyz",
           "ratio": 0.1,
@@ -497,14 +487,24 @@
           "page": "https://openprice.club/relay/site/ai-939593-xyz"
         },
         {
+          "rank": 6,
+          "name": "NikoAPI",
+          "host": "nikoapi.xyz",
+          "ratio": 0.1,
+          "vsMedian": 88,
+          "availability": 100,
+          "models": 76,
+          "page": "https://openprice.club/relay/site/nikoapi-xyz"
+        },
+        {
           "rank": 7,
           "name": "XingWan Club",
-          "host": "tz.xingwan.store",
+          "host": "xingwan.store",
           "ratio": 0.1,
           "vsMedian": 88,
           "availability": 100,
           "models": 45,
-          "page": "https://openprice.club/relay/site/tz-xingwan-store"
+          "page": "https://openprice.club/relay/site/xingwan-store"
         },
         {
           "rank": 8,
@@ -553,7 +553,7 @@
           "ratio": 0.1,
           "vsMedian": 88,
           "availability": 100,
-          "models": 107,
+          "models": 109,
           "page": "https://openprice.club/relay/site/xiaoyaoxx-cn"
         },
         {
@@ -573,7 +573,7 @@
           "ratio": 0.1,
           "vsMedian": 88,
           "availability": 100,
-          "models": 133,
+          "models": 138,
           "page": "https://openprice.club/relay/site/zlkpro-tech"
         },
         {
@@ -603,7 +603,7 @@
           "ratio": 0.105,
           "vsMedian": 87,
           "availability": 100,
-          "models": 39,
+          "models": 34,
           "page": "https://openprice.club/relay/site/sbbbbbbbbb-xyz"
         },
         {
@@ -612,36 +612,36 @@
           "host": "cc2.cx",
           "ratio": 0.105,
           "vsMedian": 87,
-          "availability": 90,
+          "availability": 96.9,
           "models": 326,
           "page": "https://openprice.club/relay/site/cc2-cx"
         },
         {
           "rank": 19,
-          "name": "毛利api",
-          "host": "openkun.xyz",
-          "ratio": 0.108,
-          "vsMedian": 87,
-          "availability": 100,
-          "models": 34,
-          "page": "https://openprice.club/relay/site/openkun-xyz"
-        },
-        {
-          "rank": 20,
           "name": "主站 aabao.ai",
           "host": "api.aabao.ai",
           "ratio": 0.1194,
           "vsMedian": 85,
-          "availability": 98.1,
-          "models": 267,
+          "availability": 99.4,
+          "models": 263,
           "page": "https://openprice.club/relay/site/aabao-ai"
+        },
+        {
+          "rank": 20,
+          "name": "deepkey.top",
+          "host": "deepkey.top",
+          "ratio": 0.12,
+          "vsMedian": 85,
+          "availability": 100,
+          "models": 424,
+          "page": "https://openprice.club/relay/site/deepkey-top"
         }
       ]
     },
     {
       "family": "Grok",
-      "sites": 1737,
-      "rankedSites": 1296,
+      "sites": 1738,
+      "rankedSites": 1300,
       "lowest": 0.1,
       "median": 0.3,
       "page": "https://openprice.club/relay/grok",
@@ -649,12 +649,12 @@
         {
           "rank": 1,
           "name": "CKF AI TECH 小鸡农场",
-          "host": "api.ckff.tech",
+          "host": "api2.68886868.xyz",
           "ratio": 0.1,
           "vsMedian": 67,
           "availability": 100,
-          "models": 183,
-          "page": "https://openprice.club/relay/site/ckff-tech"
+          "models": 194,
+          "page": "https://openprice.club/relay/site/api2-68886868-xyz"
         },
         {
           "rank": 2,
@@ -663,7 +663,7 @@
           "ratio": 0.1,
           "vsMedian": 67,
           "availability": 100,
-          "models": 103,
+          "models": 108,
           "page": "https://openprice.club/relay/site/ai-zhihengxiangyu-com"
         },
         {
@@ -698,6 +698,16 @@
         },
         {
           "rank": 6,
+          "name": "Oreniva",
+          "host": "api.oreniva.com",
+          "ratio": 0.1,
+          "vsMedian": 67,
+          "availability": 100,
+          "models": 64,
+          "page": "https://openprice.club/relay/site/oreniva-com"
+        },
+        {
+          "rank": 7,
           "name": "BotNio",
           "host": "onefun.top",
           "ratio": 0.1,
@@ -705,16 +715,6 @@
           "availability": 100,
           "models": 63,
           "page": "https://openprice.club/relay/site/onefun-top"
-        },
-        {
-          "rank": 7,
-          "name": "Oreniva",
-          "host": "api.oreniva.com",
-          "ratio": 0.1,
-          "vsMedian": 67,
-          "availability": 100,
-          "models": 63,
-          "page": "https://openprice.club/relay/site/oreniva-com"
         },
         {
           "rank": 8,
@@ -759,25 +759,15 @@
         {
           "rank": 12,
           "name": "XingWan Club",
-          "host": "tz.xingwan.store",
+          "host": "xingwan.store",
           "ratio": 0.1,
           "vsMedian": 67,
           "availability": 100,
           "models": 45,
-          "page": "https://openprice.club/relay/site/tz-xingwan-store"
+          "page": "https://openprice.club/relay/site/xingwan-store"
         },
         {
           "rank": 13,
-          "name": "LT AI",
-          "host": "ai.lt4net.org",
-          "ratio": 0.1,
-          "vsMedian": 67,
-          "availability": 100,
-          "models": 43,
-          "page": "https://openprice.club/relay/site/ai-lt4net-org"
-        },
-        {
-          "rank": 14,
           "name": "nexfaro 探索科技",
           "host": "ai.nexfaro.com",
           "ratio": 0.1,
@@ -787,14 +777,24 @@
           "page": "https://openprice.club/relay/site/ai-nexfaro-com"
         },
         {
+          "rank": 14,
+          "name": "LT AI",
+          "host": "ai.ltcraft.cn",
+          "ratio": 0.1,
+          "vsMedian": 67,
+          "availability": 100,
+          "models": 42,
+          "page": "https://openprice.club/relay/site/ai-ltcraft-cn"
+        },
+        {
           "rank": 15,
           "name": "api123.top",
-          "host": "api123.icu",
+          "host": "api123.top",
           "ratio": 0.1,
           "vsMedian": 67,
           "availability": 100,
           "models": 39,
-          "page": "https://openprice.club/relay/site/api123-icu"
+          "page": "https://openprice.club/relay/site/api123-top"
         },
         {
           "rank": 16,
@@ -851,33 +851,13 @@
     {
       "family": "DeepSeek",
       "sites": 2208,
-      "rankedSites": 1659,
+      "rankedSites": 1662,
       "lowest": 0.05,
       "median": 0.5,
       "page": "https://openprice.club/relay/deepseek",
       "top": [
         {
           "rank": 1,
-          "name": "ZhongY API",
-          "host": "ai.zyyun.xyz",
-          "ratio": 0.05,
-          "vsMedian": 90,
-          "availability": 100,
-          "models": 236,
-          "page": "https://openprice.club/relay/site/ai-zyyun-xyz"
-        },
-        {
-          "rank": 2,
-          "name": "Sixoner AI中转站",
-          "host": "sub.sixoner.com",
-          "ratio": 0.05,
-          "vsMedian": 90,
-          "availability": 100,
-          "models": 187,
-          "page": "https://openprice.club/relay/site/sub-sixoner-com"
-        },
-        {
-          "rank": 3,
           "name": "气泡水",
           "host": "qipaoshui.buzz",
           "ratio": 0.05,
@@ -887,37 +867,37 @@
           "page": "https://openprice.club/relay/site/qipaoshui-buzz"
         },
         {
-          "rank": 4,
+          "rank": 2,
           "name": "Pixel API",
           "host": "api.ai-pixel.online",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 120,
+          "models": 118,
           "page": "https://openprice.club/relay/site/ai-pixel-online"
         },
         {
-          "rank": 5,
+          "rank": 3,
           "name": "YeToken",
           "host": "yetoken.vip",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 91,
+          "models": 106,
           "page": "https://openprice.club/relay/site/yetoken-vip"
         },
         {
-          "rank": 6,
+          "rank": 4,
           "name": "可达鸭鸭 API",
           "host": "ai.kdysite.cloud",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 86,
+          "models": 85,
           "page": "https://openprice.club/relay/site/ai-kdysite-cloud"
         },
         {
-          "rank": 7,
+          "rank": 5,
           "name": "派大星",
           "host": "api.aigo0.com",
           "ratio": 0.05,
@@ -927,7 +907,7 @@
           "page": "https://openprice.club/relay/site/aigo0-com"
         },
         {
-          "rank": 8,
+          "rank": 6,
           "name": "遂人 API",
           "host": "api.haokun.de",
           "ratio": 0.05,
@@ -937,27 +917,27 @@
           "page": "https://openprice.club/relay/site/haokun-de"
         },
         {
-          "rank": 9,
+          "rank": 7,
           "name": "Oreniva",
           "host": "api.oreniva.com",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 63,
+          "models": 64,
           "page": "https://openprice.club/relay/site/oreniva-com"
         },
         {
-          "rank": 10,
+          "rank": 8,
           "name": "MiloRouter",
           "host": "milorouter.com",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 35,
+          "models": 34,
           "page": "https://openprice.club/relay/site/milorouter-com"
         },
         {
-          "rank": 11,
+          "rank": 9,
           "name": "Sub2API",
           "host": "qwer069.com",
           "ratio": 0.05,
@@ -967,7 +947,7 @@
           "page": "https://openprice.club/relay/site/qwer069-com"
         },
         {
-          "rank": 12,
+          "rank": 10,
           "name": "ChooHub",
           "host": "choohub.net",
           "ratio": 0.05,
@@ -977,7 +957,7 @@
           "page": "https://openprice.club/relay/site/choohub-net"
         },
         {
-          "rank": 13,
+          "rank": 11,
           "name": "百分之五",
           "host": "ai.hdd.sb",
           "ratio": 0.05,
@@ -987,9 +967,9 @@
           "page": "https://openprice.club/relay/site/ai-hdd-sb"
         },
         {
-          "rank": 14,
+          "rank": 12,
           "name": "Ccode API",
-          "host": "api.ccode.vip",
+          "host": "ccode.vip",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
@@ -997,7 +977,7 @@
           "page": "https://openprice.club/relay/site/ccode-vip"
         },
         {
-          "rank": 15,
+          "rank": 13,
           "name": "章鱼公益平台",
           "host": "zhangyuapi.com",
           "ratio": 0.05,
@@ -1007,17 +987,17 @@
           "page": "https://openprice.club/relay/site/zhangyuapi-com"
         },
         {
-          "rank": 16,
+          "rank": 14,
           "name": "毛豆API",
           "host": "maodouapi.cc",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 67,
+          "models": 69,
           "page": "https://openprice.club/relay/site/maodouapi-cc"
         },
         {
-          "rank": 17,
+          "rank": 15,
           "name": "星舟API",
           "host": "ai.070798.xyz",
           "ratio": 0.05,
@@ -1027,7 +1007,7 @@
           "page": "https://openprice.club/relay/site/ai-070798-xyz"
         },
         {
-          "rank": 18,
+          "rank": 16,
           "name": "星云AI",
           "host": "faojzoo.cn",
           "ratio": 0.05,
@@ -1037,7 +1017,7 @@
           "page": "https://openprice.club/relay/site/faojzoo-cn"
         },
         {
-          "rank": 19,
+          "rank": 17,
           "name": "秋API",
           "host": "vulcanapi.com",
           "ratio": 0.05,
@@ -1047,57 +1027,67 @@
           "page": "https://openprice.club/relay/site/vulcanapi-com"
         },
         {
-          "rank": 20,
+          "rank": 18,
           "name": "不良人AI",
           "host": "buliangrenai.com",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 160,
+          "models": 159,
           "page": "https://openprice.club/relay/site/buliangrenai-com"
+        },
+        {
+          "rank": 19,
+          "name": "Taffy-Api",
+          "host": "api.taffcloud.xyz",
+          "ratio": 0.05,
+          "vsMedian": 90,
+          "availability": 100,
+          "models": 102,
+          "page": "https://openprice.club/relay/site/taffcloud-xyz"
+        },
+        {
+          "rank": 20,
+          "name": "Kimera奇美拉 API",
+          "host": "kimera.cc",
+          "ratio": 0.05,
+          "vsMedian": 90,
+          "availability": 100,
+          "models": 113,
+          "page": "https://openprice.club/relay/site/kimera-cc"
         }
       ]
     },
     {
       "family": "GLM",
-      "sites": 1863,
-      "rankedSites": 1396,
+      "sites": 1869,
+      "rankedSites": 1401,
       "lowest": 0.05,
       "median": 0.5,
       "page": "https://openprice.club/relay/glm",
       "top": [
         {
           "rank": 1,
-          "name": "ZhongY API",
-          "host": "ai.zyyun.xyz",
-          "ratio": 0.05,
-          "vsMedian": 90,
-          "availability": 100,
-          "models": 236,
-          "page": "https://openprice.club/relay/site/ai-zyyun-xyz"
-        },
-        {
-          "rank": 2,
           "name": "YeToken",
           "host": "yetoken.vip",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 91,
+          "models": 106,
           "page": "https://openprice.club/relay/site/yetoken-vip"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "name": "可达鸭鸭 API",
           "host": "ai.kdysite.cloud",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 86,
+          "models": 85,
           "page": "https://openprice.club/relay/site/ai-kdysite-cloud"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "name": "派大星",
           "host": "api.aigo0.com",
           "ratio": 0.05,
@@ -1107,7 +1097,7 @@
           "page": "https://openprice.club/relay/site/aigo0-com"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "name": "遂人 API",
           "host": "api.haokun.de",
           "ratio": 0.05,
@@ -1117,17 +1107,17 @@
           "page": "https://openprice.club/relay/site/haokun-de"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "name": "Oreniva",
           "host": "api.oreniva.com",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 63,
+          "models": 64,
           "page": "https://openprice.club/relay/site/oreniva-com"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "Sub2API",
           "host": "qwer069.com",
           "ratio": 0.05,
@@ -1137,7 +1127,7 @@
           "page": "https://openprice.club/relay/site/qwer069-com"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "百分之五",
           "host": "ai.hdd.sb",
           "ratio": 0.05,
@@ -1147,9 +1137,9 @@
           "page": "https://openprice.club/relay/site/ai-hdd-sb"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "Ccode API",
-          "host": "api.ccode.vip",
+          "host": "ccode.vip",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
@@ -1157,7 +1147,7 @@
           "page": "https://openprice.club/relay/site/ccode-vip"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "章鱼公益平台",
           "host": "zhangyuapi.com",
           "ratio": 0.05,
@@ -1167,7 +1157,7 @@
           "page": "https://openprice.club/relay/site/zhangyuapi-com"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "TNTAPI",
           "host": "tntapi.com",
           "ratio": 0.05,
@@ -1177,17 +1167,17 @@
           "page": "https://openprice.club/relay/site/tntapi-com"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "毛豆API",
           "host": "maodouapi.cc",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 67,
+          "models": 69,
           "page": "https://openprice.club/relay/site/maodouapi-cc"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "星舟API",
           "host": "ai.070798.xyz",
           "ratio": 0.05,
@@ -1197,7 +1187,7 @@
           "page": "https://openprice.club/relay/site/ai-070798-xyz"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "星云AI",
           "host": "faojzoo.cn",
           "ratio": 0.05,
@@ -1207,17 +1197,17 @@
           "page": "https://openprice.club/relay/site/faojzoo-cn"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "木瓜 API",
           "host": "api.mugua.link",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 50,
+          "models": 51,
           "page": "https://openprice.club/relay/site/mugua-link"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "方长",
           "host": "aikey.top",
           "ratio": 0.05,
@@ -1227,7 +1217,7 @@
           "page": "https://openprice.club/relay/site/aikey-top"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "秋API",
           "host": "vulcanapi.com",
           "ratio": 0.05,
@@ -1237,7 +1227,7 @@
           "page": "https://openprice.club/relay/site/vulcanapi-com"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Kimera奇美拉 API",
           "host": "kimera.cc",
           "ratio": 0.05,
@@ -1245,6 +1235,16 @@
           "availability": 100,
           "models": 113,
           "page": "https://openprice.club/relay/site/kimera-cc"
+        },
+        {
+          "rank": 18,
+          "name": "ZhongY API",
+          "host": "ai.zhongygod.com",
+          "ratio": 0.05,
+          "vsMedian": 90,
+          "availability": 100,
+          "models": 228,
+          "page": "https://openprice.club/relay/site/ai-zhongygod-com"
         },
         {
           "rank": 19,
@@ -1263,51 +1263,41 @@
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 133,
+          "models": 138,
           "page": "https://openprice.club/relay/site/zlkpro-tech"
         }
       ]
     },
     {
       "family": "Kimi",
-      "sites": 1737,
-      "rankedSites": 1289,
+      "sites": 1745,
+      "rankedSites": 1295,
       "lowest": 0.05,
-      "median": 0.52,
+      "median": 0.515,
       "page": "https://openprice.club/relay/kimi",
       "top": [
         {
           "rank": 1,
-          "name": "ZhongY API",
-          "host": "ai.zyyun.xyz",
-          "ratio": 0.05,
-          "vsMedian": 90,
-          "availability": 100,
-          "models": 236,
-          "page": "https://openprice.club/relay/site/ai-zyyun-xyz"
-        },
-        {
-          "rank": 2,
           "name": "YeToken",
           "host": "yetoken.vip",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 91,
+          "models": 106,
           "page": "https://openprice.club/relay/site/yetoken-vip"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "name": "可达鸭鸭 API",
           "host": "ai.kdysite.cloud",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 86,
+          "models": 85,
           "page": "https://openprice.club/relay/site/ai-kdysite-cloud"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "name": "派大星",
           "host": "api.aigo0.com",
           "ratio": 0.05,
@@ -1317,17 +1307,17 @@
           "page": "https://openprice.club/relay/site/aigo0-com"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "name": "Oreniva",
           "host": "api.oreniva.com",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 63,
+          "models": 64,
           "page": "https://openprice.club/relay/site/oreniva-com"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "name": "Sub2API",
           "host": "qwer069.com",
           "ratio": 0.05,
@@ -1337,7 +1327,7 @@
           "page": "https://openprice.club/relay/site/qwer069-com"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "百分之五",
           "host": "ai.hdd.sb",
           "ratio": 0.05,
@@ -1347,9 +1337,9 @@
           "page": "https://openprice.club/relay/site/ai-hdd-sb"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "Ccode API",
-          "host": "api.ccode.vip",
+          "host": "ccode.vip",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
@@ -1357,7 +1347,7 @@
           "page": "https://openprice.club/relay/site/ccode-vip"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "章鱼公益平台",
           "host": "zhangyuapi.com",
           "ratio": 0.05,
@@ -1367,17 +1357,17 @@
           "page": "https://openprice.club/relay/site/zhangyuapi-com"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "毛豆API",
           "host": "maodouapi.cc",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 67,
+          "models": 69,
           "page": "https://openprice.club/relay/site/maodouapi-cc"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "星舟API",
           "host": "ai.070798.xyz",
           "ratio": 0.05,
@@ -1387,17 +1377,17 @@
           "page": "https://openprice.club/relay/site/ai-070798-xyz"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "木瓜 API",
           "host": "api.mugua.link",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 50,
+          "models": 51,
           "page": "https://openprice.club/relay/site/mugua-link"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "秋API",
           "host": "vulcanapi.com",
           "ratio": 0.05,
@@ -1405,6 +1395,16 @@
           "availability": 100,
           "models": 180,
           "page": "https://openprice.club/relay/site/vulcanapi-com"
+        },
+        {
+          "rank": 13,
+          "name": "AI算力超市",
+          "host": "aiapi.market",
+          "ratio": 0.05,
+          "vsMedian": 90,
+          "availability": 100,
+          "models": 289,
+          "page": "https://openprice.club/relay/site/aiapi-market"
         },
         {
           "rank": 14,
@@ -1418,13 +1418,13 @@
         },
         {
           "rank": 15,
-          "name": "AI算力超市",
-          "host": "aiapi.market",
+          "name": "ZhongY API",
+          "host": "ai.zhongygod.com",
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 294,
-          "page": "https://openprice.club/relay/site/aiapi-market"
+          "models": 228,
+          "page": "https://openprice.club/relay/site/ai-zhongygod-com"
         },
         {
           "rank": 16,
@@ -1443,7 +1443,7 @@
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 133,
+          "models": 138,
           "page": "https://openprice.club/relay/site/zlkpro-tech"
         },
         {
@@ -1453,7 +1453,7 @@
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 207,
+          "models": 216,
           "page": "https://openprice.club/relay/site/momoapi-xin"
         },
         {
@@ -1462,52 +1462,42 @@
           "host": "token.54421666.xyz",
           "ratio": 0.05,
           "vsMedian": 90,
-          "availability": 99.7,
+          "availability": 99.9,
           "models": 75,
           "page": "https://openprice.club/relay/site/token-54421666-xyz"
         },
         {
           "rank": 20,
-          "name": "NuoAPI",
-          "host": "nuoapi.com",
+          "name": "星火AI 智能网关",
+          "host": "8xh.pro",
           "ratio": 0.05,
           "vsMedian": 90,
-          "availability": 95.8,
-          "models": 109,
-          "page": "https://openprice.club/relay/site/nuoapi-com"
+          "availability": 98.4,
+          "models": 83,
+          "page": "https://openprice.club/relay/site/8xh-pro"
         }
       ]
     },
     {
       "family": "Qwen",
-      "sites": 1193,
-      "rankedSites": 881,
+      "sites": 1203,
+      "rankedSites": 890,
       "lowest": 0.05,
       "median": 0.65,
       "page": "https://openprice.club/relay/qwen",
       "top": [
         {
           "rank": 1,
-          "name": "ZhongY API",
-          "host": "ai.zyyun.xyz",
-          "ratio": 0.05,
-          "vsMedian": 92,
-          "availability": 100,
-          "models": 236,
-          "page": "https://openprice.club/relay/site/ai-zyyun-xyz"
-        },
-        {
-          "rank": 2,
           "name": "可达鸭鸭 API",
           "host": "ai.kdysite.cloud",
           "ratio": 0.05,
           "vsMedian": 92,
           "availability": 100,
-          "models": 86,
+          "models": 85,
           "page": "https://openprice.club/relay/site/ai-kdysite-cloud"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "name": "派大星",
           "host": "api.aigo0.com",
           "ratio": 0.05,
@@ -1517,7 +1507,7 @@
           "page": "https://openprice.club/relay/site/aigo0-com"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "name": "遂人 API",
           "host": "api.haokun.de",
           "ratio": 0.05,
@@ -1527,17 +1517,17 @@
           "page": "https://openprice.club/relay/site/haokun-de"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "name": "Oreniva",
           "host": "api.oreniva.com",
           "ratio": 0.05,
           "vsMedian": 92,
           "availability": 100,
-          "models": 63,
+          "models": 64,
           "page": "https://openprice.club/relay/site/oreniva-com"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "name": "Sub2API",
           "host": "qwer069.com",
           "ratio": 0.05,
@@ -1547,7 +1537,7 @@
           "page": "https://openprice.club/relay/site/qwer069-com"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "百分之五",
           "host": "ai.hdd.sb",
           "ratio": 0.05,
@@ -1557,7 +1547,7 @@
           "page": "https://openprice.club/relay/site/ai-hdd-sb"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "秋API",
           "host": "vulcanapi.com",
           "ratio": 0.05,
@@ -1567,7 +1557,7 @@
           "page": "https://openprice.club/relay/site/vulcanapi-com"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "Kimera奇美拉 API",
           "host": "kimera.cc",
           "ratio": 0.05,
@@ -1577,54 +1567,64 @@
           "page": "https://openprice.club/relay/site/kimera-cc"
         },
         {
+          "rank": 9,
+          "name": "ZhongY API",
+          "host": "ai.zhongygod.com",
+          "ratio": 0.05,
+          "vsMedian": 92,
+          "availability": 100,
+          "models": 228,
+          "page": "https://openprice.club/relay/site/ai-zhongygod-com"
+        },
+        {
           "rank": 10,
           "name": "ZLKpro api",
           "host": "api.zlkpro.tech",
           "ratio": 0.05,
           "vsMedian": 92,
           "availability": 100,
-          "models": 133,
+          "models": 138,
           "page": "https://openprice.club/relay/site/zlkpro-tech"
         },
         {
           "rank": 11,
-          "name": "NuoAPI",
-          "host": "nuoapi.com",
-          "ratio": 0.05,
-          "vsMedian": 92,
-          "availability": 95.8,
-          "models": 109,
-          "page": "https://openprice.club/relay/site/nuoapi-com"
-        },
-        {
-          "rank": 12,
           "name": "星火AI 智能网关",
           "host": "8xh.pro",
           "ratio": 0.05,
           "vsMedian": 92,
-          "availability": 95,
+          "availability": 98.4,
           "models": 83,
           "page": "https://openprice.club/relay/site/8xh-pro"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "RapidApi",
           "host": "rapidapi.cc",
           "ratio": 0.05,
           "vsMedian": 92,
-          "availability": 91.8,
+          "availability": 97.4,
           "models": 109,
           "page": "https://openprice.club/relay/site/rapidapi-cc"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "Mcapple HUB",
           "host": "api.mcapple.top",
           "ratio": 0.05,
           "vsMedian": 92,
-          "availability": 91.6,
+          "availability": 97.4,
           "models": 85,
           "page": "https://openprice.club/relay/site/mcapple-top"
+        },
+        {
+          "rank": 14,
+          "name": "NuoAPI",
+          "host": "nuoapi.com",
+          "ratio": 0.05,
+          "vsMedian": 92,
+          "availability": 93.4,
+          "models": 109,
+          "page": "https://openprice.club/relay/site/nuoapi-com"
         },
         {
           "rank": 15,
@@ -1633,7 +1633,7 @@
           "ratio": 0.055,
           "vsMedian": 92,
           "availability": 100,
-          "models": 213,
+          "models": 208,
           "page": "https://openprice.club/relay/site/furry-vg"
         },
         {
@@ -1642,7 +1642,7 @@
           "host": "xigong.cloud",
           "ratio": 0.055,
           "vsMedian": 92,
-          "availability": 99.9,
+          "availability": 100,
           "models": 74,
           "page": "https://openprice.club/relay/site/xigong-cloud"
         },
@@ -1683,7 +1683,7 @@
           "ratio": 0.06,
           "vsMedian": 91,
           "availability": 100,
-          "models": 177,
+          "models": 178,
           "page": "https://openprice.club/relay/site/aiapibank-com"
         }
       ]
@@ -1696,11 +1696,11 @@
       "unit": "人民币 / 百万词元",
       "model": "Opus 5.5",
       "modelId": "claude-opus-5-5",
-      "sites": 1729,
+      "sites": 1734,
       "official": {
-        "input": 26.854,
-        "output": 134.27,
-        "cacheRead": 1.343
+        "input": 26.834,
+        "output": 134.168,
+        "cacheRead": 1.342
       },
       "lowest": {
         "input": 0.6,
@@ -1813,6 +1813,16 @@
         },
         {
           "rank": 11,
+          "name": "QYAI",
+          "host": "ai.qystart.top",
+          "input": 0.6,
+          "output": 3,
+          "cacheRead": 0.03,
+          "availability": 100,
+          "page": "https://openprice.club/relay/site/ai-qystart-top"
+        },
+        {
+          "rank": 12,
           "name": "Redpanda",
           "host": "api.redpanda.study",
           "input": 0.6,
@@ -1822,7 +1832,7 @@
           "page": "https://openprice.club/relay/site/redpanda-study"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "RouteEasy",
           "host": "api.routeeasy.ai",
           "input": 0.6,
@@ -1832,7 +1842,7 @@
           "page": "https://openprice.club/relay/site/routeeasy-ai"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Sanbai API",
           "host": "api.sanbailab.com",
           "input": 0.6,
@@ -1842,7 +1852,7 @@
           "page": "https://openprice.club/relay/site/sanbailab-com"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Tina-cooper",
           "host": "api.tina-cooper.top",
           "input": 0.6,
@@ -1852,7 +1862,7 @@
           "page": "https://openprice.club/relay/site/tina-cooper-top"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Token 88",
           "host": "t8api.com",
           "input": 0.6,
@@ -1862,7 +1872,7 @@
           "page": "https://openprice.club/relay/site/t8api-com"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "VanYo AI",
           "host": "api.vanyospace.com",
           "input": 0.6,
@@ -1872,7 +1882,7 @@
           "page": "https://openprice.club/relay/site/vanyospace-com"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Xinyun API",
           "host": "api.xinyunai.cloud",
           "input": 0.6,
@@ -1882,7 +1892,7 @@
           "page": "https://openprice.club/relay/site/xinyunai-cloud"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "可达鸭鸭 API",
           "host": "ai.kdysite.cloud",
           "input": 0.6,
@@ -1892,7 +1902,7 @@
           "page": "https://openprice.club/relay/site/ai-kdysite-cloud"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "哈利恩API总站",
           "host": "halion.asia",
           "input": 0.6,
@@ -1900,16 +1910,6 @@
           "cacheRead": 0.03,
           "availability": 100,
           "page": "https://openprice.club/relay/site/halion-asia"
-        },
-        {
-          "rank": 20,
-          "name": "嫦娥API",
-          "host": "change-api.com",
-          "input": 0.6,
-          "output": 3,
-          "cacheRead": 0.03,
-          "availability": 100,
-          "page": "https://openprice.club/relay/site/change-api-com"
         }
       ]
     },
@@ -1919,10 +1919,10 @@
       "unit": "人民币 / 百万词元",
       "model": "GPT-6.2 Sol",
       "modelId": "gpt-6.2-sol",
-      "sites": 1759,
+      "sites": 1761,
       "official": {
-        "input": 13.427,
-        "output": 67.135,
+        "input": 13.417,
+        "output": 67.084,
         "cacheRead": 0.671
       },
       "lowest": {
@@ -2096,6 +2096,16 @@
         },
         {
           "rank": 17,
+          "name": "iMiss",
+          "host": "imiss.site",
+          "input": 0.2,
+          "output": 1,
+          "cacheRead": 0.01,
+          "availability": 100,
+          "page": "https://openprice.club/relay/site/imiss-site"
+        },
+        {
+          "rank": 18,
           "name": "Lbwnb API",
           "host": "lbwcxknb.vip",
           "input": 0.2,
@@ -2105,7 +2115,7 @@
           "page": "https://openprice.club/relay/site/lbwcxknb-vip"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "LinkAPI",
           "host": "linkapi.cc",
           "input": 0.2,
@@ -2115,7 +2125,7 @@
           "page": "https://openprice.club/relay/site/linkapi-cc"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "ModNex",
           "host": "modnex.cc",
           "input": 0.2,
@@ -2123,16 +2133,6 @@
           "cacheRead": 0.01,
           "availability": 100,
           "page": "https://openprice.club/relay/site/modnex-cc"
-        },
-        {
-          "rank": 20,
-          "name": "MollyCloud",
-          "host": "mollycloud.cn",
-          "input": 0.2,
-          "output": 1,
-          "cacheRead": 0.01,
-          "availability": 100,
-          "page": "https://openprice.club/relay/site/mollycloud-cn"
         }
       ]
     }
@@ -2695,45 +2695,91 @@
       },
       {
         "day": "2026-12-20",
-        "onlineSites": 3938,
+        "onlineSites": 3935,
         "families": {
           "Claude": {
-            "sites": 2611,
+            "sites": 2607,
             "lowest": 0.1,
             "median": 0.6
           },
           "DeepSeek": {
-            "sites": 2210,
+            "sites": 2201,
             "lowest": 0.05,
             "median": 0.5
           },
           "Gemini": {
-            "sites": 2133,
+            "sites": 2126,
             "lowest": 0.1,
             "median": 0.8
           },
           "GLM": {
-            "sites": 1866,
+            "sites": 1861,
             "lowest": 0.05,
             "median": 0.5
           },
           "GPT": {
-            "sites": 2821,
+            "sites": 2815,
             "lowest": 0.1,
             "median": 0.25
           },
           "Grok": {
-            "sites": 1739,
+            "sites": 1738,
             "lowest": 0.1,
             "median": 0.3
           },
           "Kimi": {
-            "sites": 1741,
+            "sites": 1739,
             "lowest": 0.05,
-            "median": 0.52
+            "median": 0.515
           },
           "Qwen": {
-            "sites": 1194,
+            "sites": 1195,
+            "lowest": 0.05,
+            "median": 0.65
+          }
+        }
+      },
+      {
+        "day": "2026-12-21",
+        "onlineSites": 3937,
+        "families": {
+          "Claude": {
+            "sites": 2609,
+            "lowest": 0.1,
+            "median": 0.6
+          },
+          "DeepSeek": {
+            "sites": 2207,
+            "lowest": 0.05,
+            "median": 0.5
+          },
+          "Gemini": {
+            "sites": 2126,
+            "lowest": 0.1,
+            "median": 0.8
+          },
+          "GLM": {
+            "sites": 1868,
+            "lowest": 0.05,
+            "median": 0.5
+          },
+          "GPT": {
+            "sites": 2820,
+            "lowest": 0.1,
+            "median": 0.25
+          },
+          "Grok": {
+            "sites": 1737,
+            "lowest": 0.1,
+            "median": 0.3
+          },
+          "Kimi": {
+            "sites": 1744,
+            "lowest": 0.05,
+            "median": 0.515
+          },
+          "Qwen": {
+            "sites": 1202,
             "lowest": 0.05,
             "median": 0.65
           }
@@ -2967,6 +3013,10 @@
       },
       {
         "day": "2026-12-20",
+        "count": 9
+      },
+      {
+        "day": "2026-12-21",
         "count": 3
       }
     ]

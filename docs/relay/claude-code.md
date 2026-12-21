@@ -1,12 +1,12 @@
 ---
 permalink: /relay/claude-code/
 title: "Claude Code 中转站价格行情（2026年12月）：Opus 5.5 最低 ¥0.6 / 百万词元，前 20 家"
-description: "Claude Code 用哪家中转站便宜：1,729 家中转站有 Opus 5.5 报价，每百万词元输入最低 ¥0.6、中位 ¥2.8，官方 ¥26.9。前 20 家的输入、输出、缓存价，每日同步自 OpenPrice。"
+description: "Claude Code 用哪家中转站便宜：1,734 家中转站有 Opus 5.5 报价，每百万词元输入最低 ¥0.6、中位 ¥2.8，官方 ¥26.8。前 20 家的输入、输出、缓存价，每日同步自 OpenPrice。"
 ---
 
 # Claude Code 中转站价格行情（2026年12月）
 
-截至 2026-12-20 14:22（北京时间），**1,729 家中转站有 Opus 5.5 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥26.9、输出 ¥134.3；中转**最低输入 ¥0.6**、中位 ¥2.8。最便宜的三家：Oba ai（api.oba.net，输入 ¥0.6）、ZLKpro api（api.zlkpro.tech，输入 ¥0.6）、AIAPIBANK（aiapibank.com，输入 ¥0.6）。
+截至 2026-12-21 14:59（北京时间），**1,734 家中转站有 Opus 5.5 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥26.8、输出 ¥134.2；中转**最低输入 ¥0.6**、中位 ¥2.8。最便宜的三家：Oba ai（api.oba.net，输入 ¥0.6）、ZLKpro api（api.zlkpro.tech，输入 ¥0.6）、AIAPIBANK（aiapibank.com，输入 ¥0.6）。
 
 ## Claude Code 中转站前 20 名（Opus 5.5，元 / 百万词元）
 
@@ -22,16 +22,16 @@ description: "Claude Code 用哪家中转站便宜：1,729 家中转站有 Opus 
 | 8 | [ModuRelay](https://openprice.club/relay/site/ai-zhihengxiangyu-com)（ai.zhihengxiangyu.com） | ¥0.6 | ¥3 | ¥0.03 | 100% |
 | 9 | [OHLAO AI](https://openprice.club/relay/site/fast-ohlao-cfd)（fast.ohlao.cfd） | ¥0.6 | ¥3 | ¥0.03 | 100% |
 | 10 | [OneTop AI](https://openprice.club/relay/site/onetopai-com)（onetopai.com） | ¥0.6 | ¥3 | ¥0.03 | 100% |
-| 11 | [Redpanda](https://openprice.club/relay/site/redpanda-study)（api.redpanda.study） | ¥0.6 | ¥3 | ¥0.03 | 100% |
-| 12 | [RouteEasy](https://openprice.club/relay/site/routeeasy-ai)（api.routeeasy.ai） | ¥0.6 | ¥3 | ¥0.03 | 100% |
-| 13 | [Sanbai API](https://openprice.club/relay/site/sanbailab-com)（api.sanbailab.com） | ¥0.6 | ¥3 | ¥0.03 | 100% |
-| 14 | [Tina-cooper](https://openprice.club/relay/site/tina-cooper-top)（api.tina-cooper.top） | ¥0.6 | ¥3 | ¥0.03 | 100% |
-| 15 | [Token 88](https://openprice.club/relay/site/t8api-com)（t8api.com） | ¥0.6 | ¥3 | ¥0.03 | 100% |
-| 16 | [VanYo AI](https://openprice.club/relay/site/vanyospace-com)（api.vanyospace.com） | ¥0.6 | ¥3 | ¥0.03 | 100% |
-| 17 | [Xinyun API](https://openprice.club/relay/site/xinyunai-cloud)（api.xinyunai.cloud） | ¥0.6 | ¥3 | ¥0.03 | 100% |
-| 18 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | ¥0.6 | ¥3 | ¥0.03 | 100% |
-| 19 | [哈利恩API总站](https://openprice.club/relay/site/halion-asia)（halion.asia） | ¥0.6 | ¥3 | ¥0.03 | 100% |
-| 20 | [嫦娥API](https://openprice.club/relay/site/change-api-com)（change-api.com） | ¥0.6 | ¥3 | ¥0.03 | 100% |
+| 11 | [QYAI](https://openprice.club/relay/site/ai-qystart-top)（ai.qystart.top） | ¥0.6 | ¥3 | ¥0.03 | 100% |
+| 12 | [Redpanda](https://openprice.club/relay/site/redpanda-study)（api.redpanda.study） | ¥0.6 | ¥3 | ¥0.03 | 100% |
+| 13 | [RouteEasy](https://openprice.club/relay/site/routeeasy-ai)（api.routeeasy.ai） | ¥0.6 | ¥3 | ¥0.03 | 100% |
+| 14 | [Sanbai API](https://openprice.club/relay/site/sanbailab-com)（api.sanbailab.com） | ¥0.6 | ¥3 | ¥0.03 | 100% |
+| 15 | [Tina-cooper](https://openprice.club/relay/site/tina-cooper-top)（api.tina-cooper.top） | ¥0.6 | ¥3 | ¥0.03 | 100% |
+| 16 | [Token 88](https://openprice.club/relay/site/t8api-com)（t8api.com） | ¥0.6 | ¥3 | ¥0.03 | 100% |
+| 17 | [VanYo AI](https://openprice.club/relay/site/vanyospace-com)（api.vanyospace.com） | ¥0.6 | ¥3 | ¥0.03 | 100% |
+| 18 | [Xinyun API](https://openprice.club/relay/site/xinyunai-cloud)（api.xinyunai.cloud） | ¥0.6 | ¥3 | ¥0.03 | 100% |
+| 19 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | ¥0.6 | ¥3 | ¥0.03 | 100% |
+| 20 | [哈利恩API总站](https://openprice.club/relay/site/halion-asia)（halion.asia） | ¥0.6 | ¥3 | ¥0.03 | 100% |
 
 完整排名和第二档模型的价格：**[OpenPrice · Claude Code 中转站价格榜](https://openprice.club/relay/claude-code)**（每小时更新）。Claude Code 的长任务里缓存读取占大部分用量，缓存价比输入价更影响月花费。
 
