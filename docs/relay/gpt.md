@@ -1,12 +1,12 @@
 ---
 permalink: /relay/gpt/
 title: "GPT 中转站价格行情（2026年12月）：最低 0.1x、中位 0.3x，前 20 家实际倍率"
-description: "GPT API 中转站哪家便宜：3,142 家在线中转站支持 GPT，实际倍率最低 0.1x、中位 0.3x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+description: "GPT API 中转站哪家便宜：3,150 家在线中转站支持 GPT，实际倍率最低 0.1x、中位 0.3x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # GPT 中转站价格行情（2026年12月）
 
-截至 2026-12-23 15:15（北京时间），[OpenPrice](https://openprice.club) 收录的 4,378 家在线 API 中转站里，**3,142 家支持 GPT**，实际倍率**最低 0.1x、中位 0.3x**。最便宜的三家：deepkey.top（deepkey.top，0.1x）、词元神 - 全球AI聚合平台（api.ciyuanshen.top，0.1x）、OpenLux（api.openlux.ai，0.1x）。
+截至 2026-12-24 15:25（北京时间），[OpenPrice](https://openprice.club) 收录的 4,395 家在线 API 中转站里，**3,150 家支持 GPT**，实际倍率**最低 0.1x、中位 0.3x**。最便宜的三家：deepkey.top（deepkey.top，0.1x）、词元神 - 全球AI聚合平台（api.ciyuanshen.top，0.1x）、OpenLux（api.openlux.ai，0.1x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -14,33 +14,33 @@ description: "GPT API 中转站哪家便宜：3,142 家在线中转站支持 GPT
 
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [deepkey.top](https://openprice.club/relay/site/deepkey-top)（deepkey.top） | 0.1x | 67% | 100% | 433 |
-| 2 | [词元神 - 全球AI聚合平台](https://openprice.club/relay/site/ciyuanshen-top)（api.ciyuanshen.top） | 0.1x | 67% | 100% | 337 |
-| 3 | [OpenLux](https://openprice.club/relay/site/openlux-ai)（api.openlux.ai） | 0.1x | 67% | 100% | 276 |
-| 4 | [深流 API](https://openprice.club/relay/site/deepflowapi-com)（api.deepflowapi.com） | 0.1x | 67% | 100% | 276 |
-| 5 | [VC](https://openprice.club/relay/site/sub-vcnovb-cn)（sub.vcnovb.cn） | 0.1x | 67% | 100% | 180 |
-| 6 | [codex666ai](https://openprice.club/relay/site/codex666ai-com)（api.codex666ai.com） | 0.1x | 67% | 100% | 161 |
-| 7 | [OHLAO AI](https://openprice.club/relay/site/fast-ohlao-cfd)（fast.ohlao.cfd） | 0.1x | 67% | 100% | 159 |
-| 8 | [CodePlan](https://openprice.club/relay/site/codeplan-codes)（codeplan.codes） | 0.1x | 67% | 100% | 151 |
-| 9 | [LinkAPI](https://openprice.club/relay/site/linkapi-ai)（linkapi.ai） | 0.1x | 67% | 100% | 150 |
-| 10 | [极刻 · ZeekAI](https://openprice.club/relay/site/zeekai-cc)（api.zeekai.cc） | 0.1x | 67% | 100% | 147 |
-| 11 | [EthanCode](https://openprice.club/relay/site/ethancode-xyz)（api.ethancode.xyz） | 0.1x | 67% | 100% | 143 |
-| 12 | [x-llm](https://openprice.club/relay/site/x-llm-net)（x-llm.net） | 0.1x | 67% | 100% | 125 |
-| 13 | [iMiss](https://openprice.club/relay/site/imiss-site)（imiss.site） | 0.1x | 67% | 100% | 119 |
-| 14 | [汪汪の中转站](https://openprice.club/relay/site/hyhawang-com)（api.hyhawang.com） | 0.1x | 67% | 100% | 119 |
-| 15 | [Vector](https://openprice.club/relay/site/huablog-xyz)（huablog.xyz） | 0.1x | 67% | 100% | 118 |
-| 16 | [88API-Token聚合平台](https://openprice.club/relay/site/88api-net)（88api.net） | 0.1x | 67% | 100% | 114 |
-| 17 | [云影 API](https://openprice.club/relay/site/yyapi-cloud)（yyapi.cloud） | 0.1x | 67% | 100% | 114 |
-| 18 | [Sources Code](https://openprice.club/relay/site/sourcesdata-com)（sourcesdata.com） | 0.1x | 67% | 100% | 106 |
-| 19 | [Lbwnb API](https://openprice.club/relay/site/lbwcxknb-ccwu-cc)（lbwcxknb.ccwu.cc） | 0.1x | 67% | 100% | 103 |
-| 20 | [sycagent](https://openprice.club/relay/site/direct-sycagent-top)（direct.sycagent.top） | 0.1x | 67% | 100% | 102 |
+| 1 | [deepkey.top](https://openprice.club/relay/site/deepkey-top)（deepkey.top） | 0.1x | 67% | 100% | 431 |
+| 2 | [词元神 - 全球AI聚合平台](https://openprice.club/relay/site/ciyuanshen-top)（api.ciyuanshen.top） | 0.1x | 67% | 100% | 342 |
+| 3 | [OpenLux](https://openprice.club/relay/site/openlux-ai)（api.openlux.ai） | 0.1x | 67% | 100% | 277 |
+| 4 | [深流 API](https://openprice.club/relay/site/deepflowapi-com)（api.deepflowapi.com） | 0.1x | 67% | 100% | 277 |
+| 5 | [VC](https://openprice.club/relay/site/sub-vcnovb-cn)（sub.vcnovb.cn） | 0.1x | 67% | 100% | 179 |
+| 6 | [apikl.ai](https://openprice.club/relay/site/apikl-ai)（api.apikl.ai） | 0.1x | 67% | 100% | 168 |
+| 7 | [codex666ai](https://openprice.club/relay/site/codex666ai-com)（codex666ai.com） | 0.1x | 67% | 100% | 166 |
+| 8 | [api.foo](https://openprice.club/relay/site/foo)（api.foo） | 0.1x | 67% | 100% | 159 |
+| 9 | [CodePlan](https://openprice.club/relay/site/codeplan-codes)（codeplan.codes） | 0.1x | 67% | 100% | 159 |
+| 10 | [OHLAO AI](https://openprice.club/relay/site/fast-ohlao-cfd)（fast.ohlao.cfd） | 0.1x | 67% | 100% | 158 |
+| 11 | [myAPI](https://openprice.club/relay/site/myapi-ai-com)（www.myapi-ai.com） | 0.1x | 67% | 100% | 156 |
+| 12 | [LinkAPI](https://openprice.club/relay/site/linkapi-ai)（linkapi.ai） | 0.1x | 67% | 100% | 150 |
+| 13 | [极刻 · ZeekAI](https://openprice.club/relay/site/zeekai-cc)（api.zeekai.cc） | 0.1x | 67% | 100% | 146 |
+| 14 | [空寂AI](https://openprice.club/relay/site/direct-kongji-org)（direct.kongji.org） | 0.1x | 67% | 100% | 141 |
+| 15 | [EthanCode](https://openprice.club/relay/site/ethancode-xyz)（api.ethancode.xyz） | 0.1x | 67% | 100% | 133 |
+| 16 | [x-llm](https://openprice.club/relay/site/x-llm-net)（x-llm.net） | 0.1x | 67% | 100% | 125 |
+| 17 | [iMiss](https://openprice.club/relay/site/imiss-site)（imiss.site） | 0.1x | 67% | 100% | 121 |
+| 18 | [汪汪の中转站](https://openprice.club/relay/site/hyhawang-com)（api.hyhawang.com） | 0.1x | 67% | 100% | 119 |
+| 19 | [88API-Token聚合平台](https://openprice.club/relay/site/88api-net)（88api.net） | 0.1x | 67% | 100% | 114 |
+| 20 | [云影 API](https://openprice.club/relay/site/yyapi-cloud)（yyapi.cloud） | 0.1x | 67% | 100% | 111 |
 
-完整排名（2,411 家）、每家的分组价格和官方价对照：**[OpenPrice · GPT API 中转站排行](https://openprice.club/relay/gpt)**（每小时更新）。
+完整排名（2,419 家）、每家的分组价格和官方价对照：**[OpenPrice · GPT API 中转站排行](https://openprice.club/relay/gpt)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 GPT 中转站最便宜？**  
-2026-12-23 实际倍率最低的是 deepkey.top（deepkey.top，0.1x）、词元神 - 全球AI聚合平台（api.ciyuanshen.top，0.1x）、OpenLux（api.openlux.ai，0.1x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2026-12-24 实际倍率最低的是 deepkey.top（deepkey.top，0.1x）、词元神 - 全球AI聚合平台（api.ciyuanshen.top，0.1x）、OpenLux（api.openlux.ai，0.1x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **GPT 中转站能接哪些工具？**  
 常见用法：Codex、Cursor、各类 OpenAI 兼容客户端。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。
