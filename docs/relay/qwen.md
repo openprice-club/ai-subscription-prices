@@ -1,12 +1,12 @@
 ---
 permalink: /relay/qwen/
 title: "Qwen 中转站价格行情（2026年12月）：最低 0.05x、中位 0.73x，前 20 家实际倍率"
-description: "Qwen API 中转站哪家便宜：1,415 家在线中转站支持 Qwen，实际倍率最低 0.05x、中位 0.73x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+description: "Qwen API 中转站哪家便宜：1,419 家在线中转站支持 Qwen，实际倍率最低 0.05x、中位 0.73x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Qwen 中转站价格行情（2026年12月）
 
-截至 2026-12-24 15:25（北京时间），[OpenPrice](https://openprice.club) 收录的 4,395 家在线 API 中转站里，**1,415 家支持 Qwen**，实际倍率**最低 0.05x、中位 0.73x**。最便宜的三家：可达鸭鸭 API（ai.kdysite.cloud，0.05x）、派大星（api.aigo0.com，0.05x）、遂人 API（api.haokun.de，0.05x）。
+截至 2026-12-25 15:23（北京时间），[OpenPrice](https://openprice.club) 收录的 4,388 家在线 API 中转站里，**1,419 家支持 Qwen**，实际倍率**最低 0.05x、中位 0.73x**。最便宜的三家：可达鸭鸭 API（ai.kdysite.cloud，0.05x）、派大星（api.aigo0.com，0.05x）、遂人 API（api.haokun.de，0.05x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -14,33 +14,33 @@ description: "Qwen API 中转站哪家便宜：1,415 家在线中转站支持 Qw
 
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | 0.05x | 93% | 100% | 89 |
+| 1 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | 0.05x | 93% | 100% | 90 |
 | 2 | [派大星](https://openprice.club/relay/site/aigo0-com)（api.aigo0.com） | 0.05x | 93% | 100% | 86 |
-| 3 | [遂人 API](https://openprice.club/relay/site/haokun-de)（api.haokun.de） | 0.05x | 93% | 100% | 81 |
-| 4 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.05x | 93% | 100% | 67 |
+| 3 | [遂人 API](https://openprice.club/relay/site/haokun-de)（api.haokun.de） | 0.05x | 93% | 100% | 80 |
+| 4 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.05x | 93% | 100% | 70 |
 | 5 | [百分之五](https://openprice.club/relay/site/ai-hdd-sb)（ai.hdd.sb） | 0.05x | 93% | 100% | 15 |
 | 6 | [Sub2API](https://openprice.club/relay/site/llm-twinight-co)（llm.twinight.co） | 0.05x | 93% | 100% | 140 |
-| 7 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 93% | 100% | 182 |
+| 7 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 93% | 100% | 184 |
 | 8 | [Kimera奇美拉 API](https://openprice.club/relay/site/kimera-cc)（kimera.cc） | 0.05x | 93% | 100% | 115 |
-| 9 | [ZhongY API](https://openprice.club/relay/site/ai-zhongygod-com)（ai.zhongygod.com） | 0.05x | 93% | 100% | 237 |
-| 10 | [ZLKPro API](https://openprice.club/relay/site/zlkpro-tech)（api.zlkpro.tech） | 0.05x | 93% | 100% | 147 |
+| 9 | [ZhongY API](https://openprice.club/relay/site/ai-zhongygod-com)（ai.zhongygod.com） | 0.05x | 93% | 100% | 234 |
+| 10 | [ZLKPro API](https://openprice.club/relay/site/zlkpro-tech)（api.zlkpro.tech） | 0.05x | 93% | 100% | 148 |
 | 11 | [RapidApi](https://openprice.club/relay/site/rapidapi-cc)（rapidapi.cc） | 0.05x | 93% | 100% | 110 |
-| 12 | [Mcapple HUB](https://openprice.club/relay/site/mcapple-top)（api.mcapple.top） | 0.05x | 93% | 99% | 85 |
-| 13 | [NuoAPI](https://openprice.club/relay/site/nuoapi-com)（nuoapi.com） | 0.05x | 93% | 90% | 113 |
-| 14 | [S3AI API](https://openprice.club/relay/site/furry-vg)（api.furry.vg） | 0.055x | 92% | 100% | 269 |
-| 15 | [Helunox](https://openprice.club/relay/site/ai-helunox-cc-cd)（ai.helunox.cc.cd） | 0.055x | 92% | 100% | 135 |
-| 16 | [Kedaya.ai](https://openprice.club/relay/site/kedaya-ai)（kedaya.ai） | 0.055x | 92% | 100% | 87 |
-| 17 | [西宫API](https://openprice.club/relay/site/xigong-cloud)（xigong.cloud） | 0.055x | 92% | 100% | 77 |
+| 12 | [NuoAPI](https://openprice.club/relay/site/nuoapi-com)（nuoapi.com） | 0.05x | 93% | 97% | 121 |
+| 13 | [Mcapple HUB](https://openprice.club/relay/site/mcapple-top)（api.mcapple.top） | 0.05x | 93% | 94% | 99 |
+| 14 | [Helunox](https://openprice.club/relay/site/ai-helunox-cc-cd)（ai.helunox.cc.cd） | 0.055x | 92% | 100% | 135 |
+| 15 | [Kedaya.ai](https://openprice.club/relay/site/kedaya-ai)（kedaya.ai） | 0.055x | 92% | 100% | 91 |
+| 16 | [西宫API](https://openprice.club/relay/site/xigong-cloud)（xigong.cloud） | 0.055x | 92% | 100% | 89 |
+| 17 | [S3AI API](https://openprice.club/relay/site/ai-furry-vg)（ai.furry.vg） | 0.055x | 92% | 40% | 269 |
 | 18 | [世界树-艾朵](https://openprice.club/relay/site/eido-top)（api.eido.top） | 0.0559x | 92% | 100% | 1494 |
 | 19 | [TK API](https://openprice.club/relay/site/ai-tkapi-site)（ai.tkapi.site） | 0.058x | 92% | 100% | 151 |
 | 20 | [Aicca](https://openprice.club/relay/site/ai-aicca-cc)（ai.aicca.cc） | 0.0597x | 92% | 100% | 53 |
 
-完整排名（1,068 家）、每家的分组价格和官方价对照：**[OpenPrice · Qwen API 中转站排行](https://openprice.club/relay/qwen)**（每小时更新）。
+完整排名（1,073 家）、每家的分组价格和官方价对照：**[OpenPrice · Qwen API 中转站排行](https://openprice.club/relay/qwen)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 Qwen 中转站最便宜？**  
-2026-12-24 实际倍率最低的是 可达鸭鸭 API（ai.kdysite.cloud，0.05x）、派大星（api.aigo0.com，0.05x）、遂人 API（api.haokun.de，0.05x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2026-12-25 实际倍率最低的是 可达鸭鸭 API（ai.kdysite.cloud，0.05x）、派大星（api.aigo0.com，0.05x）、遂人 API（api.haokun.de，0.05x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **Qwen 中转站能接哪些工具？**  
 常见用法：Qwen Code、Cline。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。

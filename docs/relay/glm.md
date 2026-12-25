@@ -1,12 +1,12 @@
 ---
 permalink: /relay/glm/
 title: "GLM 中转站价格行情（2026年12月）：最低 0.05x、中位 0.6x，前 20 家实际倍率"
-description: "GLM API 中转站哪家便宜：2,137 家在线中转站支持 GLM，实际倍率最低 0.05x、中位 0.6x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+description: "GLM API 中转站哪家便宜：2,136 家在线中转站支持 GLM，实际倍率最低 0.05x、中位 0.6x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # GLM 中转站价格行情（2026年12月）
 
-截至 2026-12-24 15:25（北京时间），[OpenPrice](https://openprice.club) 收录的 4,395 家在线 API 中转站里，**2,137 家支持 GLM**，实际倍率**最低 0.05x、中位 0.6x**。最便宜的三家：YeToken（yetoken.vip，0.05x）、可达鸭鸭 API（ai.kdysite.cloud，0.05x）、派大星（api.aigo0.com，0.05x）。
+截至 2026-12-25 15:23（北京时间），[OpenPrice](https://openprice.club) 收录的 4,388 家在线 API 中转站里，**2,136 家支持 GLM**，实际倍率**最低 0.05x、中位 0.6x**。最便宜的三家：YeToken（yetoken.vip，0.05x）、可达鸭鸭 API（ai.kdysite.cloud，0.05x）、派大星（api.aigo0.com，0.05x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -15,13 +15,13 @@ description: "GLM API 中转站哪家便宜：2,137 家在线中转站支持 GLM
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
 | 1 | [YeToken](https://openprice.club/relay/site/yetoken-vip)（yetoken.vip） | 0.05x | 92% | 100% | 103 |
-| 2 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | 0.05x | 92% | 100% | 89 |
+| 2 | [可达鸭鸭 API](https://openprice.club/relay/site/ai-kdysite-cloud)（ai.kdysite.cloud） | 0.05x | 92% | 100% | 90 |
 | 3 | [派大星](https://openprice.club/relay/site/aigo0-com)（api.aigo0.com） | 0.05x | 92% | 100% | 86 |
-| 4 | [遂人 API](https://openprice.club/relay/site/haokun-de)（api.haokun.de） | 0.05x | 92% | 100% | 81 |
-| 5 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.05x | 92% | 100% | 67 |
+| 4 | [遂人 API](https://openprice.club/relay/site/haokun-de)（api.haokun.de） | 0.05x | 92% | 100% | 80 |
+| 5 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.05x | 92% | 100% | 70 |
 | 6 | [小肥鱼中转站](https://openprice.club/relay/site/caillo-icu)（caillo.icu） | 0.05x | 92% | 100% | 18 |
 | 7 | [百分之五](https://openprice.club/relay/site/ai-hdd-sb)（ai.hdd.sb） | 0.05x | 92% | 100% | 15 |
-| 8 | [Ccode API](https://openprice.club/relay/site/ccode-vip)（ccode.vip） | 0.05x | 92% | 100% | 197 |
+| 8 | [Ccode API](https://openprice.club/relay/site/ccode-vip)（api.ccode.vip） | 0.05x | 92% | 100% | 197 |
 | 9 | [Sub2API](https://openprice.club/relay/site/llm-twinight-co)（llm.twinight.co） | 0.05x | 92% | 100% | 140 |
 | 10 | [章鱼公益平台](https://openprice.club/relay/site/zhangyuapi-com)（zhangyuapi.com） | 0.05x | 92% | 100% | 92 |
 | 11 | [星舟API](https://openprice.club/relay/site/ai-070798-xyz)（ai.070798.xyz） | 0.05x | 92% | 100% | 75 |
@@ -29,18 +29,18 @@ description: "GLM API 中转站哪家便宜：2,137 家在线中转站支持 GLM
 | 13 | [星云AI](https://openprice.club/relay/site/faojzoo-cn)（faojzoo.cn） | 0.05x | 92% | 100% | 59 |
 | 14 | [方长](https://openprice.club/relay/site/aikey-top)（aikey.top） | 0.05x | 92% | 100% | 58 |
 | 15 | [木瓜 API](https://openprice.club/relay/site/mugua-link)（api.mugua.link） | 0.05x | 92% | 100% | 53 |
-| 16 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 92% | 100% | 182 |
+| 16 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 92% | 100% | 184 |
 | 17 | [Kimera奇美拉 API](https://openprice.club/relay/site/kimera-cc)（kimera.cc） | 0.05x | 92% | 100% | 115 |
-| 18 | [ZhongY API](https://openprice.club/relay/site/ai-zhongygod-com)（ai.zhongygod.com） | 0.05x | 92% | 100% | 237 |
+| 18 | [ZhongY API](https://openprice.club/relay/site/ai-zhongygod-com)（ai.zhongygod.com） | 0.05x | 92% | 100% | 234 |
 | 19 | [平价api](https://openprice.club/relay/site/asdfas-party)（api.asdfas.party） | 0.05x | 92% | 100% | 76 |
-| 20 | [ZLKPro API](https://openprice.club/relay/site/zlkpro-tech)（api.zlkpro.tech） | 0.05x | 92% | 100% | 147 |
+| 20 | [ZLKPro API](https://openprice.club/relay/site/zlkpro-tech)（api.zlkpro.tech） | 0.05x | 92% | 100% | 148 |
 
-完整排名（1,626 家）、每家的分组价格和官方价对照：**[OpenPrice · GLM API 中转站排行](https://openprice.club/relay/glm)**（每小时更新）。
+完整排名（1,628 家）、每家的分组价格和官方价对照：**[OpenPrice · GLM API 中转站排行](https://openprice.club/relay/glm)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 GLM 中转站最便宜？**  
-2026-12-24 实际倍率最低的是 YeToken（yetoken.vip，0.05x）、可达鸭鸭 API（ai.kdysite.cloud，0.05x）、派大星（api.aigo0.com，0.05x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2026-12-25 实际倍率最低的是 YeToken（yetoken.vip，0.05x）、可达鸭鸭 API（ai.kdysite.cloud，0.05x）、派大星（api.aigo0.com，0.05x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **GLM 中转站能接哪些工具？**  
 常见用法：Claude Code（Anthropic 兼容接口）、Cline。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。
