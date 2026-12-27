@@ -1,12 +1,12 @@
 ---
 permalink: /relay/kimi/
 title: "Kimi 中转站价格行情（2026年12月）：最低 0.05x、中位 0.6x，前 20 家实际倍率"
-description: "Kimi API 中转站哪家便宜：1,994 家在线中转站支持 Kimi，实际倍率最低 0.05x、中位 0.6x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+description: "Kimi API 中转站哪家便宜：2,021 家在线中转站支持 Kimi，实际倍率最低 0.05x、中位 0.6x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Kimi 中转站价格行情（2026年12月）
 
-截至 2026-12-26 15:03（北京时间），[OpenPrice](https://openprice.club) 收录的 4,369 家在线 API 中转站里，**1,994 家支持 Kimi**，实际倍率**最低 0.05x、中位 0.6x**。最便宜的三家：YeToken（yetoken.vip，0.05x）、派大星（api.aigo0.com，0.05x）、Oreniva（api.oreniva.com，0.05x）。
+截至 2026-12-27 15:00（北京时间），[OpenPrice](https://openprice.club) 收录的 4,404 家在线 API 中转站里，**2,021 家支持 Kimi**，实际倍率**最低 0.05x、中位 0.6x**。最便宜的三家：玄枢AI（xpivot.top，0.05x）、YeToken（yetoken.vip，0.05x）、派大星（api.aigo0.com，0.05x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -14,33 +14,33 @@ description: "Kimi API 中转站哪家便宜：1,994 家在线中转站支持 Ki
 
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [YeToken](https://openprice.club/relay/site/yetoken-vip)（yetoken.vip） | 0.05x | 92% | 100% | 103 |
-| 2 | [派大星](https://openprice.club/relay/site/aigo0-com)（api.aigo0.com） | 0.05x | 92% | 100% | 86 |
-| 3 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.05x | 92% | 100% | 65 |
-| 4 | [三水国模站](https://openprice.club/relay/site/new-3water-xyz)（new.3water.xyz） | 0.05x | 92% | 100% | 18 |
-| 5 | [百分之五](https://openprice.club/relay/site/ai-hdd-sb)（ai.hdd.sb） | 0.05x | 92% | 100% | 15 |
-| 6 | [Ccode API](https://openprice.club/relay/site/ccode-vip)（api.ccode.vip） | 0.05x | 92% | 100% | 199 |
-| 7 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 92% | 100% | 185 |
-| 8 | [Sub2API](https://openprice.club/relay/site/llm-twinight-co)（llm.twinight.co） | 0.05x | 92% | 100% | 140 |
-| 9 | [章鱼公益平台](https://openprice.club/relay/site/zhangyuapi-com)（zhangyuapi.com） | 0.05x | 92% | 100% | 92 |
-| 10 | [星舟API](https://openprice.club/relay/site/ai-070798-xyz)（ai.070798.xyz） | 0.05x | 92% | 100% | 75 |
-| 11 | [毛豆API](https://openprice.club/relay/site/maodouapi-cc)（maodouapi.cc） | 0.05x | 92% | 100% | 71 |
-| 12 | [木瓜 API](https://openprice.club/relay/site/mugua-link)（api.mugua.link） | 0.05x | 92% | 100% | 53 |
-| 13 | [AI算力超市](https://openprice.club/relay/site/aiapi-market)（aiapi.market） | 0.05x | 92% | 100% | 274 |
-| 14 | [Kimera奇美拉 API](https://openprice.club/relay/site/kimera-cc)（kimera.cc） | 0.05x | 92% | 100% | 116 |
-| 15 | [ZhongY API](https://openprice.club/relay/site/ai-zhongygod-com)（ai.zhongygod.com） | 0.05x | 92% | 100% | 234 |
-| 16 | [平价api](https://openprice.club/relay/site/asdfas-party)（api.asdfas.party） | 0.05x | 92% | 100% | 76 |
-| 17 | [ZLKPro API](https://openprice.club/relay/site/zlkpro-tech)（api.zlkpro.tech） | 0.05x | 92% | 100% | 142 |
-| 18 | [momo](https://openprice.club/relay/site/momoapi-xin)（momoapi.xin） | 0.05x | 92% | 100% | 228 |
-| 19 | [421](https://openprice.club/relay/site/token-54421666-xyz)（token.54421666.xyz） | 0.05x | 92% | 100% | 70 |
-| 20 | [NuoAPI](https://openprice.club/relay/site/nuoapi-com)（nuoapi.com） | 0.05x | 92% | 99% | 121 |
+| 1 | [玄枢AI](https://openprice.club/relay/site/xpivot-top)（xpivot.top） | 0.05x | 92% | 100% | 197 |
+| 2 | [YeToken](https://openprice.club/relay/site/yetoken-vip)（yetoken.vip） | 0.05x | 92% | 100% | 103 |
+| 3 | [派大星](https://openprice.club/relay/site/aigo0-com)（api.aigo0.com） | 0.05x | 92% | 100% | 85 |
+| 4 | [Aitrst](https://openprice.club/relay/site/hk-aitrst-com)（hk.aitrst.com） | 0.05x | 92% | 100% | 83 |
+| 5 | [Oreniva](https://openprice.club/relay/site/oreniva-com)（api.oreniva.com） | 0.05x | 92% | 100% | 64 |
+| 6 | [三水国模站](https://openprice.club/relay/site/new-3water-xyz)（new.3water.xyz） | 0.05x | 92% | 100% | 18 |
+| 7 | [百分之五](https://openprice.club/relay/site/ai-hdd-sb)（ai.hdd.sb） | 0.05x | 92% | 100% | 15 |
+| 8 | [Ccode API](https://openprice.club/relay/site/ccode-vip)（api.ccode.vip） | 0.05x | 92% | 100% | 202 |
+| 9 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 92% | 100% | 194 |
+| 10 | [Sub2API](https://openprice.club/relay/site/llm-twinight-co)（llm.twinight.co） | 0.05x | 92% | 100% | 140 |
+| 11 | [章鱼公益平台](https://openprice.club/relay/site/zhangyuapi-com)（zhangyuapi.com） | 0.05x | 92% | 100% | 91 |
+| 12 | [毛豆API](https://openprice.club/relay/site/maodouapi-cc)（maodouapi.cc） | 0.05x | 92% | 100% | 72 |
+| 13 | [木瓜 API](https://openprice.club/relay/site/mugua-link)（api.mugua.link） | 0.05x | 92% | 100% | 54 |
+| 14 | [AI算力超市](https://openprice.club/relay/site/aiapi-market)（aiapi.market） | 0.05x | 92% | 100% | 288 |
+| 15 | [Kimera奇美拉 API](https://openprice.club/relay/site/kimera-cc)（kimera.cc） | 0.05x | 92% | 100% | 116 |
+| 16 | [ZhongY API](https://openprice.club/relay/site/ai-zhongygod-com)（ai.zhongygod.com） | 0.05x | 92% | 100% | 234 |
+| 17 | [平价api](https://openprice.club/relay/site/asdfas-party)（api.asdfas.party） | 0.05x | 92% | 100% | 76 |
+| 18 | [ZLKPro API](https://openprice.club/relay/site/zlkpro-tech)（api.zlkpro.tech） | 0.05x | 92% | 100% | 146 |
+| 19 | [momo](https://openprice.club/relay/site/momoapi-xin)（momoapi.xin） | 0.05x | 92% | 100% | 231 |
+| 20 | [421](https://openprice.club/relay/site/token-54421666-xyz)（token.54421666.xyz） | 0.05x | 92% | 100% | 70 |
 
-完整排名（1,503 家）、每家的分组价格和官方价对照：**[OpenPrice · Kimi API 中转站排行](https://openprice.club/relay/kimi)**（每小时更新）。
+完整排名（1,524 家）、每家的分组价格和官方价对照：**[OpenPrice · Kimi API 中转站排行](https://openprice.club/relay/kimi)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 Kimi 中转站最便宜？**  
-2026-12-26 实际倍率最低的是 YeToken（yetoken.vip，0.05x）、派大星（api.aigo0.com，0.05x）、Oreniva（api.oreniva.com，0.05x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2026-12-27 实际倍率最低的是 玄枢AI（xpivot.top，0.05x）、YeToken（yetoken.vip，0.05x）、派大星（api.aigo0.com，0.05x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **Kimi 中转站能接哪些工具？**  
 常见用法：Claude Code（Anthropic 兼容接口）、Cline。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。

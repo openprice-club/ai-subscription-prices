@@ -1,71 +1,71 @@
 ---
 title: "AI 订阅比价：卡网最低价与中转站倍率（每日更新）"
-description: "ChatGPT Plus、Claude、Gemini 等 61 个 AI 订阅套餐在 1831 家卡网的最低价，分代充、成品号、卡密、车位；附 API 中转站倍率。每日同步自 OpenPrice。"
+description: "ChatGPT Plus、Claude、Gemini 等 61 个 AI 订阅套餐在 1830 家卡网的最低价，分代充、成品号、卡密、车位；附 API 中转站倍率。每日同步自 OpenPrice。"
 ---
 
-> ChatGPT Plus、Claude Pro / Max、Gemini、Grok、Cursor 等 AI 订阅在各家卡网（发卡网）的最低价，按代充、成品号、卡密、车位分开列；另附 API 中转站各模型系列的倍率。数据来自 [OpenPrice](https://openprice.club)（AI 订阅比价，每小时采集 1831 家店铺、84939 条报价），本仓库每天自动同步一次。
+> ChatGPT Plus、Claude Pro / Max、Gemini、Grok、Cursor 等 AI 订阅在各家卡网（发卡网）的最低价，按代充、成品号、卡密、车位分开列；另附 API 中转站各模型系列的倍率。数据来自 [OpenPrice](https://openprice.club)（AI 订阅比价，每小时采集 1830 家店铺、92349 条报价），本仓库每天自动同步一次。
 
-数据更新：2026-12-26 15:03（北京时间） · 网页版：[openprice.club](https://openprice.club) · 数据、文字及自有脚本：[CC BY-NC 4.0](https://github.com/openprice-club/ai-subscription-prices/blob/main/LICENSE)（署名 OpenPrice，附链接；仅限非商业使用）
+数据更新：2026-12-27 15:00（北京时间） · 网页版：[openprice.club](https://openprice.club) · 数据、文字及自有脚本：[CC BY-NC 4.0](https://github.com/openprice-club/ai-subscription-prices/blob/main/LICENSE)（署名 OpenPrice，附链接；仅限非商业使用）
 
 ## 全部 61 个套餐
 
 | 套餐 | 最低价 | 代充 | 成品号 | 卡密 | 车位 | 有货店铺 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ChatGPT Plus](https://openprice.club/subscriptions/gpt-plus) | ¥30.39 | ¥37.5 | ¥30.39 | ¥31.9 | ¥30.49 | 1227 |
-| [ChatGPT Pro 100](https://openprice.club/subscriptions/gpt-pro-100) | ¥425 | ¥580 | ¥425 | ¥580 | — | 991 |
-| [ChatGPT Pro 200](https://openprice.club/subscriptions/gpt-pro-200) | ¥500 | ¥590 | ¥500 | ¥582 | ¥480 | 970 |
-| [中转站](https://openprice.club/subscriptions/api-gateway) | ¥8.04 | ¥8.11 | ¥8.4 | ¥8.05 | ¥10 | 940 |
-| [接码](https://openprice.club/subscriptions/phone-verification) | ¥0.02 | ¥5.9 | ¥0.02 | ¥0.03 | ¥14.63 | 732 |
-| [Gmail](https://openprice.club/subscriptions/gmail) | ¥0.15 | ¥7 | ¥0.22 | ¥0.47 | ¥15 | 557 |
-| [Gemini Pro](https://openprice.club/subscriptions/gemini-pro) | ¥58.8 | ¥65.98 | ¥58.8 | ¥121 | ¥63.59 | 521 |
-| [ChatGPT Go](https://openprice.club/subscriptions/gpt-go) | ¥26 | ¥27 | ¥29.69 | ¥26 | — | 481 |
-| [ChatGPT Pro 500](https://openprice.club/subscriptions/gpt-pro-500) | ¥990 | ¥2900 | ¥990 | ¥2900 | — | 478 |
-| [Gemini Ultra 5x](https://openprice.club/subscriptions/gemini-ultra-5x) | ¥358 | ¥358 | ¥370 | ¥480 | ¥649 | 404 |
-| [ChatGPT](https://openprice.club/subscriptions/gpt) | ¥9.5 | ¥10 | ¥9.8 | ¥10 | ¥10 | 385 |
-| [Outlook](https://openprice.club/subscriptions/outlook) | ¥0.02 | ¥16.86 | ¥0.02 | ¥0.02 | — | 367 |
-| [ChatGPT Free](https://openprice.club/subscriptions/gpt-free) | ¥0.02 | ¥64.96 | ¥0.02 | ¥6.3 | ¥80 | 354 |
-| [Muse](https://openprice.club/subscriptions/muse) | ¥0.02 | ¥0.08 | ¥0.11 | ¥0.88 | — | 346 |
-| [Gemini Ultra 20x](https://openprice.club/subscriptions/gemini-ultra-20x) | ¥799 | ¥1049 | ¥799 | ¥950 | ¥970 | 339 |
-| [Grok Plus](https://openprice.club/subscriptions/grok-plus) | ¥46.8 | ¥51 | ¥46.8 | ¥50 | — | 338 |
-| [Gemini](https://openprice.club/subscriptions/gemini) | ¥4.92 | ¥13 | ¥15 | ¥8.28 | ¥80 | 332 |
-| [ChatGPT Team](https://openprice.club/subscriptions/gpt-team) | ¥21 | ¥77.5 | ¥33 | ¥100 | ¥21.98 | 324 |
+| [ChatGPT Plus](https://openprice.club/subscriptions/gpt-plus) | ¥27 | ¥37.5 | ¥27 | ¥31.59 | ¥32 | 1236 |
+| [ChatGPT Pro 100](https://openprice.club/subscriptions/gpt-pro-100) | ¥400 | ¥580 | ¥400 | ¥580 | — | 996 |
+| [ChatGPT Pro 200](https://openprice.club/subscriptions/gpt-pro-200) | ¥500 | ¥590 | ¥500 | ¥582 | ¥480 | 977 |
+| [中转站](https://openprice.club/subscriptions/api-gateway) | ¥7.99 | ¥8.11 | ¥8 | ¥8 | ¥10 | 958 |
+| [接码](https://openprice.club/subscriptions/phone-verification) | ¥0.02 | ¥5.9 | ¥0.02 | ¥0.03 | ¥9.9 | 764 |
+| [Gmail](https://openprice.club/subscriptions/gmail) | ¥0.15 | ¥7 | ¥0.22 | ¥0.47 | ¥15 | 558 |
+| [Gemini Pro](https://openprice.club/subscriptions/gemini-pro) | ¥43 | ¥44.8 | ¥43 | ¥105 | ¥42.38 | 538 |
+| [ChatGPT Pro 500](https://openprice.club/subscriptions/gpt-pro-500) | ¥990 | ¥2900 | ¥990 | ¥2900 | — | 488 |
+| [ChatGPT Go](https://openprice.club/subscriptions/gpt-go) | ¥26 | ¥26.99 | ¥1500 | ¥26 | — | 485 |
+| [Gemini Ultra 5x](https://openprice.club/subscriptions/gemini-ultra-5x) | ¥358 | ¥480 | ¥358 | ¥480 | ¥415 | 431 |
+| [ChatGPT](https://openprice.club/subscriptions/gpt) | ¥9.5 | ¥10 | ¥9.8 | ¥10 | ¥10 | 395 |
+| [Muse](https://openprice.club/subscriptions/muse) | ¥0.02 | ¥0.08 | ¥0.1 | ¥0.55 | — | 393 |
+| [ChatGPT Team](https://openprice.club/subscriptions/gpt-team) | ¥13.2 | ¥77.5 | ¥13.2 | ¥100 | ¥14.3 | 388 |
+| [Outlook](https://openprice.club/subscriptions/outlook) | ¥0.02 | ¥16.86 | ¥0.02 | ¥0.02 | — | 370 |
+| [Gemini](https://openprice.club/subscriptions/gemini) | ¥5 | ¥12.4 | ¥15 | ¥6 | ¥22 | 369 |
+| [ChatGPT Free](https://openprice.club/subscriptions/gpt-free) | ¥0.02 | ¥64.96 | ¥0.02 | ¥6.3 | ¥80 | 357 |
+| [Gemini Ultra 20x](https://openprice.club/subscriptions/gemini-ultra-20x) | ¥560 | ¥1049 | ¥660 | ¥950 | ¥560 | 352 |
+| [Grok Plus](https://openprice.club/subscriptions/grok-plus) | ¥49 | ¥51 | ¥72 | ¥50 | — | 325 |
 | [Claude Pro](https://openprice.club/subscriptions/claude-pro) | ¥139 | ¥139 | ¥145 | ¥140 | — | 323 |
-| [Grok Premium](https://openprice.club/subscriptions/grok-premium) | ¥130 | ¥148 | ¥130 | ¥155 | — | 310 |
-| [Claude Max 5x](https://openprice.club/subscriptions/claude-max-5x) | ¥490 | ¥720 | ¥490 | ¥758 | ¥1000 | 305 |
-| [Grok Ultra](https://openprice.club/subscriptions/grok-ultra) | ¥558 | ¥752 | ¥558 | ¥1270 | — | 291 |
-| [Claude Max 20x](https://openprice.club/subscriptions/claude-max-20x) | ¥1400 | ¥1400 | ¥1400 | ¥1468 | — | 263 |
-| [Grok Super](https://openprice.club/subscriptions/grok-super) | ¥404 | ¥404 | ¥750 | ¥660 | — | 262 |
-| [KYC](https://openprice.club/subscriptions/kyc) | ¥45 | ¥142 | ¥70 | ¥45 | — | 260 |
-| [iCloud 邮箱](https://openprice.club/subscriptions/icloud) | ¥0.02 | — | ¥0.02 | ¥0.66 | ¥50 | 237 |
-| [ChatGPT Pro](https://openprice.club/subscriptions/gpt-pro) | ¥338 | ¥615 | ¥338 | ¥610 | ¥699 | 227 |
-| [Claude Free](https://openprice.club/subscriptions/claude-free) | ¥1.7 | — | ¥1.7 | — | — | 201 |
-| [Claude](https://openprice.club/subscriptions/claude) | ¥11 | ¥140 | ¥20 | ¥39 | — | 148 |
-| [ChatGPT Team 5x](https://openprice.club/subscriptions/gpt-team-5x) | ¥38.5 | — | ¥38.5 | — | ¥38.5 | 139 |
-| [Cursor](https://openprice.club/subscriptions/cursor) | ¥29.9 | ¥68 | ¥31.97 | ¥66.9 | — | 118 |
-| [虚拟卡](https://openprice.club/subscriptions/vcc) | ¥9 | ¥9.99 | — | ¥39.9 | ¥719 | 106 |
-| [Notion](https://openprice.club/subscriptions/notion) | ¥4.9 | — | ¥15.08 | ¥5 | — | 105 |
-| [Seedance / 即梦](https://openprice.club/subscriptions/seedance) | ¥65.5 | ¥65.5 | ¥71.5 | — | — | 104 |
-| [Grok Free](https://openprice.club/subscriptions/grok-free) | ¥0.02 | — | ¥0.02 | ¥0.28 | — | 101 |
-| [Gemini Plus](https://openprice.club/subscriptions/gemini-plus) | ¥25 | ¥35 | ¥54 | ¥38 | — | 98 |
-| [Kiro](https://openprice.club/subscriptions/kiro) | ¥70 | ¥160 | ¥70 | ¥111 | — | 95 |
-| [X](https://openprice.club/subscriptions/x) | ¥0.4 | — | ¥0.4 | — | — | 67 |
-| [TikTok](https://openprice.club/subscriptions/tiktok) | ¥2.76 | — | ¥2.76 | — | — | 63 |
-| [Runway](https://openprice.club/subscriptions/runway) | ¥180 | — | ¥275 | ¥590 | — | 56 |
-| [Kling 可灵](https://openprice.club/subscriptions/kling) | ¥36 | — | ¥36 | — | — | 52 |
-| [YouTube](https://openprice.club/subscriptions/youtube) | ¥25 | ¥84.8 | ¥46.06 | ¥25 | ¥42 | 45 |
+| [Grok Premium](https://openprice.club/subscriptions/grok-premium) | ¥134 | ¥148 | ¥227 | ¥155 | — | 301 |
+| [Claude Max 5x](https://openprice.club/subscriptions/claude-max-5x) | ¥490 | ¥720 | ¥490 | ¥758 | ¥1010 | 300 |
+| [Grok Ultra](https://openprice.club/subscriptions/grok-ultra) | ¥558 | ¥752 | ¥558 | ¥1270 | — | 290 |
+| [Grok Super](https://openprice.club/subscriptions/grok-super) | ¥404 | ¥404 | ¥750 | ¥660 | — | 265 |
+| [KYC](https://openprice.club/subscriptions/kyc) | ¥44 | ¥142 | ¥70 | ¥44 | — | 265 |
+| [Claude Max 20x](https://openprice.club/subscriptions/claude-max-20x) | ¥1168 | ¥1400 | ¥1168 | ¥1468 | — | 264 |
+| [iCloud 邮箱](https://openprice.club/subscriptions/icloud) | ¥0.02 | — | ¥0.02 | ¥0.68 | ¥50 | 244 |
+| [ChatGPT Pro](https://openprice.club/subscriptions/gpt-pro) | ¥338 | ¥615 | ¥338 | ¥610 | ¥699 | 230 |
+| [Claude Free](https://openprice.club/subscriptions/claude-free) | ¥1.7 | — | ¥1.7 | — | — | 210 |
+| [ChatGPT Team 5x](https://openprice.club/subscriptions/gpt-team-5x) | ¥28 | ¥80 | ¥31.8 | — | ¥33.6 | 180 |
+| [Claude](https://openprice.club/subscriptions/claude) | ¥11 | ¥140 | ¥20 | ¥39 | — | 152 |
+| [Cursor](https://openprice.club/subscriptions/cursor) | ¥29 | ¥68 | ¥35.18 | ¥66.9 | — | 123 |
+| [虚拟卡](https://openprice.club/subscriptions/vcc) | ¥8.42 | ¥9.99 | — | ¥39.9 | ¥719 | 112 |
+| [Notion](https://openprice.club/subscriptions/notion) | ¥4.9 | — | ¥15.08 | ¥5 | — | 111 |
+| [Kiro](https://openprice.club/subscriptions/kiro) | ¥70 | ¥101 | ¥70 | ¥111 | — | 110 |
+| [Seedance / 即梦](https://openprice.club/subscriptions/seedance) | ¥65.5 | ¥65.5 | ¥71.5 | — | — | 106 |
+| [Grok Free](https://openprice.club/subscriptions/grok-free) | ¥0.02 | — | ¥0.02 | ¥0.28 | — | 102 |
+| [Gemini Plus](https://openprice.club/subscriptions/gemini-plus) | ¥25 | ¥35 | ¥54 | ¥40 | — | 98 |
+| [Kling 可灵](https://openprice.club/subscriptions/kling) | ¥36 | — | ¥36 | — | — | 82 |
+| [X](https://openprice.club/subscriptions/x) | ¥0.4 | — | ¥0.4 | — | — | 72 |
+| [TikTok](https://openprice.club/subscriptions/tiktok) | ¥2.76 | — | ¥2.76 | — | — | 64 |
+| [Runway](https://openprice.club/subscriptions/runway) | ¥180 | — | ¥275 | ¥590 | — | 62 |
+| [YouTube](https://openprice.club/subscriptions/youtube) | ¥25 | ¥84.8 | ¥46.06 | ¥25 | ¥42 | 46 |
+| [Grok](https://openprice.club/subscriptions/grok) | ¥0.04 | ¥55 | ¥0.04 | ¥55 | ¥4.9 | 43 |
 | [DeepSeek](https://openprice.club/subscriptions/deepseek) | ¥1.92 | — | ¥12 | — | — | 41 |
-| [Grok](https://openprice.club/subscriptions/grok) | ¥0.04 | ¥55 | ¥0.04 | ¥55 | ¥4.9 | 41 |
-| [Telegram](https://openprice.club/subscriptions/telegram) | ¥0.2 | ¥6.1 | ¥2 | ¥120 | — | 40 |
-| [Canva](https://openprice.club/subscriptions/canva) | ¥48.42 | ¥55 | ¥48.42 | — | ¥51 | 39 |
-| [Perplexity](https://openprice.club/subscriptions/perplexity) | ¥99 | — | ¥499 | ¥138 | — | 36 |
-| [Apple ID](https://openprice.club/subscriptions/apple-id) | ¥4.9 | — | ¥4.99 | — | ¥1.9 | 20 |
-| [Copilot](https://openprice.club/subscriptions/copilot) | ¥74 | ¥74 | ¥79 | — | — | 19 |
-| [Claude Team](https://openprice.club/subscriptions/claude-team) | ¥1015 | — | ¥1999 | — | ¥1015 | 17 |
+| [Telegram](https://openprice.club/subscriptions/telegram) | ¥0.2 | ¥6.1 | ¥2 | ¥120 | — | 41 |
+| [Canva](https://openprice.club/subscriptions/canva) | ¥51 | ¥55 | — | — | ¥51 | 40 |
+| [Perplexity](https://openprice.club/subscriptions/perplexity) | ¥99 | — | ¥499 | ¥138 | — | 39 |
+| [Copilot](https://openprice.club/subscriptions/copilot) | ¥74 | ¥74 | ¥79 | ¥819 | — | 29 |
+| [Apple ID](https://openprice.club/subscriptions/apple-id) | ¥4.9 | — | ¥4.99 | — | ¥1.9 | 23 |
+| [Claude Team](https://openprice.club/subscriptions/claude-team) | ¥1015 | — | ¥1999 | — | ¥1015 | 20 |
+| [Netflix](https://openprice.club/subscriptions/netflix) | ¥3.32 | — | ¥20 | — | ¥7.8 | 15 |
 | [Kimi](https://openprice.club/subscriptions/kimi) | ¥3 | ¥148 | — | — | — | 13 |
-| [X Premium](https://openprice.club/subscriptions/x-premium) | ¥78 | ¥78 | ¥82 | — | — | 10 |
-| [Netflix](https://openprice.club/subscriptions/netflix) | ¥3.32 | — | — | — | ¥7.8 | 8 |
+| [X Premium](https://openprice.club/subscriptions/x-premium) | ¥78 | ¥78 | ¥82 | — | — | 13 |
 | [PayPal](https://openprice.club/subscriptions/paypal) | ¥8 | — | ¥2153 | — | — | 8 |
-| [Suno](https://openprice.club/subscriptions/suno) | ¥30 | ¥75 | ¥185 | ¥58 | — | 6 |
+| [Suno](https://openprice.club/subscriptions/suno) | ¥30 | ¥75 | ¥185 | ¥58 | — | 7 |
 | [SuperGrok Heavy](https://openprice.club/subscriptions/supergrok-heavy) | ¥396 | ¥396 | — | ¥1455 | — | 6 |
 | [MiniMax](https://openprice.club/subscriptions/minimax) | ¥2 | — | — | — | — | 3 |
 | [Midjourney](https://openprice.club/subscriptions/midjourney) | ¥80 | ¥80 | — | — | ¥106 | 2 |
@@ -85,48 +85,50 @@ description: "ChatGPT Plus、Claude、Gemini 等 61 个 AI 订阅套餐在 1831 
 - [DeepSeek 中转站价格行情](https://openprice-club.github.io/ai-subscription-prices/relay/deepseek/)：最低 0.05x，中位 0.5x
 - [GLM 中转站价格行情](https://openprice-club.github.io/ai-subscription-prices/relay/glm/)：最低 0.05x，中位 0.6x
 - [Kimi 中转站价格行情](https://openprice-club.github.io/ai-subscription-prices/relay/kimi/)：最低 0.05x，中位 0.6x
-- [Qwen 中转站价格行情](https://openprice-club.github.io/ai-subscription-prices/relay/qwen/)：最低 0.05x，中位 0.72x
+- [Qwen 中转站价格行情](https://openprice-club.github.io/ai-subscription-prices/relay/qwen/)：最低 0.05x，中位 0.73x
 
 ## 各订阅专题页
 
-- [ChatGPT Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-plus/)：卡网最低 ¥30.39，1227 家有货
-- [ChatGPT Pro 100 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-100/)：卡网最低 ¥425，991 家有货
-- [ChatGPT Pro 200 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-200/)：卡网最低 ¥500，970 家有货
-- [Gemini Pro 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-pro/)：卡网最低 ¥58.8，521 家有货
-- [ChatGPT Go 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-go/)：卡网最低 ¥26，481 家有货
-- [ChatGPT Pro 500 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-500/)：卡网最低 ¥990，478 家有货
-- [Gemini Ultra 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-ultra-5x/)：卡网最低 ¥358，404 家有货
-- [Gemini Ultra 20x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-ultra-20x/)：卡网最低 ¥799，339 家有货
-- [Grok Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-plus/)：卡网最低 ¥46.8，338 家有货
-- [ChatGPT Team 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-team/)：卡网最低 ¥21，324 家有货
+- [ChatGPT Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-plus/)：卡网最低 ¥27，1236 家有货
+- [ChatGPT Pro 100 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-100/)：卡网最低 ¥400，996 家有货
+- [ChatGPT Pro 200 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-200/)：卡网最低 ¥500，977 家有货
+- [Gemini Pro 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-pro/)：卡网最低 ¥43，538 家有货
+- [ChatGPT Pro 500 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro-500/)：卡网最低 ¥990，488 家有货
+- [ChatGPT Go 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-go/)：卡网最低 ¥26，485 家有货
+- [Gemini Ultra 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-ultra-5x/)：卡网最低 ¥358，431 家有货
+- [ChatGPT Team 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-team/)：卡网最低 ¥13.2，388 家有货
+- [Gemini Ultra 20x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-ultra-20x/)：卡网最低 ¥560，352 家有货
+- [Grok Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-plus/)：卡网最低 ¥49，325 家有货
 - [Claude Pro 多少钱](https://openprice-club.github.io/ai-subscription-prices/claude-pro/)：卡网最低 ¥139，323 家有货
-- [Grok Premium 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-premium/)：卡网最低 ¥130，310 家有货
-- [Claude Max 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/claude-max-5x/)：卡网最低 ¥490，305 家有货
-- [Grok Ultra 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-ultra/)：卡网最低 ¥558，291 家有货
-- [Claude Max 20x 多少钱](https://openprice-club.github.io/ai-subscription-prices/claude-max-20x/)：卡网最低 ¥1400，263 家有货
-- [Grok Super 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-super/)：卡网最低 ¥404，262 家有货
-- [ChatGPT Pro 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro/)：卡网最低 ¥338，227 家有货
-- [ChatGPT Team 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-team-5x/)：卡网最低 ¥38.5，139 家有货
-- [Cursor 多少钱](https://openprice-club.github.io/ai-subscription-prices/cursor/)：卡网最低 ¥29.9，118 家有货
-- [Seedance / 即梦 多少钱](https://openprice-club.github.io/ai-subscription-prices/seedance/)：卡网最低 ¥65.5，104 家有货
+- [Grok Premium 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-premium/)：卡网最低 ¥134，301 家有货
+- [Claude Max 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/claude-max-5x/)：卡网最低 ¥490，300 家有货
+- [Grok Ultra 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-ultra/)：卡网最低 ¥558，290 家有货
+- [Grok Super 多少钱](https://openprice-club.github.io/ai-subscription-prices/grok-super/)：卡网最低 ¥404，265 家有货
+- [Claude Max 20x 多少钱](https://openprice-club.github.io/ai-subscription-prices/claude-max-20x/)：卡网最低 ¥1168，264 家有货
+- [ChatGPT Pro 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-pro/)：卡网最低 ¥338，230 家有货
+- [ChatGPT Team 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gpt-team-5x/)：卡网最低 ¥28，180 家有货
+- [Cursor 多少钱](https://openprice-club.github.io/ai-subscription-prices/cursor/)：卡网最低 ¥29，123 家有货
+- [Kiro 多少钱](https://openprice-club.github.io/ai-subscription-prices/kiro/)：卡网最低 ¥70，110 家有货
+- [Seedance / 即梦 多少钱](https://openprice-club.github.io/ai-subscription-prices/seedance/)：卡网最低 ¥65.5，106 家有货
 - [Gemini Plus 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-plus/)：卡网最低 ¥25，98 家有货
-- [Kiro 多少钱](https://openprice-club.github.io/ai-subscription-prices/kiro/)：卡网最低 ¥70，95 家有货
-- [Runway 多少钱](https://openprice-club.github.io/ai-subscription-prices/runway/)：卡网最低 ¥180，56 家有货
-- [Kling 可灵 多少钱](https://openprice-club.github.io/ai-subscription-prices/kling/)：卡网最低 ¥36，52 家有货
-- [Perplexity 多少钱](https://openprice-club.github.io/ai-subscription-prices/perplexity/)：卡网最低 ¥99，36 家有货
+- [Kling 可灵 多少钱](https://openprice-club.github.io/ai-subscription-prices/kling/)：卡网最低 ¥36，82 家有货
+- [Runway 多少钱](https://openprice-club.github.io/ai-subscription-prices/runway/)：卡网最低 ¥180，62 家有货
+- [Perplexity 多少钱](https://openprice-club.github.io/ai-subscription-prices/perplexity/)：卡网最低 ¥99，39 家有货
+- [Copilot 多少钱](https://openprice-club.github.io/ai-subscription-prices/copilot/)：卡网最低 ¥74，29 家有货
+- [Claude Team 多少钱](https://openprice-club.github.io/ai-subscription-prices/claude-team/)：卡网最低 ¥1015，20 家有货
 
 ## API 中转站：各模型系列倍率
 
 | 模型系列 | 在线中转站 | 最低倍率 | 中位倍率 | 前 20 名 |
 | --- | ---: | ---: | ---: | --- |
-| [Claude](https://openprice.club/relay/claude) | 2862 | 0.1x | 0.7x | [Claude 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/claude/) |
-| [GPT](https://openprice.club/relay/gpt) | 3144 | 0.1x | 0.3x | [GPT 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/gpt/) |
-| [Gemini](https://openprice.club/relay/gemini) | 2409 | 0.1x | 0.8x | [Gemini 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/gemini/) |
-| [Grok](https://openprice.club/relay/grok) | 1885 | 0.1x | 0.3x | [Grok 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/grok/) |
-| [DeepSeek](https://openprice.club/relay/deepseek) | 2545 | 0.05x | 0.5x | [DeepSeek 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/deepseek/) |
-| [GLM](https://openprice.club/relay/glm) | 2131 | 0.05x | 0.6x | [GLM 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/glm/) |
-| [Kimi](https://openprice.club/relay/kimi) | 1994 | 0.05x | 0.6x | [Kimi 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/kimi/) |
-| [Qwen](https://openprice.club/relay/qwen) | 1413 | 0.05x | 0.72x | [Qwen 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/qwen/) |
+| [Claude](https://openprice.club/relay/claude) | 2876 | 0.1x | 0.7x | [Claude 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/claude/) |
+| [GPT](https://openprice.club/relay/gpt) | 3169 | 0.1x | 0.3x | [GPT 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/gpt/) |
+| [Gemini](https://openprice.club/relay/gemini) | 2431 | 0.1x | 0.8x | [Gemini 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/gemini/) |
+| [Grok](https://openprice.club/relay/grok) | 1898 | 0.1x | 0.3x | [Grok 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/grok/) |
+| [DeepSeek](https://openprice.club/relay/deepseek) | 2575 | 0.05x | 0.5x | [DeepSeek 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/deepseek/) |
+| [GLM](https://openprice.club/relay/glm) | 2146 | 0.05x | 0.6x | [GLM 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/glm/) |
+| [Kimi](https://openprice.club/relay/kimi) | 2021 | 0.05x | 0.6x | [Kimi 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/kimi/) |
+| [Qwen](https://openprice.club/relay/qwen) | 1447 | 0.05x | 0.73x | [Qwen 中转站价格](https://openprice-club.github.io/ai-subscription-prices/relay/qwen/) |
 
 实际倍率 = 每消耗官方 1 美元额度要付的人民币。完整榜单：[OpenPrice 中转站价格榜](https://openprice.club/) · [Claude Code 榜](https://openprice.club/relay/claude-code) · [Codex 榜](https://openprice.club/relay/codex) · 各系列前 20 名：[中转站价格行情](https://openprice-club.github.io/ai-subscription-prices/relay/)
 
