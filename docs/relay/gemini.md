@@ -1,12 +1,12 @@
 ---
 permalink: /relay/gemini/
 title: "Gemini 中转站价格行情（2026年12月）：最低 0.1x、中位 0.8x，前 20 家实际倍率"
-description: "Gemini API 中转站哪家便宜：2,431 家在线中转站支持 Gemini，实际倍率最低 0.1x、中位 0.8x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+description: "Gemini API 中转站哪家便宜：2,441 家在线中转站支持 Gemini，实际倍率最低 0.1x、中位 0.8x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Gemini 中转站价格行情（2026年12月）
 
-截至 2026-12-27 15:00（北京时间），[OpenPrice](https://openprice.club) 收录的 4,404 家在线 API 中转站里，**2,431 家支持 Gemini**，实际倍率**最低 0.1x、中位 0.8x**。最便宜的三家：Offices AI（officesai.top，0.1x）、KiosAPI（kiosapi.com，0.1x）、云影 API（yyapi.cloud，0.1x）。
+截至 2026-12-28 16:06（北京时间），[OpenPrice](https://openprice.club) 收录的 4,422 家在线 API 中转站里，**2,441 家支持 Gemini**，实际倍率**最低 0.1x、中位 0.8x**。最便宜的三家：克劳德饭店（vm2.pro，0.3x）、AnyAIGC（anyaigc.ai，0.2011x）、秋API（vulcanapi.com，0.2x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -14,33 +14,33 @@ description: "Gemini API 中转站哪家便宜：2,431 家在线中转站支持 
 
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [Offices AI](https://openprice.club/relay/site/officesai-top)（officesai.top） | 0.1x | 88% | 100% | 168 |
-| 2 | [KiosAPI](https://openprice.club/relay/site/kiosapi-com)（kiosapi.com） | 0.1x | 88% | 100% | 133 |
-| 3 | [云影 API](https://openprice.club/relay/site/yyapi-cloud)（yyapi.cloud） | 0.1x | 88% | 100% | 114 |
-| 4 | [夜总会 AI](https://openprice.club/relay/site/yezonghui-org)（api.yezonghui.org） | 0.1x | 88% | 100% | 112 |
-| 5 | [黑黑](https://openprice.club/relay/site/heilovehei-com)（api.heilovehei.com） | 0.1x | 88% | 100% | 94 |
-| 6 | [Aitrst](https://openprice.club/relay/site/hk-aitrst-com)（hk.aitrst.com） | 0.1x | 88% | 100% | 83 |
-| 7 | [NikoAPI](https://openprice.club/relay/site/nikoapi-xyz)（nikoapi.xyz） | 0.1x | 88% | 100% | 76 |
-| 8 | [XingWan Club](https://openprice.club/relay/site/tz-xingwan-store)（tz.xingwan.store） | 0.1x | 88% | 100% | 47 |
-| 9 | [章鱼公益平台](https://openprice.club/relay/site/zhangyuapi-com)（zhangyuapi.com） | 0.1x | 88% | 100% | 91 |
-| 10 | [水果的API](https://openprice.club/relay/site/newapi-wad4614-cn)（newapi.wad4614.cn） | 0.1x | 88% | 100% | 37 |
-| 11 | [NLAPI](https://openprice.club/relay/site/newapi-relayport17-asia)（newapi.relayport17.asia） | 0.1x | 88% | 100% | 87 |
-| 12 | [New API](https://openprice.club/relay/site/xiaoyaoxx-cn)（api.xiaoyaoxx.cn） | 0.1x | 88% | 100% | 103 |
-| 13 | [叮咚鸡2027](https://openprice.club/relay/site/nionio2026-xyz)（api.nionio2026.xyz） | 0.1x | 88% | 100% | 143 |
-| 14 | [Tea API](https://openprice.club/relay/site/ytea-top)（api.ytea.top） | 0.1x | 88% | 100% | 57 |
-| 15 | [StrongApi](https://openprice.club/relay/site/strong-api-top)（api.strong-api.top） | 0.1x | 88% | 100% | 69 |
-| 16 | [ComputChat](https://openprice.club/relay/site/comput-chat)（comput.chat） | 0.1x | 88% | 98% | 208 |
-| 17 | [EthanCode](https://openprice.club/relay/site/ethancode-xyz)（api.ethancode.xyz） | 0.1x | 88% | 98% | 126 |
-| 18 | [天才第一步-歪歪纸尿裤](https://openprice.club/relay/site/ai-939593-xyz)（ai.939593.xyz） | 0.1x | 88% | 95% | 81 |
-| 19 | [Blank API](https://openprice.club/relay/site/blankapi-com)（blankapi.com） | 0.105x | 87% | 100% | 43 |
-| 20 | [超参池](https://openprice.club/relay/site/cc2-cx)（cc2.cx） | 0.105x | 87% | 100% | 326 |
+| 1 | [克劳德饭店](https://openprice.club/relay/site/vm2-pro)（vm2.pro） | 0.3x | 63% | 100% | 589 |
+| 2 | [AnyAIGC](https://openprice.club/relay/site/anyaigc-ai)（anyaigc.ai） | 0.2011x | 75% | 100% | 281 |
+| 3 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.2x | 75% | 100% | 196 |
+| 4 | [良心 API](https://openprice.club/relay/site/liangxinapi-top)（liangxinapi.top） | 0.2x | 75% | 100% | 381 |
+| 5 | [西宫API](https://openprice.club/relay/site/xigong-cloud)（xigong.cloud） | 0.14x | 83% | 100% | 89 |
+| 6 | [汪汪の中转站](https://openprice.club/relay/site/hyhawang-com)（api.hyhawang.com） | 0.35x | 56% | 100% | 118 |
+| 7 | [88API](https://openprice.club/relay/site/88api-shop)（api.88api.shop） | 0.2154x | 73% | 100% | 281 |
+| 8 | [星盘](https://openprice.club/relay/site/xingpan-site)（xingpan.site） | 0.2x | 75% | 100% | 221 |
+| 9 | [深流 API](https://openprice.club/relay/site/deepflowapi-com)（api.deepflowapi.com） | 0.2441x | 69% | 100% | 281 |
+| 10 | [汇取云 API源头批发](https://openprice.club/relay/site/bjhuiqu-net)（api.bjhuiqu.net） | 0.58x | 28% | 100% | 259 |
+| 11 | [AceAI](https://openprice.club/relay/site/api-cn-aceai-space)（api-cn.aceai.space） | 0.35x | 56% | 100% | 96 |
+| 12 | [4Z API](https://openprice.club/relay/site/4zapi-com)（4zapi.com） | 0.1723x | 78% | 100% | 281 |
+| 13 | [猫肥Neko API](https://openprice.club/relay/site/999555999-com)（api.999555999.com） | 0.3x | 63% | 100% | 86 |
+| 14 | [NodAPI](https://openprice.club/relay/site/nodapi-com)（nodapi.com） | 0.1896x | 76% | 100% | 281 |
+| 15 | [RelayBases](https://openprice.club/relay/site/relaybases-com)（relaybases.com） | 0.2145x | 73% | 100% | 84 |
+| 16 | [灵栈AI](https://openprice.club/relay/site/lingzhan-top)（lingzhan.top） | 0.25x | 69% | 100% | 55 |
+| 17 | [西瓜皮API](https://openprice.club/relay/site/xiguapi-icu)（xiguapi.icu） | 0.2011x | 75% | 100% | 283 |
+| 18 | [Xinyue AI｜把未来装进口袋](https://openprice.club/relay/site/xinyue-mom)（xinyue.mom） | 0.47x | 41% | 100% | 303 |
+| 19 | [河图](https://openprice.club/relay/site/hetune-top)（api.hetune.top） | 0.6x | 25% | 100% | 199 |
+| 20 | [OpenLux](https://openprice.club/relay/site/openlux-ai)（api.openlux.ai） | 0.1436x | 82% | 100% | 281 |
 
-完整排名（1,844 家）、每家的分组价格和官方价对照：**[OpenPrice · Gemini API 中转站排行](https://openprice.club/relay/gemini)**（每小时更新）。
+完整排名（1,852 家）、每家的分组价格和官方价对照：**[OpenPrice · Gemini API 中转站排行](https://openprice.club/relay/gemini)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 Gemini 中转站最便宜？**  
-2026-12-27 实际倍率最低的是 Offices AI（officesai.top，0.1x）、KiosAPI（kiosapi.com，0.1x）、云影 API（yyapi.cloud，0.1x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2026-12-28 实际倍率最低的是 克劳德饭店（vm2.pro，0.3x）、AnyAIGC（anyaigc.ai，0.2011x）、秋API（vulcanapi.com，0.2x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **Gemini 中转站能接哪些工具？**  
 常见用法：Gemini CLI、Cherry Studio。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。
