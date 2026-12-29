@@ -1,12 +1,12 @@
 ---
 permalink: /relay/qwen/
-title: "Qwen 中转站价格行情（2026年12月）：最低 0.05x、中位 0.73x，前 20 家实际倍率"
-description: "Qwen API 中转站哪家便宜：1,451 家在线中转站支持 Qwen，实际倍率最低 0.05x、中位 0.73x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+title: "Qwen 中转站价格行情（2026年12月）：最低 0.05x、中位 0.72x，前 20 家实际倍率"
+description: "Qwen API 中转站哪家便宜：1,457 家在线中转站支持 Qwen，实际倍率最低 0.05x、中位 0.72x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Qwen 中转站价格行情（2026年12月）
 
-截至 2026-12-28 16:06（北京时间），[OpenPrice](https://openprice.club) 收录的 4,422 家在线 API 中转站里，**1,451 家支持 Qwen**，实际倍率**最低 0.05x、中位 0.73x**。最便宜的三家：克劳德饭店（vm2.pro，0.18x）、AnyAIGC（anyaigc.ai，0.402x）、秋API（vulcanapi.com，0.05x）。
+截至 2026-12-29 16:12（北京时间），[OpenPrice](https://openprice.club) 收录的 4,439 家在线 API 中转站里，**1,457 家支持 Qwen**，实际倍率**最低 0.05x、中位 0.72x**。最便宜的三家：克劳德饭店（vm2.pro，0.18x）、DragonAPI（newapi.dragon3api.com，0.15x）、AnyAIGC（anyaigc.ai，0.402x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -14,33 +14,33 @@ description: "Qwen API 中转站哪家便宜：1,451 家在线中转站支持 Qw
 
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [克劳德饭店](https://openprice.club/relay/site/vm2-pro)（vm2.pro） | 0.18x | 75% | 100% | 589 |
-| 2 | [AnyAIGC](https://openprice.club/relay/site/anyaigc-ai)（anyaigc.ai） | 0.402x | 45% | 100% | 281 |
-| 3 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.05x | 93% | 100% | 196 |
-| 4 | [良心 API](https://openprice.club/relay/site/liangxinapi-top)（liangxinapi.top） | 0.07x | 90% | 100% | 381 |
-| 5 | [西宫API](https://openprice.club/relay/site/xigong-cloud)（xigong.cloud） | 0.055x | 92% | 100% | 89 |
-| 6 | [汪汪の中转站](https://openprice.club/relay/site/hyhawang-com)（api.hyhawang.com） | 0.1x | 86% | 100% | 118 |
-| 7 | [88API](https://openprice.club/relay/site/88api-shop)（api.88api.shop） | 0.45x | 38% | 100% | 281 |
-| 8 | [星盘](https://openprice.club/relay/site/xingpan-site)（xingpan.site） | 0.12x | 84% | 100% | 221 |
-| 9 | [深流 API](https://openprice.club/relay/site/deepflowapi-com)（api.deepflowapi.com） | 0.51x | 30% | 100% | 281 |
-| 10 | [汇取云 API源头批发](https://openprice.club/relay/site/bjhuiqu-net)（api.bjhuiqu.net） | 0.16x | 78% | 100% | 259 |
-| 11 | [AceAI](https://openprice.club/relay/site/api-cn-aceai-space)（api-cn.aceai.space） | 0.085x | 88% | 100% | 96 |
-| 12 | [4Z API](https://openprice.club/relay/site/4zapi-com)（4zapi.com） | 0.36x | 51% | 100% | 281 |
-| 13 | [NodAPI](https://openprice.club/relay/site/nodapi-com)（nodapi.com） | 0.396x | 46% | 100% | 281 |
-| 14 | [RelayBases](https://openprice.club/relay/site/relaybases-com)（relaybases.com） | 0.1001x | 86% | 100% | 84 |
-| 15 | [灵栈AI](https://openprice.club/relay/site/lingzhan-top)（lingzhan.top） | 0.06x | 92% | 100% | 55 |
-| 16 | [西瓜皮API](https://openprice.club/relay/site/xiguapi-icu)（xiguapi.icu） | 0.42x | 42% | 100% | 283 |
-| 17 | [河图](https://openprice.club/relay/site/hetune-top)（api.hetune.top） | 0.09x | 88% | 100% | 199 |
-| 18 | [OpenLux](https://openprice.club/relay/site/openlux-ai)（api.openlux.ai） | 0.3x | 59% | 100% | 281 |
-| 19 | [NikoAPI](https://openprice.club/relay/site/nikoapi-xyz)（nikoapi.xyz） | 0.1x | 86% | 100% | 75 |
-| 20 | [deepkey.top](https://openprice.club/relay/site/deepkey-top)（deepkey.top） | 0.3x | 59% | 100% | 512 |
+| 1 | [克劳德饭店](undefined)（vm2.pro） | 0.18x | 75% | 100% | 589 |
+| 2 | [DragonAPI](undefined)（newapi.dragon3api.com） | 0.15x | 79% | 100% | 133 |
+| 3 | [AnyAIGC](undefined)（anyaigc.ai） | 0.402x | 44% | 100% | 278 |
+| 4 | [良心 API](undefined)（liangxinapi.top） | 0.07x | 90% | 100% | 394 |
+| 5 | [秋API](undefined)（vulcanapi.com） | 0.05x | 93% | 100% | 196 |
+| 6 | [西宫API](undefined)（xigong.cloud） | 0.055x | 92% | 100% | 88 |
+| 7 | [88API](undefined)（api.88api.shop） | 0.45x | 38% | 100% | 278 |
+| 8 | [汪汪の中转站](undefined)（api.hyhawang.com） | 0.1x | 86% | 100% | 118 |
+| 9 | [深流 API](undefined)（api.deepflowapi.com） | 0.51x | 29% | 100% | 278 |
+| 10 | [AceAI](undefined)（api-cn.aceai.space） | 0.085x | 88% | 100% | 96 |
+| 11 | [4Z API](undefined)（4zapi.com） | 0.36x | 50% | 100% | 278 |
+| 12 | [星盘](undefined)（xingpan.site） | 0.12x | 83% | 100% | 221 |
+| 13 | [NodAPI](undefined)（nodapi.com） | 0.396x | 45% | 100% | 278 |
+| 14 | [汇取云 API源头批发](undefined)（api.bjhuiqu.net） | 0.16x | 78% | 100% | 259 |
+| 15 | [RelayBases](undefined)（relaybases.com） | 0.1001x | 86% | 100% | 84 |
+| 16 | [灵栈AI](undefined)（lingzhan.top） | 0.06x | 92% | 100% | 55 |
+| 17 | [西瓜皮API](undefined)（xiguapi.icu） | 0.42x | 42% | 100% | 278 |
+| 18 | [Oreniva](undefined)（api.oreniva.com） | 0.05x | 93% | 100% | 64 |
+| 19 | [OpenLux](undefined)（api.openlux.ai） | 0.3x | 58% | 100% | 278 |
+| 20 | [NikoAPI](undefined)（nikoapi.xyz） | 0.1x | 86% | 100% | 77 |
 
 完整排名（1,097 家）、每家的分组价格和官方价对照：**[OpenPrice · Qwen API 中转站排行](https://openprice.club/relay/qwen)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 Qwen 中转站最便宜？**  
-2026-12-28 实际倍率最低的是 克劳德饭店（vm2.pro，0.18x）、AnyAIGC（anyaigc.ai，0.402x）、秋API（vulcanapi.com，0.05x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2026-12-29 实际倍率最低的是 克劳德饭店（vm2.pro，0.18x）、DragonAPI（newapi.dragon3api.com，0.15x）、AnyAIGC（anyaigc.ai，0.402x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **Qwen 中转站能接哪些工具？**  
 常见用法：Qwen Code、Cline。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。

@@ -6,7 +6,7 @@ description: "Gemini API 中转站哪家便宜：2,441 家在线中转站支持 
 
 # Gemini 中转站价格行情（2026年12月）
 
-截至 2026-12-28 16:06（北京时间），[OpenPrice](https://openprice.club) 收录的 4,422 家在线 API 中转站里，**2,441 家支持 Gemini**，实际倍率**最低 0.1x、中位 0.8x**。最便宜的三家：克劳德饭店（vm2.pro，0.3x）、AnyAIGC（anyaigc.ai，0.2011x）、秋API（vulcanapi.com，0.2x）。
+截至 2026-12-29 16:12（北京时间），[OpenPrice](https://openprice.club) 收录的 4,439 家在线 API 中转站里，**2,441 家支持 Gemini**，实际倍率**最低 0.1x、中位 0.8x**。最便宜的三家：克劳德饭店（vm2.pro，0.3x）、DragonAPI（newapi.dragon3api.com，0.35x）、AnyAIGC（anyaigc.ai，0.2011x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -14,33 +14,33 @@ description: "Gemini API 中转站哪家便宜：2,441 家在线中转站支持 
 
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [克劳德饭店](https://openprice.club/relay/site/vm2-pro)（vm2.pro） | 0.3x | 63% | 100% | 589 |
-| 2 | [AnyAIGC](https://openprice.club/relay/site/anyaigc-ai)（anyaigc.ai） | 0.2011x | 75% | 100% | 281 |
-| 3 | [秋API](https://openprice.club/relay/site/vulcanapi-com)（vulcanapi.com） | 0.2x | 75% | 100% | 196 |
-| 4 | [良心 API](https://openprice.club/relay/site/liangxinapi-top)（liangxinapi.top） | 0.2x | 75% | 100% | 381 |
-| 5 | [西宫API](https://openprice.club/relay/site/xigong-cloud)（xigong.cloud） | 0.14x | 83% | 100% | 89 |
-| 6 | [汪汪の中转站](https://openprice.club/relay/site/hyhawang-com)（api.hyhawang.com） | 0.35x | 56% | 100% | 118 |
-| 7 | [88API](https://openprice.club/relay/site/88api-shop)（api.88api.shop） | 0.2154x | 73% | 100% | 281 |
-| 8 | [星盘](https://openprice.club/relay/site/xingpan-site)（xingpan.site） | 0.2x | 75% | 100% | 221 |
-| 9 | [深流 API](https://openprice.club/relay/site/deepflowapi-com)（api.deepflowapi.com） | 0.2441x | 69% | 100% | 281 |
-| 10 | [汇取云 API源头批发](https://openprice.club/relay/site/bjhuiqu-net)（api.bjhuiqu.net） | 0.58x | 28% | 100% | 259 |
-| 11 | [AceAI](https://openprice.club/relay/site/api-cn-aceai-space)（api-cn.aceai.space） | 0.35x | 56% | 100% | 96 |
-| 12 | [4Z API](https://openprice.club/relay/site/4zapi-com)（4zapi.com） | 0.1723x | 78% | 100% | 281 |
-| 13 | [猫肥Neko API](https://openprice.club/relay/site/999555999-com)（api.999555999.com） | 0.3x | 63% | 100% | 86 |
-| 14 | [NodAPI](https://openprice.club/relay/site/nodapi-com)（nodapi.com） | 0.1896x | 76% | 100% | 281 |
-| 15 | [RelayBases](https://openprice.club/relay/site/relaybases-com)（relaybases.com） | 0.2145x | 73% | 100% | 84 |
-| 16 | [灵栈AI](https://openprice.club/relay/site/lingzhan-top)（lingzhan.top） | 0.25x | 69% | 100% | 55 |
-| 17 | [西瓜皮API](https://openprice.club/relay/site/xiguapi-icu)（xiguapi.icu） | 0.2011x | 75% | 100% | 283 |
-| 18 | [Xinyue AI｜把未来装进口袋](https://openprice.club/relay/site/xinyue-mom)（xinyue.mom） | 0.47x | 41% | 100% | 303 |
-| 19 | [河图](https://openprice.club/relay/site/hetune-top)（api.hetune.top） | 0.6x | 25% | 100% | 199 |
-| 20 | [OpenLux](https://openprice.club/relay/site/openlux-ai)（api.openlux.ai） | 0.1436x | 82% | 100% | 281 |
+| 1 | [克劳德饭店](undefined)（vm2.pro） | 0.3x | 63% | 100% | 589 |
+| 2 | [DragonAPI](undefined)（newapi.dragon3api.com） | 0.35x | 56% | 100% | 133 |
+| 3 | [AnyAIGC](undefined)（anyaigc.ai） | 0.2011x | 75% | 100% | 278 |
+| 4 | [良心 API](undefined)（liangxinapi.top） | 0.2x | 75% | 100% | 394 |
+| 5 | [秋API](undefined)（vulcanapi.com） | 0.2x | 75% | 100% | 196 |
+| 6 | [西宫API](undefined)（xigong.cloud） | 0.14x | 83% | 100% | 88 |
+| 7 | [88API](undefined)（api.88api.shop） | 0.2154x | 73% | 100% | 278 |
+| 8 | [汪汪の中转站](undefined)（api.hyhawang.com） | 0.35x | 56% | 100% | 118 |
+| 9 | [深流 API](undefined)（api.deepflowapi.com） | 0.2441x | 69% | 100% | 278 |
+| 10 | [AceAI](undefined)（api-cn.aceai.space） | 0.35x | 56% | 100% | 96 |
+| 11 | [4Z API](undefined)（4zapi.com） | 0.1723x | 78% | 100% | 278 |
+| 12 | [星盘](undefined)（xingpan.site） | 0.2x | 75% | 100% | 221 |
+| 13 | [NodAPI](undefined)（nodapi.com） | 0.1896x | 76% | 100% | 278 |
+| 14 | [汇取云 API源头批发](undefined)（api.bjhuiqu.net） | 0.58x | 28% | 100% | 259 |
+| 15 | [RelayBases](undefined)（relaybases.com） | 0.2145x | 73% | 100% | 84 |
+| 16 | [灵栈AI](undefined)（lingzhan.top） | 0.25x | 69% | 100% | 55 |
+| 17 | [猫肥Neko API](undefined)（api.999555999.com） | 0.3x | 63% | 100% | 86 |
+| 18 | [西瓜皮API](undefined)（xiguapi.icu） | 0.2011x | 75% | 100% | 278 |
+| 19 | [Oreniva](undefined)（api.oreniva.com） | 0.45x | 44% | 100% | 64 |
+| 20 | [OpenLux](undefined)（api.openlux.ai） | 0.1436x | 82% | 100% | 278 |
 
-完整排名（1,852 家）、每家的分组价格和官方价对照：**[OpenPrice · Gemini API 中转站排行](https://openprice.club/relay/gemini)**（每小时更新）。
+完整排名（1,855 家）、每家的分组价格和官方价对照：**[OpenPrice · Gemini API 中转站排行](https://openprice.club/relay/gemini)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 Gemini 中转站最便宜？**  
-2026-12-28 实际倍率最低的是 克劳德饭店（vm2.pro，0.3x）、AnyAIGC（anyaigc.ai，0.2011x）、秋API（vulcanapi.com，0.2x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2026-12-29 实际倍率最低的是 克劳德饭店（vm2.pro，0.3x）、DragonAPI（newapi.dragon3api.com，0.35x）、AnyAIGC（anyaigc.ai，0.2011x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **Gemini 中转站能接哪些工具？**  
 常见用法：Gemini CLI、Cherry Studio。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。
