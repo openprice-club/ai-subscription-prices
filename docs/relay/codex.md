@@ -1,12 +1,12 @@
 ---
 permalink: /relay/codex/
 title: "Codex 中转站价格行情（2026年12月）：GPT-6.2 Sol 最低 ¥0.2 / 百万词元，前 20 家"
-description: "Codex 用哪家中转站便宜：2,024 家中转站有 GPT-6.2 Sol 报价，每百万词元输入最低 ¥0.2、中位 ¥0.5，官方 ¥13.4。前 20 家的输入、输出、缓存价，每日同步自 OpenPrice。"
+description: "Codex 用哪家中转站便宜：2,041 家中转站有 GPT-6.2 Sol 报价，每百万词元输入最低 ¥0.2、中位 ¥0.5，官方 ¥13.4。前 20 家的输入、输出、缓存价，每日同步自 OpenPrice。"
 ---
 
 # Codex 中转站价格行情（2026年12月）
 
-截至 2026-12-29 16:12（北京时间），**2,024 家中转站有 GPT-6.2 Sol 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥13.4、输出 ¥66.9；中转**最低输入 ¥0.2**、中位 ¥0.5。最便宜的三家：ModelGateway（www.modelgateway.co，输入 ¥0.2）、PearAPI（api.pearapi.ai，输入 ¥0.2）、飞速API（flyapi.pro，输入 ¥0.2）。
+截至 2026-12-30 15:43（北京时间），**2,041 家中转站有 GPT-6.2 Sol 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥13.4、输出 ¥66.8；中转**最低输入 ¥0.2**、中位 ¥0.5。最便宜的三家：ModelGateway（www.modelgateway.co，输入 ¥0.2）、PearAPI（api.pearapi.ai，输入 ¥0.2）、Pixel API（api.ai-pixel.online，输入 ¥0.2）。
 
 ## Codex 中转站前 20 名（GPT-6.2 Sol，元 / 百万词元）
 
@@ -14,22 +14,22 @@ description: "Codex 用哪家中转站便宜：2,024 家中转站有 GPT-6.2 Sol
 | ---: | --- | ---: | ---: | ---: | ---: |
 | 1 | [ModelGateway](undefined)（www.modelgateway.co） | ¥0.2 | ¥0.2 | — | 100% |
 | 2 | [PearAPI](undefined)（api.pearapi.ai） | ¥0.2 | ¥0.75 | ¥0.01 | 100% |
-| 3 | [飞速API](undefined)（flyapi.pro） | ¥0.2 | ¥0.75 | ¥0.01 | 100% |
-| 4 | [Pixel API](undefined)（api.ai-pixel.online） | ¥0.2 | ¥0.75 | ¥0.01 | 100% |
+| 3 | [Pixel API](undefined)（api.ai-pixel.online） | ¥0.2 | ¥0.75 | ¥0.01 | 100% |
+| 4 | [飞速API](undefined)（flyapi.pro） | ¥0.2 | ¥0.75 | ¥0.01 | 90% |
 | 5 | [热核算力](undefined)（www.codexhot.com） | ¥0.2 | ¥0.8 | ¥0.022 | 100% |
 | 6 | [111016](undefined)（cfsaas-a44b2ccc-b564de6d.111016.xyz） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 7 | [AIGC Pro](undefined)（eo.aigcpro.org） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 8 | [AITonse](undefined)（api.aitonse.com） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 9 | [Aitrst](undefined)（hk.aitrst.com） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 10 | [API](undefined)（ai.94941.cyou） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 11 | [apikl.ai](undefined)（api.apikl.ai） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 12 | [AutoRouter](undefined)（autorouter.io） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 13 | [AxoAI](undefined)（axoai.cc） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 14 | [CDN-AI](undefined)（reg.cdnai.org） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 15 | [cheng](undefined)（api.cheng.pink） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 16 | [CVAPI](undefined)（cvapi.vip） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 17 | [deepkey.top](undefined)（deepkey.top） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 18 | [Desuwa小站](undefined)（aiapi.satoharakumi.com） | ¥0.2 | ¥1 | ¥0.25 | 100% |
+| 11 | [AutoRouter](undefined)（autorouter.io） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 12 | [AxoAI](undefined)（axoai.cc） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 13 | [CDN-AI](undefined)（reg.cdnai.org） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 14 | [cheng](undefined)（api.cheng.pink） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 15 | [CVAPI](undefined)（cvapi.vip） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 16 | [deepkey.top](undefined)（deepkey.top） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 17 | [Desuwa小站](undefined)（aiapi.satoharakumi.com） | ¥0.2 | ¥1 | ¥0.25 | 100% |
+| 18 | [DogAPI](undefined)（dogapi.cc） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 19 | [DuckCoding](undefined)（www.duckcoding.ai） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 20 | [Ely~](undefined)（elysia-and-shadow.cc） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 

@@ -4,14 +4,14 @@
   "license": "CC BY-NC 4.0（署名 OpenPrice，openprice.club；仅限非商业使用）",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
   "unit": "实际倍率：每消耗 1 美元官方额度需要支付的人民币",
-  "updatedAt": "2026-12-29T08:01:02.792Z",
-  "onlineSites": 4439,
-  "stableSites": 3906,
+  "updatedAt": "2026-12-30T07:19:01.589Z",
+  "onlineSites": 4479,
+  "stableSites": 3947,
   "families": [
     {
       "family": "Claude",
-      "sites": 2888,
-      "rankedSites": 2209,
+      "sites": 2921,
+      "rankedSites": 2228,
       "lowest": 0.1,
       "median": 0.73,
       "page": "https://openprice.club/relay/claude",
@@ -43,7 +43,7 @@
           "ratio": 0.1235,
           "vsMedian": 83,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://anyaigc.ai"
         },
         {
@@ -53,7 +53,7 @@
           "ratio": 0.12,
           "vsMedian": 84,
           "availability": 100,
-          "models": 394,
+          "models": 395,
           "url": "https://liangxinapi.top"
         },
         {
@@ -63,31 +63,21 @@
           "ratio": 0.4,
           "vsMedian": 45,
           "availability": 100,
-          "models": 196,
+          "models": 188,
           "url": "https://vulcanapi.com"
         },
         {
           "rank": 6,
-          "name": "西宫API",
-          "host": "xigong.cloud",
-          "ratio": 0.6,
-          "vsMedian": 18,
-          "availability": 100,
-          "models": 88,
-          "url": "https://xigong.cloud"
-        },
-        {
-          "rank": 7,
           "name": "88API",
           "host": "api.88api.shop",
           "ratio": 0.1324,
           "vsMedian": 82,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.88api.shop"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "汪汪の中转站",
           "host": "api.hyhawang.com",
           "ratio": 1.1,
@@ -97,14 +87,24 @@
           "url": "https://api.hyhawang.com"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "深流 API",
           "host": "api.deepflowapi.com",
           "ratio": 0.15,
           "vsMedian": 79,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.deepflowapi.com"
+        },
+        {
+          "rank": 9,
+          "name": "4Z API",
+          "host": "4zapi.com",
+          "ratio": 0.1059,
+          "vsMedian": 85,
+          "availability": 100,
+          "models": 277,
+          "url": "https://4zapi.com"
         },
         {
           "rank": 10,
@@ -112,62 +112,32 @@
           "host": "api-cn.aceai.space",
           "ratio": 0.1,
           "vsMedian": 86,
-          "availability": 99.9,
+          "availability": 100,
           "models": 96,
           "url": "https://api-cn.aceai.space"
         },
         {
           "rank": 11,
-          "name": "4Z API",
-          "host": "4zapi.com",
-          "ratio": 0.1059,
-          "vsMedian": 85,
-          "availability": 100,
-          "models": 278,
-          "url": "https://4zapi.com"
-        },
-        {
-          "rank": 12,
           "name": "星盘",
           "host": "xingpan.site",
           "ratio": 0.115,
           "vsMedian": 84,
           "availability": 100,
-          "models": 221,
+          "models": 226,
           "url": "https://xingpan.site"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "NodAPI",
           "host": "nodapi.com",
           "ratio": 0.1165,
           "vsMedian": 84,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://nodapi.com"
         },
         {
-          "rank": 14,
-          "name": "汇取云 API源头批发",
-          "host": "api.bjhuiqu.net",
-          "ratio": 0.1,
-          "vsMedian": 86,
-          "availability": 100,
-          "models": 259,
-          "url": "https://api.bjhuiqu.net"
-        },
-        {
-          "rank": 15,
-          "name": "RelayBases",
-          "host": "relaybases.com",
-          "ratio": 0.3575,
-          "vsMedian": 51,
-          "availability": 100,
-          "models": 84,
-          "url": "https://relaybases.com"
-        },
-        {
-          "rank": 16,
+          "rank": 13,
           "name": "猫肥Neko API",
           "host": "api.999555999.com",
           "ratio": 0.25,
@@ -177,7 +147,27 @@
           "url": "https://api.999555999.com"
         },
         {
-          "rank": 17,
+          "rank": 14,
+          "name": "RelayBases",
+          "host": "relaybases.com",
+          "ratio": 0.3575,
+          "vsMedian": 51,
+          "availability": 100,
+          "models": 83,
+          "url": "https://relaybases.com"
+        },
+        {
+          "rank": 15,
+          "name": "汇取云 API源头批发",
+          "host": "api.bjhuiqu.net",
+          "ratio": 0.1,
+          "vsMedian": 86,
+          "availability": 100,
+          "models": 259,
+          "url": "https://api.bjhuiqu.net"
+        },
+        {
+          "rank": 16,
           "name": "西瓜皮API",
           "host": "xiguapi.icu",
           "ratio": 0.1235,
@@ -187,27 +177,17 @@
           "url": "https://xiguapi.icu"
         },
         {
-          "rank": 18,
-          "name": "Oreniva",
-          "host": "api.oreniva.com",
-          "ratio": 0.35,
-          "vsMedian": 52,
-          "availability": 100,
-          "models": 64,
-          "url": "https://api.oreniva.com"
-        },
-        {
-          "rank": 19,
+          "rank": 17,
           "name": "OpenLux",
           "host": "api.openlux.ai",
           "ratio": 0.1765,
           "vsMedian": 76,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.openlux.ai"
         },
         {
-          "rank": 20,
+          "rank": 18,
           "name": "Xinyue AI｜把未来装进口袋",
           "host": "xinyue.mom",
           "ratio": 1,
@@ -215,13 +195,33 @@
           "availability": 100,
           "models": 303,
           "url": "https://xinyue.mom"
+        },
+        {
+          "rank": 19,
+          "name": "河图",
+          "host": "api.hetune.top",
+          "ratio": 0.1,
+          "vsMedian": 86,
+          "availability": 100,
+          "models": 208,
+          "url": "https://api.hetune.top"
+        },
+        {
+          "rank": 20,
+          "name": "NikoAPI",
+          "host": "nikoapi.xyz",
+          "ratio": 0.1,
+          "vsMedian": 86,
+          "availability": 100,
+          "models": 75,
+          "url": "https://nikoapi.xyz"
         }
       ]
     },
     {
       "family": "GPT",
-      "sites": 3201,
-      "rankedSites": 2461,
+      "sites": 3234,
+      "rankedSites": 2483,
       "lowest": 0.1,
       "median": 0.3,
       "page": "https://openprice.club/relay/gpt",
@@ -253,7 +253,7 @@
           "ratio": 0.1029,
           "vsMedian": 66,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://anyaigc.ai"
         },
         {
@@ -263,7 +263,7 @@
           "ratio": 0.16,
           "vsMedian": 47,
           "availability": 100,
-          "models": 394,
+          "models": 395,
           "url": "https://liangxinapi.top"
         },
         {
@@ -273,31 +273,21 @@
           "ratio": 0.1,
           "vsMedian": 67,
           "availability": 100,
-          "models": 196,
+          "models": 188,
           "url": "https://vulcanapi.com"
         },
         {
           "rank": 6,
-          "name": "西宫API",
-          "host": "xigong.cloud",
-          "ratio": 0.8,
-          "vsMedian": -167,
-          "availability": 100,
-          "models": 88,
-          "url": "https://xigong.cloud"
-        },
-        {
-          "rank": 7,
           "name": "88API",
           "host": "api.88api.shop",
           "ratio": 0.1103,
           "vsMedian": 63,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.88api.shop"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "汪汪の中转站",
           "host": "api.hyhawang.com",
           "ratio": 0.1,
@@ -307,14 +297,24 @@
           "url": "https://api.hyhawang.com"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "深流 API",
           "host": "api.deepflowapi.com",
           "ratio": 0.1,
           "vsMedian": 67,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.deepflowapi.com"
+        },
+        {
+          "rank": 9,
+          "name": "4Z API",
+          "host": "4zapi.com",
+          "ratio": 0.12,
+          "vsMedian": 60,
+          "availability": 100,
+          "models": 277,
+          "url": "https://4zapi.com"
         },
         {
           "rank": 10,
@@ -322,72 +322,32 @@
           "host": "api-cn.aceai.space",
           "ratio": 0.1,
           "vsMedian": 67,
-          "availability": 99.9,
+          "availability": 100,
           "models": 96,
           "url": "https://api-cn.aceai.space"
         },
         {
           "rank": 11,
-          "name": "4Z API",
-          "host": "4zapi.com",
-          "ratio": 0.12,
-          "vsMedian": 60,
-          "availability": 100,
-          "models": 278,
-          "url": "https://4zapi.com"
-        },
-        {
-          "rank": 12,
           "name": "星盘",
           "host": "xingpan.site",
           "ratio": 0.1,
           "vsMedian": 67,
           "availability": 100,
-          "models": 221,
+          "models": 226,
           "url": "https://xingpan.site"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "NodAPI",
           "host": "nodapi.com",
           "ratio": 0.132,
           "vsMedian": 56,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://nodapi.com"
         },
         {
-          "rank": 14,
-          "name": "汇取云 API源头批发",
-          "host": "api.bjhuiqu.net",
-          "ratio": 0.1,
-          "vsMedian": 67,
-          "availability": 100,
-          "models": 259,
-          "url": "https://api.bjhuiqu.net"
-        },
-        {
-          "rank": 15,
-          "name": "RelayBases",
-          "host": "relaybases.com",
-          "ratio": 0.143,
-          "vsMedian": 52,
-          "availability": 100,
-          "models": 84,
-          "url": "https://relaybases.com"
-        },
-        {
-          "rank": 16,
-          "name": "灵栈AI",
-          "host": "lingzhan.top",
-          "ratio": 0.14,
-          "vsMedian": 53,
-          "availability": 100,
-          "models": 55,
-          "url": "https://lingzhan.top"
-        },
-        {
-          "rank": 17,
+          "rank": 13,
           "name": "猫肥Neko API",
           "host": "api.999555999.com",
           "ratio": 0.25,
@@ -397,7 +357,37 @@
           "url": "https://api.999555999.com"
         },
         {
-          "rank": 18,
+          "rank": 14,
+          "name": "RelayBases",
+          "host": "relaybases.com",
+          "ratio": 0.143,
+          "vsMedian": 52,
+          "availability": 100,
+          "models": 83,
+          "url": "https://relaybases.com"
+        },
+        {
+          "rank": 15,
+          "name": "灵栈AI",
+          "host": "lingzhan.top",
+          "ratio": 0.14,
+          "vsMedian": 53,
+          "availability": 100,
+          "models": 55,
+          "url": "https://lingzhan.top"
+        },
+        {
+          "rank": 16,
+          "name": "汇取云 API源头批发",
+          "host": "api.bjhuiqu.net",
+          "ratio": 0.1,
+          "vsMedian": 67,
+          "availability": 100,
+          "models": 259,
+          "url": "https://api.bjhuiqu.net"
+        },
+        {
+          "rank": 17,
           "name": "西瓜皮API",
           "host": "xiguapi.icu",
           "ratio": 0.1029,
@@ -407,31 +397,41 @@
           "url": "https://xiguapi.icu"
         },
         {
-          "rank": 19,
-          "name": "Oreniva",
-          "host": "api.oreniva.com",
-          "ratio": 0.15,
-          "vsMedian": 50,
-          "availability": 100,
-          "models": 64,
-          "url": "https://api.oreniva.com"
-        },
-        {
-          "rank": 20,
+          "rank": 18,
           "name": "OpenLux",
           "host": "api.openlux.ai",
           "ratio": 0.1,
           "vsMedian": 67,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.openlux.ai"
+        },
+        {
+          "rank": 19,
+          "name": "Xinyue AI｜把未来装进口袋",
+          "host": "xinyue.mom",
+          "ratio": 0.1,
+          "vsMedian": 67,
+          "availability": 100,
+          "models": 303,
+          "url": "https://xinyue.mom"
+        },
+        {
+          "rank": 20,
+          "name": "河图",
+          "host": "api.hetune.top",
+          "ratio": 0.15,
+          "vsMedian": 50,
+          "availability": 100,
+          "models": 208,
+          "url": "https://api.hetune.top"
         }
       ]
     },
     {
       "family": "Gemini",
-      "sites": 2441,
-      "rankedSites": 1855,
+      "sites": 2450,
+      "rankedSites": 1869,
       "lowest": 0.1,
       "median": 0.8,
       "page": "https://openprice.club/relay/gemini",
@@ -463,7 +463,7 @@
           "ratio": 0.2011,
           "vsMedian": 75,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://anyaigc.ai"
         },
         {
@@ -473,7 +473,7 @@
           "ratio": 0.2,
           "vsMedian": 75,
           "availability": 100,
-          "models": 394,
+          "models": 395,
           "url": "https://liangxinapi.top"
         },
         {
@@ -483,31 +483,21 @@
           "ratio": 0.2,
           "vsMedian": 75,
           "availability": 100,
-          "models": 196,
+          "models": 188,
           "url": "https://vulcanapi.com"
         },
         {
           "rank": 6,
-          "name": "西宫API",
-          "host": "xigong.cloud",
-          "ratio": 0.14,
-          "vsMedian": 83,
-          "availability": 100,
-          "models": 88,
-          "url": "https://xigong.cloud"
-        },
-        {
-          "rank": 7,
           "name": "88API",
           "host": "api.88api.shop",
           "ratio": 0.2154,
           "vsMedian": 73,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.88api.shop"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "汪汪の中转站",
           "host": "api.hyhawang.com",
           "ratio": 0.35,
@@ -517,14 +507,24 @@
           "url": "https://api.hyhawang.com"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "深流 API",
           "host": "api.deepflowapi.com",
           "ratio": 0.2441,
           "vsMedian": 69,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.deepflowapi.com"
+        },
+        {
+          "rank": 9,
+          "name": "4Z API",
+          "host": "4zapi.com",
+          "ratio": 0.1723,
+          "vsMedian": 78,
+          "availability": 100,
+          "models": 277,
+          "url": "https://4zapi.com"
         },
         {
           "rank": 10,
@@ -532,72 +532,32 @@
           "host": "api-cn.aceai.space",
           "ratio": 0.35,
           "vsMedian": 56,
-          "availability": 99.9,
+          "availability": 100,
           "models": 96,
           "url": "https://api-cn.aceai.space"
         },
         {
           "rank": 11,
-          "name": "4Z API",
-          "host": "4zapi.com",
-          "ratio": 0.1723,
-          "vsMedian": 78,
-          "availability": 100,
-          "models": 278,
-          "url": "https://4zapi.com"
-        },
-        {
-          "rank": 12,
           "name": "星盘",
           "host": "xingpan.site",
           "ratio": 0.2,
           "vsMedian": 75,
           "availability": 100,
-          "models": 221,
+          "models": 226,
           "url": "https://xingpan.site"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "NodAPI",
           "host": "nodapi.com",
           "ratio": 0.1896,
           "vsMedian": 76,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://nodapi.com"
         },
         {
-          "rank": 14,
-          "name": "汇取云 API源头批发",
-          "host": "api.bjhuiqu.net",
-          "ratio": 0.58,
-          "vsMedian": 28,
-          "availability": 100,
-          "models": 259,
-          "url": "https://api.bjhuiqu.net"
-        },
-        {
-          "rank": 15,
-          "name": "RelayBases",
-          "host": "relaybases.com",
-          "ratio": 0.2145,
-          "vsMedian": 73,
-          "availability": 100,
-          "models": 84,
-          "url": "https://relaybases.com"
-        },
-        {
-          "rank": 16,
-          "name": "灵栈AI",
-          "host": "lingzhan.top",
-          "ratio": 0.25,
-          "vsMedian": 69,
-          "availability": 100,
-          "models": 55,
-          "url": "https://lingzhan.top"
-        },
-        {
-          "rank": 17,
+          "rank": 13,
           "name": "猫肥Neko API",
           "host": "api.999555999.com",
           "ratio": 0.3,
@@ -607,7 +567,37 @@
           "url": "https://api.999555999.com"
         },
         {
-          "rank": 18,
+          "rank": 14,
+          "name": "RelayBases",
+          "host": "relaybases.com",
+          "ratio": 0.2145,
+          "vsMedian": 73,
+          "availability": 100,
+          "models": 83,
+          "url": "https://relaybases.com"
+        },
+        {
+          "rank": 15,
+          "name": "灵栈AI",
+          "host": "lingzhan.top",
+          "ratio": 0.25,
+          "vsMedian": 69,
+          "availability": 100,
+          "models": 55,
+          "url": "https://lingzhan.top"
+        },
+        {
+          "rank": 16,
+          "name": "汇取云 API源头批发",
+          "host": "api.bjhuiqu.net",
+          "ratio": 0.58,
+          "vsMedian": 28,
+          "availability": 100,
+          "models": 259,
+          "url": "https://api.bjhuiqu.net"
+        },
+        {
+          "rank": 17,
           "name": "西瓜皮API",
           "host": "xiguapi.icu",
           "ratio": 0.2011,
@@ -617,31 +607,41 @@
           "url": "https://xiguapi.icu"
         },
         {
-          "rank": 19,
-          "name": "Oreniva",
-          "host": "api.oreniva.com",
-          "ratio": 0.45,
-          "vsMedian": 44,
-          "availability": 100,
-          "models": 64,
-          "url": "https://api.oreniva.com"
-        },
-        {
-          "rank": 20,
+          "rank": 18,
           "name": "OpenLux",
           "host": "api.openlux.ai",
           "ratio": 0.1436,
           "vsMedian": 82,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.openlux.ai"
+        },
+        {
+          "rank": 19,
+          "name": "Xinyue AI｜把未来装进口袋",
+          "host": "xinyue.mom",
+          "ratio": 0.47,
+          "vsMedian": 41,
+          "availability": 100,
+          "models": 303,
+          "url": "https://xinyue.mom"
+        },
+        {
+          "rank": 20,
+          "name": "河图",
+          "host": "api.hetune.top",
+          "ratio": 0.6,
+          "vsMedian": 25,
+          "availability": 100,
+          "models": 208,
+          "url": "https://api.hetune.top"
         }
       ]
     },
     {
       "family": "Grok",
-      "sites": 1897,
-      "rankedSites": 1429,
+      "sites": 1904,
+      "rankedSites": 1439,
       "lowest": 0.1,
       "median": 0.3,
       "page": "https://openprice.club/relay/grok",
@@ -673,7 +673,7 @@
           "ratio": 0.1029,
           "vsMedian": 66,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://anyaigc.ai"
         },
         {
@@ -683,7 +683,7 @@
           "ratio": 0.3,
           "vsMedian": 0,
           "availability": 100,
-          "models": 394,
+          "models": 395,
           "url": "https://liangxinapi.top"
         },
         {
@@ -693,7 +693,7 @@
           "ratio": 0.1103,
           "vsMedian": 63,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.88api.shop"
         },
         {
@@ -713,28 +713,28 @@
           "ratio": 0.125,
           "vsMedian": 58,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.deepflowapi.com"
         },
         {
           "rank": 8,
-          "name": "AceAI",
-          "host": "api-cn.aceai.space",
-          "ratio": 0.18,
-          "vsMedian": 40,
-          "availability": 99.9,
-          "models": 96,
-          "url": "https://api-cn.aceai.space"
-        },
-        {
-          "rank": 9,
           "name": "4Z API",
           "host": "4zapi.com",
           "ratio": 0.1235,
           "vsMedian": 59,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://4zapi.com"
+        },
+        {
+          "rank": 9,
+          "name": "AceAI",
+          "host": "api-cn.aceai.space",
+          "ratio": 0.18,
+          "vsMedian": 40,
+          "availability": 100,
+          "models": 96,
+          "url": "https://api-cn.aceai.space"
         },
         {
           "rank": 10,
@@ -743,7 +743,7 @@
           "ratio": 0.25,
           "vsMedian": 17,
           "availability": 100,
-          "models": 221,
+          "models": 226,
           "url": "https://xingpan.site"
         },
         {
@@ -753,21 +753,11 @@
           "ratio": 0.1359,
           "vsMedian": 55,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://nodapi.com"
         },
         {
           "rank": 12,
-          "name": "灵栈AI",
-          "host": "lingzhan.top",
-          "ratio": 0.15,
-          "vsMedian": 50,
-          "availability": 100,
-          "models": 55,
-          "url": "https://lingzhan.top"
-        },
-        {
-          "rank": 13,
           "name": "猫肥Neko API",
           "host": "api.999555999.com",
           "ratio": 0.11,
@@ -775,6 +765,16 @@
           "availability": 100,
           "models": 86,
           "url": "https://api.999555999.com"
+        },
+        {
+          "rank": 13,
+          "name": "灵栈AI",
+          "host": "lingzhan.top",
+          "ratio": 0.15,
+          "vsMedian": 50,
+          "availability": 100,
+          "models": 55,
+          "url": "https://lingzhan.top"
         },
         {
           "rank": 14,
@@ -788,26 +788,16 @@
         },
         {
           "rank": 15,
-          "name": "Oreniva",
-          "host": "api.oreniva.com",
-          "ratio": 0.1,
-          "vsMedian": 67,
-          "availability": 100,
-          "models": 64,
-          "url": "https://api.oreniva.com"
-        },
-        {
-          "rank": 16,
           "name": "OpenLux",
           "host": "api.openlux.ai",
           "ratio": 0.103,
           "vsMedian": 66,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.openlux.ai"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Xinyue AI｜把未来装进口袋",
           "host": "xinyue.mom",
           "ratio": 0.15,
@@ -817,17 +807,17 @@
           "url": "https://xinyue.mom"
         },
         {
-          "rank": 18,
-          "name": "AI Models",
-          "host": "sucloud.vip",
-          "ratio": 0.1338,
-          "vsMedian": 55,
+          "rank": 17,
+          "name": "河图",
+          "host": "api.hetune.top",
+          "ratio": 0.18,
+          "vsMedian": 40,
           "availability": 100,
-          "models": 278,
-          "url": "https://sucloud.vip"
+          "models": 208,
+          "url": "https://api.hetune.top"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "xtoken",
           "host": "xtoken.xin",
           "ratio": 0.1184,
@@ -837,21 +827,31 @@
           "url": "https://xtoken.xin"
         },
         {
-          "rank": 20,
-          "name": "无限API",
-          "host": "infai.cc",
-          "ratio": 0.1162,
-          "vsMedian": 61,
+          "rank": 19,
+          "name": "Oreniva",
+          "host": "api.oreniva.com",
+          "ratio": 0.1,
+          "vsMedian": 67,
           "availability": 100,
-          "models": 278,
-          "url": "https://infai.cc"
+          "models": 62,
+          "url": "https://api.oreniva.com"
+        },
+        {
+          "rank": 20,
+          "name": "AI Models",
+          "host": "sucloud.vip",
+          "ratio": 0.1338,
+          "vsMedian": 55,
+          "availability": 100,
+          "models": 277,
+          "url": "https://sucloud.vip"
         }
       ]
     },
     {
       "family": "DeepSeek",
-      "sites": 2602,
-      "rankedSites": 1994,
+      "sites": 2598,
+      "rankedSites": 2000,
       "lowest": 0.05,
       "median": 0.5,
       "page": "https://openprice.club/relay/deepseek",
@@ -883,7 +883,7 @@
           "ratio": 0.402,
           "vsMedian": 20,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://anyaigc.ai"
         },
         {
@@ -893,7 +893,7 @@
           "ratio": 0.07,
           "vsMedian": 86,
           "availability": 100,
-          "models": 394,
+          "models": 395,
           "url": "https://liangxinapi.top"
         },
         {
@@ -903,31 +903,21 @@
           "ratio": 0.05,
           "vsMedian": 90,
           "availability": 100,
-          "models": 196,
+          "models": 188,
           "url": "https://vulcanapi.com"
         },
         {
           "rank": 6,
-          "name": "西宫API",
-          "host": "xigong.cloud",
-          "ratio": 0.055,
-          "vsMedian": 89,
-          "availability": 100,
-          "models": 88,
-          "url": "https://xigong.cloud"
-        },
-        {
-          "rank": 7,
           "name": "88API",
           "host": "api.88api.shop",
           "ratio": 0.45,
           "vsMedian": 10,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.88api.shop"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "汪汪の中转站",
           "host": "api.hyhawang.com",
           "ratio": 0.1,
@@ -937,14 +927,24 @@
           "url": "https://api.hyhawang.com"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "深流 API",
           "host": "api.deepflowapi.com",
           "ratio": 0.51,
           "vsMedian": -2,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.deepflowapi.com"
+        },
+        {
+          "rank": 9,
+          "name": "4Z API",
+          "host": "4zapi.com",
+          "ratio": 0.36,
+          "vsMedian": 28,
+          "availability": 100,
+          "models": 277,
+          "url": "https://4zapi.com"
         },
         {
           "rank": 10,
@@ -952,72 +952,32 @@
           "host": "api-cn.aceai.space",
           "ratio": 0.085,
           "vsMedian": 83,
-          "availability": 99.9,
+          "availability": 100,
           "models": 96,
           "url": "https://api-cn.aceai.space"
         },
         {
           "rank": 11,
-          "name": "4Z API",
-          "host": "4zapi.com",
-          "ratio": 0.36,
-          "vsMedian": 28,
-          "availability": 100,
-          "models": 278,
-          "url": "https://4zapi.com"
-        },
-        {
-          "rank": 12,
           "name": "星盘",
           "host": "xingpan.site",
           "ratio": 0.12,
           "vsMedian": 76,
           "availability": 100,
-          "models": 221,
+          "models": 226,
           "url": "https://xingpan.site"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "NodAPI",
           "host": "nodapi.com",
           "ratio": 0.396,
           "vsMedian": 21,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://nodapi.com"
         },
         {
-          "rank": 14,
-          "name": "汇取云 API源头批发",
-          "host": "api.bjhuiqu.net",
-          "ratio": 0.16,
-          "vsMedian": 68,
-          "availability": 100,
-          "models": 259,
-          "url": "https://api.bjhuiqu.net"
-        },
-        {
-          "rank": 15,
-          "name": "RelayBases",
-          "host": "relaybases.com",
-          "ratio": 0.1001,
-          "vsMedian": 80,
-          "availability": 100,
-          "models": 84,
-          "url": "https://relaybases.com"
-        },
-        {
-          "rank": 16,
-          "name": "灵栈AI",
-          "host": "lingzhan.top",
-          "ratio": 0.06,
-          "vsMedian": 88,
-          "availability": 100,
-          "models": 55,
-          "url": "https://lingzhan.top"
-        },
-        {
-          "rank": 17,
+          "rank": 13,
           "name": "猫肥Neko API",
           "host": "api.999555999.com",
           "ratio": 0.055,
@@ -1027,7 +987,37 @@
           "url": "https://api.999555999.com"
         },
         {
-          "rank": 18,
+          "rank": 14,
+          "name": "RelayBases",
+          "host": "relaybases.com",
+          "ratio": 0.1001,
+          "vsMedian": 80,
+          "availability": 100,
+          "models": 83,
+          "url": "https://relaybases.com"
+        },
+        {
+          "rank": 15,
+          "name": "灵栈AI",
+          "host": "lingzhan.top",
+          "ratio": 0.06,
+          "vsMedian": 88,
+          "availability": 100,
+          "models": 55,
+          "url": "https://lingzhan.top"
+        },
+        {
+          "rank": 16,
+          "name": "汇取云 API源头批发",
+          "host": "api.bjhuiqu.net",
+          "ratio": 0.16,
+          "vsMedian": 68,
+          "availability": 100,
+          "models": 259,
+          "url": "https://api.bjhuiqu.net"
+        },
+        {
+          "rank": 17,
           "name": "西瓜皮API",
           "host": "xiguapi.icu",
           "ratio": 0.42,
@@ -1037,31 +1027,41 @@
           "url": "https://xiguapi.icu"
         },
         {
-          "rank": 19,
-          "name": "Oreniva",
-          "host": "api.oreniva.com",
-          "ratio": 0.06,
-          "vsMedian": 88,
-          "availability": 100,
-          "models": 64,
-          "url": "https://api.oreniva.com"
-        },
-        {
-          "rank": 20,
+          "rank": 18,
           "name": "OpenLux",
           "host": "api.openlux.ai",
           "ratio": 0.3,
           "vsMedian": 40,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.openlux.ai"
+        },
+        {
+          "rank": 19,
+          "name": "Xinyue AI｜把未来装进口袋",
+          "host": "xinyue.mom",
+          "ratio": 0.06,
+          "vsMedian": 88,
+          "availability": 100,
+          "models": 303,
+          "url": "https://xinyue.mom"
+        },
+        {
+          "rank": 20,
+          "name": "河图",
+          "host": "api.hetune.top",
+          "ratio": 0.09,
+          "vsMedian": 82,
+          "availability": 100,
+          "models": 208,
+          "url": "https://api.hetune.top"
         }
       ]
     },
     {
       "family": "GLM",
-      "sites": 2163,
-      "rankedSites": 1651,
+      "sites": 2161,
+      "rankedSites": 1656,
       "lowest": 0.05,
       "median": 0.6,
       "page": "https://openprice.club/relay/glm",
@@ -1093,7 +1093,7 @@
           "ratio": 0.402,
           "vsMedian": 33,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://anyaigc.ai"
         },
         {
@@ -1103,7 +1103,7 @@
           "ratio": 0.07,
           "vsMedian": 88,
           "availability": 100,
-          "models": 394,
+          "models": 395,
           "url": "https://liangxinapi.top"
         },
         {
@@ -1113,31 +1113,21 @@
           "ratio": 0.05,
           "vsMedian": 92,
           "availability": 100,
-          "models": 196,
+          "models": 188,
           "url": "https://vulcanapi.com"
         },
         {
           "rank": 6,
-          "name": "西宫API",
-          "host": "xigong.cloud",
-          "ratio": 0.055,
-          "vsMedian": 91,
-          "availability": 100,
-          "models": 88,
-          "url": "https://xigong.cloud"
-        },
-        {
-          "rank": 7,
           "name": "88API",
           "host": "api.88api.shop",
           "ratio": 0.45,
           "vsMedian": 25,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.88api.shop"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "汪汪の中转站",
           "host": "api.hyhawang.com",
           "ratio": 0.1,
@@ -1147,14 +1137,24 @@
           "url": "https://api.hyhawang.com"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "深流 API",
           "host": "api.deepflowapi.com",
           "ratio": 0.51,
           "vsMedian": 15,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.deepflowapi.com"
+        },
+        {
+          "rank": 9,
+          "name": "4Z API",
+          "host": "4zapi.com",
+          "ratio": 0.36,
+          "vsMedian": 40,
+          "availability": 100,
+          "models": 277,
+          "url": "https://4zapi.com"
         },
         {
           "rank": 10,
@@ -1162,62 +1162,42 @@
           "host": "api-cn.aceai.space",
           "ratio": 0.085,
           "vsMedian": 86,
-          "availability": 99.9,
+          "availability": 100,
           "models": 96,
           "url": "https://api-cn.aceai.space"
         },
         {
           "rank": 11,
-          "name": "4Z API",
-          "host": "4zapi.com",
-          "ratio": 0.36,
-          "vsMedian": 40,
-          "availability": 100,
-          "models": 278,
-          "url": "https://4zapi.com"
-        },
-        {
-          "rank": 12,
           "name": "星盘",
           "host": "xingpan.site",
           "ratio": 0.12,
           "vsMedian": 80,
           "availability": 100,
-          "models": 221,
+          "models": 226,
           "url": "https://xingpan.site"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "NodAPI",
           "host": "nodapi.com",
           "ratio": 0.396,
           "vsMedian": 34,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://nodapi.com"
         },
         {
-          "rank": 14,
-          "name": "汇取云 API源头批发",
-          "host": "api.bjhuiqu.net",
-          "ratio": 0.16,
-          "vsMedian": 73,
-          "availability": 100,
-          "models": 259,
-          "url": "https://api.bjhuiqu.net"
-        },
-        {
-          "rank": 15,
+          "rank": 13,
           "name": "RelayBases",
           "host": "relaybases.com",
           "ratio": 0.1001,
           "vsMedian": 83,
           "availability": 100,
-          "models": 84,
+          "models": 83,
           "url": "https://relaybases.com"
         },
         {
-          "rank": 16,
+          "rank": 14,
           "name": "灵栈AI",
           "host": "lingzhan.top",
           "ratio": 0.06,
@@ -1227,7 +1207,17 @@
           "url": "https://lingzhan.top"
         },
         {
-          "rank": 17,
+          "rank": 15,
+          "name": "汇取云 API源头批发",
+          "host": "api.bjhuiqu.net",
+          "ratio": 0.16,
+          "vsMedian": 73,
+          "availability": 100,
+          "models": 259,
+          "url": "https://api.bjhuiqu.net"
+        },
+        {
+          "rank": 16,
           "name": "西瓜皮API",
           "host": "xiguapi.icu",
           "ratio": 0.42,
@@ -1237,27 +1227,17 @@
           "url": "https://xiguapi.icu"
         },
         {
-          "rank": 18,
-          "name": "Oreniva",
-          "host": "api.oreniva.com",
-          "ratio": 0.06,
-          "vsMedian": 90,
-          "availability": 100,
-          "models": 64,
-          "url": "https://api.oreniva.com"
-        },
-        {
-          "rank": 19,
+          "rank": 17,
           "name": "OpenLux",
           "host": "api.openlux.ai",
           "ratio": 0.3,
           "vsMedian": 50,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.openlux.ai"
         },
         {
-          "rank": 20,
+          "rank": 18,
           "name": "Xinyue AI｜把未来装进口袋",
           "host": "xinyue.mom",
           "ratio": 0.06,
@@ -1265,13 +1245,33 @@
           "availability": 100,
           "models": 303,
           "url": "https://xinyue.mom"
+        },
+        {
+          "rank": 19,
+          "name": "河图",
+          "host": "api.hetune.top",
+          "ratio": 0.09,
+          "vsMedian": 85,
+          "availability": 100,
+          "models": 208,
+          "url": "https://api.hetune.top"
+        },
+        {
+          "rank": 20,
+          "name": "NikoAPI",
+          "host": "nikoapi.xyz",
+          "ratio": 0.1,
+          "vsMedian": 83,
+          "availability": 100,
+          "models": 75,
+          "url": "https://nikoapi.xyz"
         }
       ]
     },
     {
       "family": "Kimi",
-      "sites": 2032,
-      "rankedSites": 1537,
+      "sites": 2040,
+      "rankedSites": 1544,
       "lowest": 0.05,
       "median": 0.6,
       "page": "https://openprice.club/relay/kimi",
@@ -1303,7 +1303,7 @@
           "ratio": 0.402,
           "vsMedian": 33,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://anyaigc.ai"
         },
         {
@@ -1313,7 +1313,7 @@
           "ratio": 0.07,
           "vsMedian": 88,
           "availability": 100,
-          "models": 394,
+          "models": 395,
           "url": "https://liangxinapi.top"
         },
         {
@@ -1323,31 +1323,21 @@
           "ratio": 0.05,
           "vsMedian": 92,
           "availability": 100,
-          "models": 196,
+          "models": 188,
           "url": "https://vulcanapi.com"
         },
         {
           "rank": 6,
-          "name": "西宫API",
-          "host": "xigong.cloud",
-          "ratio": 0.055,
-          "vsMedian": 91,
-          "availability": 100,
-          "models": 88,
-          "url": "https://xigong.cloud"
-        },
-        {
-          "rank": 7,
           "name": "88API",
           "host": "api.88api.shop",
           "ratio": 0.45,
           "vsMedian": 25,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.88api.shop"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "汪汪の中转站",
           "host": "api.hyhawang.com",
           "ratio": 0.1,
@@ -1357,14 +1347,24 @@
           "url": "https://api.hyhawang.com"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "深流 API",
           "host": "api.deepflowapi.com",
           "ratio": 0.51,
           "vsMedian": 15,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.deepflowapi.com"
+        },
+        {
+          "rank": 9,
+          "name": "4Z API",
+          "host": "4zapi.com",
+          "ratio": 0.36,
+          "vsMedian": 40,
+          "availability": 100,
+          "models": 277,
+          "url": "https://4zapi.com"
         },
         {
           "rank": 10,
@@ -1372,62 +1372,42 @@
           "host": "api-cn.aceai.space",
           "ratio": 0.085,
           "vsMedian": 86,
-          "availability": 99.9,
+          "availability": 100,
           "models": 96,
           "url": "https://api-cn.aceai.space"
         },
         {
           "rank": 11,
-          "name": "4Z API",
-          "host": "4zapi.com",
-          "ratio": 0.36,
-          "vsMedian": 40,
-          "availability": 100,
-          "models": 278,
-          "url": "https://4zapi.com"
-        },
-        {
-          "rank": 12,
           "name": "星盘",
           "host": "xingpan.site",
           "ratio": 0.12,
           "vsMedian": 80,
           "availability": 100,
-          "models": 221,
+          "models": 226,
           "url": "https://xingpan.site"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "NodAPI",
           "host": "nodapi.com",
           "ratio": 0.396,
           "vsMedian": 34,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://nodapi.com"
         },
         {
-          "rank": 14,
-          "name": "汇取云 API源头批发",
-          "host": "api.bjhuiqu.net",
-          "ratio": 0.16,
-          "vsMedian": 73,
-          "availability": 100,
-          "models": 259,
-          "url": "https://api.bjhuiqu.net"
-        },
-        {
-          "rank": 15,
+          "rank": 13,
           "name": "RelayBases",
           "host": "relaybases.com",
           "ratio": 0.1001,
           "vsMedian": 83,
           "availability": 100,
-          "models": 84,
+          "models": 83,
           "url": "https://relaybases.com"
         },
         {
-          "rank": 16,
+          "rank": 14,
           "name": "灵栈AI",
           "host": "lingzhan.top",
           "ratio": 0.06,
@@ -1437,7 +1417,17 @@
           "url": "https://lingzhan.top"
         },
         {
-          "rank": 17,
+          "rank": 15,
+          "name": "汇取云 API源头批发",
+          "host": "api.bjhuiqu.net",
+          "ratio": 0.16,
+          "vsMedian": 73,
+          "availability": 100,
+          "models": 259,
+          "url": "https://api.bjhuiqu.net"
+        },
+        {
+          "rank": 16,
           "name": "西瓜皮API",
           "host": "xiguapi.icu",
           "ratio": 0.42,
@@ -1447,27 +1437,17 @@
           "url": "https://xiguapi.icu"
         },
         {
-          "rank": 18,
-          "name": "Oreniva",
-          "host": "api.oreniva.com",
-          "ratio": 0.06,
-          "vsMedian": 90,
-          "availability": 100,
-          "models": 64,
-          "url": "https://api.oreniva.com"
-        },
-        {
-          "rank": 19,
+          "rank": 17,
           "name": "OpenLux",
           "host": "api.openlux.ai",
           "ratio": 0.3,
           "vsMedian": 50,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.openlux.ai"
         },
         {
-          "rank": 20,
+          "rank": 18,
           "name": "Xinyue AI｜把未来装进口袋",
           "host": "xinyue.mom",
           "ratio": 0.06,
@@ -1475,15 +1455,35 @@
           "availability": 100,
           "models": 303,
           "url": "https://xinyue.mom"
+        },
+        {
+          "rank": 19,
+          "name": "河图",
+          "host": "api.hetune.top",
+          "ratio": 0.09,
+          "vsMedian": 85,
+          "availability": 100,
+          "models": 208,
+          "url": "https://api.hetune.top"
+        },
+        {
+          "rank": 20,
+          "name": "NikoAPI",
+          "host": "nikoapi.xyz",
+          "ratio": 0.1,
+          "vsMedian": 83,
+          "availability": 100,
+          "models": 75,
+          "url": "https://nikoapi.xyz"
         }
       ]
     },
     {
       "family": "Qwen",
-      "sites": 1457,
-      "rankedSites": 1097,
+      "sites": 1465,
+      "rankedSites": 1108,
       "lowest": 0.05,
-      "median": 0.72,
+      "median": 0.7,
       "page": "https://openprice.club/relay/qwen",
       "top": [
         {
@@ -1491,7 +1491,7 @@
           "name": "克劳德饭店",
           "host": "vm2.pro",
           "ratio": 0.18,
-          "vsMedian": 75,
+          "vsMedian": 74,
           "availability": 100,
           "models": 589,
           "url": "https://vm2.pro"
@@ -1511,9 +1511,9 @@
           "name": "AnyAIGC",
           "host": "anyaigc.ai",
           "ratio": 0.402,
-          "vsMedian": 44,
+          "vsMedian": 43,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://anyaigc.ai"
         },
         {
@@ -1523,7 +1523,7 @@
           "ratio": 0.07,
           "vsMedian": 90,
           "availability": 100,
-          "models": 394,
+          "models": 395,
           "url": "https://liangxinapi.top"
         },
         {
@@ -1533,31 +1533,21 @@
           "ratio": 0.05,
           "vsMedian": 93,
           "availability": 100,
-          "models": 196,
+          "models": 188,
           "url": "https://vulcanapi.com"
         },
         {
           "rank": 6,
-          "name": "西宫API",
-          "host": "xigong.cloud",
-          "ratio": 0.055,
-          "vsMedian": 92,
-          "availability": 100,
-          "models": 88,
-          "url": "https://xigong.cloud"
-        },
-        {
-          "rank": 7,
           "name": "88API",
           "host": "api.88api.shop",
           "ratio": 0.45,
-          "vsMedian": 38,
+          "vsMedian": 36,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.88api.shop"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "汪汪の中转站",
           "host": "api.hyhawang.com",
           "ratio": 0.1,
@@ -1567,14 +1557,24 @@
           "url": "https://api.hyhawang.com"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "深流 API",
           "host": "api.deepflowapi.com",
           "ratio": 0.51,
-          "vsMedian": 29,
+          "vsMedian": 27,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.deepflowapi.com"
+        },
+        {
+          "rank": 9,
+          "name": "4Z API",
+          "host": "4zapi.com",
+          "ratio": 0.36,
+          "vsMedian": 49,
+          "availability": 100,
+          "models": 277,
+          "url": "https://4zapi.com"
         },
         {
           "rank": 10,
@@ -1582,109 +1582,109 @@
           "host": "api-cn.aceai.space",
           "ratio": 0.085,
           "vsMedian": 88,
-          "availability": 99.9,
+          "availability": 100,
           "models": 96,
           "url": "https://api-cn.aceai.space"
         },
         {
           "rank": 11,
-          "name": "4Z API",
-          "host": "4zapi.com",
-          "ratio": 0.36,
-          "vsMedian": 50,
-          "availability": 100,
-          "models": 278,
-          "url": "https://4zapi.com"
-        },
-        {
-          "rank": 12,
           "name": "星盘",
           "host": "xingpan.site",
           "ratio": 0.12,
           "vsMedian": 83,
           "availability": 100,
-          "models": 221,
+          "models": 226,
           "url": "https://xingpan.site"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "NodAPI",
           "host": "nodapi.com",
           "ratio": 0.396,
-          "vsMedian": 45,
+          "vsMedian": 43,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://nodapi.com"
         },
         {
-          "rank": 14,
-          "name": "汇取云 API源头批发",
-          "host": "api.bjhuiqu.net",
-          "ratio": 0.16,
-          "vsMedian": 78,
-          "availability": 100,
-          "models": 259,
-          "url": "https://api.bjhuiqu.net"
-        },
-        {
-          "rank": 15,
+          "rank": 13,
           "name": "RelayBases",
           "host": "relaybases.com",
           "ratio": 0.1001,
           "vsMedian": 86,
           "availability": 100,
-          "models": 84,
+          "models": 83,
           "url": "https://relaybases.com"
         },
         {
-          "rank": 16,
+          "rank": 14,
           "name": "灵栈AI",
           "host": "lingzhan.top",
           "ratio": 0.06,
-          "vsMedian": 92,
+          "vsMedian": 91,
           "availability": 100,
           "models": 55,
           "url": "https://lingzhan.top"
         },
         {
-          "rank": 17,
+          "rank": 15,
+          "name": "汇取云 API源头批发",
+          "host": "api.bjhuiqu.net",
+          "ratio": 0.16,
+          "vsMedian": 77,
+          "availability": 100,
+          "models": 259,
+          "url": "https://api.bjhuiqu.net"
+        },
+        {
+          "rank": 16,
           "name": "西瓜皮API",
           "host": "xiguapi.icu",
           "ratio": 0.42,
-          "vsMedian": 42,
+          "vsMedian": 40,
           "availability": 100,
           "models": 278,
           "url": "https://xiguapi.icu"
         },
         {
-          "rank": 18,
-          "name": "Oreniva",
-          "host": "api.oreniva.com",
-          "ratio": 0.05,
-          "vsMedian": 93,
-          "availability": 100,
-          "models": 64,
-          "url": "https://api.oreniva.com"
-        },
-        {
-          "rank": 19,
+          "rank": 17,
           "name": "OpenLux",
           "host": "api.openlux.ai",
           "ratio": 0.3,
-          "vsMedian": 58,
+          "vsMedian": 57,
           "availability": 100,
-          "models": 278,
+          "models": 277,
           "url": "https://api.openlux.ai"
         },
         {
-          "rank": 20,
+          "rank": 18,
+          "name": "河图",
+          "host": "api.hetune.top",
+          "ratio": 0.09,
+          "vsMedian": 87,
+          "availability": 100,
+          "models": 208,
+          "url": "https://api.hetune.top"
+        },
+        {
+          "rank": 19,
           "name": "NikoAPI",
           "host": "nikoapi.xyz",
           "ratio": 0.1,
           "vsMedian": 86,
           "availability": 100,
-          "models": 77,
+          "models": 75,
           "url": "https://nikoapi.xyz"
+        },
+        {
+          "rank": 20,
+          "name": "xtoken",
+          "host": "xtoken.xin",
+          "ratio": 0.345,
+          "vsMedian": 51,
+          "availability": 100,
+          "models": 278,
+          "url": "https://xtoken.xin"
         }
       ]
     }
@@ -1696,11 +1696,11 @@
       "unit": "人民币 / 百万词元",
       "model": "Opus 5.6",
       "modelId": "claude-opus-5-6",
-      "sites": 1205,
+      "sites": 1227,
       "official": {
-        "input": 26.743,
-        "output": 133.714,
-        "cacheRead": 1.337
+        "input": 26.729,
+        "output": 133.644,
+        "cacheRead": 1.336
       },
       "lowest": {
         "input": 0.876,
@@ -1753,16 +1753,6 @@
         },
         {
           "rank": 5,
-          "name": "创界 API",
-          "host": "makerend.com",
-          "input": 0.882,
-          "output": 4.412,
-          "cacheRead": 0.044,
-          "availability": 100,
-          "url": "https://makerend.com"
-        },
-        {
-          "rank": 6,
           "name": "星途API",
           "host": "xingtuapi.cn",
           "input": 0.882,
@@ -1772,7 +1762,7 @@
           "url": "https://xingtuapi.cn"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "酷爱API",
           "host": "api.kuai.host",
           "input": 0.882,
@@ -1782,7 +1772,7 @@
           "url": "https://api.kuai.host"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "词元 API",
           "host": "ciyuan.today",
           "input": 0.882,
@@ -1790,6 +1780,16 @@
           "cacheRead": 0.044,
           "availability": 100,
           "url": "https://ciyuan.today"
+        },
+        {
+          "rank": 8,
+          "name": "创界 API",
+          "host": "makerend.com",
+          "input": 0.882,
+          "output": 4.412,
+          "cacheRead": 0.044,
+          "availability": 90,
+          "url": "https://makerend.com"
         },
         {
           "rank": 9,
@@ -1818,11 +1818,21 @@
           "input": 0.9,
           "output": 4.5,
           "cacheRead": 0.045,
-          "availability": 99.7,
+          "availability": 99.9,
           "url": "https://ai.zhihengxiangyu.com"
         },
         {
           "rank": 12,
+          "name": "次元 API",
+          "host": "cyapi.pro",
+          "input": 0.918,
+          "output": 4.588,
+          "cacheRead": 0.046,
+          "availability": 100,
+          "url": "https://cyapi.pro"
+        },
+        {
+          "rank": 13,
           "name": "AI Models",
           "host": "sucloud.vip",
           "input": 0.918,
@@ -1832,7 +1842,7 @@
           "url": "https://sucloud.vip"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "范尼 API",
           "host": "funnyskill.com",
           "input": 0.918,
@@ -1842,7 +1852,7 @@
           "url": "https://funnyskill.com"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "TK API",
           "host": "ai.tkapi.site",
           "input": 0.92,
@@ -1852,7 +1862,7 @@
           "url": "https://ai.tkapi.site"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Anyapi.vip",
           "host": "anyapi.uk",
           "input": 0.932,
@@ -1862,7 +1872,7 @@
           "url": "https://anyapi.uk"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "NodAPI",
           "host": "nodapi.com",
           "input": 0.932,
@@ -1872,17 +1882,17 @@
           "url": "https://nodapi.com"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "ZhiPool 智池",
           "host": "zhipool.top",
           "input": 0.95,
           "output": 4.747,
           "cacheRead": 0.048,
-          "availability": 97,
+          "availability": 98.6,
           "url": "https://zhipool.top"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "空寂AI",
           "host": "direct.kongji.org",
           "input": 0.96,
@@ -1892,7 +1902,7 @@
           "url": "https://direct.kongji.org"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "TokenShop",
           "host": "2api.store",
           "input": 0.96,
@@ -1900,16 +1910,6 @@
           "cacheRead": 0.048,
           "availability": 100,
           "url": "https://2api.store"
-        },
-        {
-          "rank": 20,
-          "name": "TierFare",
-          "host": "tierfare.com",
-          "input": 0.962,
-          "output": 4.808,
-          "cacheRead": 0.048,
-          "availability": 100,
-          "url": "https://tierfare.com"
         }
       ]
     },
@@ -1919,11 +1919,11 @@
       "unit": "人民币 / 百万词元",
       "model": "GPT-6.2 Sol",
       "modelId": "gpt-6.2-sol",
-      "sites": 2024,
+      "sites": 2041,
       "official": {
-        "input": 13.371,
-        "output": 66.857,
-        "cacheRead": 0.669
+        "input": 13.364,
+        "output": 66.822,
+        "cacheRead": 0.668
       },
       "lowest": {
         "input": 0.2,
@@ -1941,7 +1941,7 @@
           "input": 0.2,
           "output": 0.2,
           "cacheRead": null,
-          "availability": 99.6,
+          "availability": 99.8,
           "url": "https://www.modelgateway.co"
         },
         {
@@ -1956,16 +1956,6 @@
         },
         {
           "rank": 3,
-          "name": "飞速API",
-          "host": "flyapi.pro",
-          "input": 0.2,
-          "output": 0.75,
-          "cacheRead": 0.01,
-          "availability": 100,
-          "url": "https://flyapi.pro"
-        },
-        {
-          "rank": 4,
           "name": "Pixel API",
           "host": "api.ai-pixel.online",
           "input": 0.2,
@@ -1973,6 +1963,16 @@
           "cacheRead": 0.01,
           "availability": 100,
           "url": "https://api.ai-pixel.online"
+        },
+        {
+          "rank": 4,
+          "name": "飞速API",
+          "host": "flyapi.pro",
+          "input": 0.2,
+          "output": 0.75,
+          "cacheRead": 0.01,
+          "availability": 90,
+          "url": "https://flyapi.pro"
         },
         {
           "rank": 5,
@@ -2036,16 +2036,6 @@
         },
         {
           "rank": 11,
-          "name": "apikl.ai",
-          "host": "api.apikl.ai",
-          "input": 0.2,
-          "output": 1,
-          "cacheRead": 0.01,
-          "availability": 100,
-          "url": "https://api.apikl.ai"
-        },
-        {
-          "rank": 12,
           "name": "AutoRouter",
           "host": "autorouter.io",
           "input": 0.2,
@@ -2055,7 +2045,7 @@
           "url": "https://autorouter.io"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "AxoAI",
           "host": "axoai.cc",
           "input": 0.2,
@@ -2065,7 +2055,7 @@
           "url": "https://axoai.cc"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "CDN-AI",
           "host": "reg.cdnai.org",
           "input": 0.2,
@@ -2075,7 +2065,7 @@
           "url": "https://reg.cdnai.org"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "cheng",
           "host": "api.cheng.pink",
           "input": 0.2,
@@ -2085,7 +2075,7 @@
           "url": "https://api.cheng.pink"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "CVAPI",
           "host": "cvapi.vip",
           "input": 0.2,
@@ -2095,7 +2085,7 @@
           "url": "https://cvapi.vip"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "deepkey.top",
           "host": "deepkey.top",
           "input": 0.2,
@@ -2105,7 +2095,7 @@
           "url": "https://deepkey.top"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Desuwa小站",
           "host": "aiapi.satoharakumi.com",
           "input": 0.2,
@@ -2113,6 +2103,16 @@
           "cacheRead": 0.25,
           "availability": 100,
           "url": "https://aiapi.satoharakumi.com"
+        },
+        {
+          "rank": 18,
+          "name": "DogAPI",
+          "host": "dogapi.cc",
+          "input": 0.2,
+          "output": 1,
+          "cacheRead": 0.01,
+          "availability": 100,
+          "url": "https://dogapi.cc"
         },
         {
           "rank": 19,
@@ -3109,47 +3109,93 @@
       },
       {
         "day": "2026-12-29",
-        "onlineSites": 4439,
+        "onlineSites": 4461,
         "families": {
           "Claude": {
-            "sites": 2888,
+            "sites": 2909,
             "lowest": 0.1,
             "median": 0.73
           },
           "DeepSeek": {
-            "sites": 2601,
+            "sites": 2605,
             "lowest": 0.05,
             "median": 0.5
           },
           "Gemini": {
-            "sites": 2440,
+            "sites": 2450,
             "lowest": 0.1,
             "median": 0.8
           },
           "GLM": {
-            "sites": 2162,
+            "sites": 2160,
             "lowest": 0.05,
             "median": 0.6
           },
           "GPT": {
-            "sites": 3201,
+            "sites": 3218,
             "lowest": 0.1,
             "median": 0.3
           },
           "Grok": {
-            "sites": 1896,
+            "sites": 1901,
             "lowest": 0.1,
             "median": 0.3
           },
           "Kimi": {
-            "sites": 2031,
+            "sites": 2035,
             "lowest": 0.05,
             "median": 0.6
           },
           "Qwen": {
-            "sites": 1456,
+            "sites": 1466,
             "lowest": 0.05,
-            "median": 0.72
+            "median": 0.7
+          }
+        }
+      },
+      {
+        "day": "2026-12-30",
+        "onlineSites": 4480,
+        "families": {
+          "Claude": {
+            "sites": 2922,
+            "lowest": 0.1,
+            "median": 0.73
+          },
+          "DeepSeek": {
+            "sites": 2597,
+            "lowest": 0.05,
+            "median": 0.5
+          },
+          "Gemini": {
+            "sites": 2448,
+            "lowest": 0.1,
+            "median": 0.8
+          },
+          "GLM": {
+            "sites": 2161,
+            "lowest": 0.05,
+            "median": 0.6
+          },
+          "GPT": {
+            "sites": 3235,
+            "lowest": 0.1,
+            "median": 0.3
+          },
+          "Grok": {
+            "sites": 1903,
+            "lowest": 0.1,
+            "median": 0.3
+          },
+          "Kimi": {
+            "sites": 2039,
+            "lowest": 0.05,
+            "median": 0.6
+          },
+          "Qwen": {
+            "sites": 1464,
+            "lowest": 0.05,
+            "median": 0.7
           }
         }
       }
@@ -3417,7 +3463,11 @@
       },
       {
         "day": "2026-12-29",
-        "count": 3
+        "count": 32
+      },
+      {
+        "day": "2026-12-30",
+        "count": 24
       }
     ]
   }

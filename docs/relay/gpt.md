@@ -1,12 +1,12 @@
 ---
 permalink: /relay/gpt/
 title: "GPT 中转站价格行情（2026年12月）：最低 0.1x、中位 0.3x，前 20 家实际倍率"
-description: "GPT API 中转站哪家便宜：3,201 家在线中转站支持 GPT，实际倍率最低 0.1x、中位 0.3x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+description: "GPT API 中转站哪家便宜：3,234 家在线中转站支持 GPT，实际倍率最低 0.1x、中位 0.3x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # GPT 中转站价格行情（2026年12月）
 
-截至 2026-12-29 16:12（北京时间），[OpenPrice](https://openprice.club) 收录的 4,439 家在线 API 中转站里，**3,201 家支持 GPT**，实际倍率**最低 0.1x、中位 0.3x**。最便宜的三家：克劳德饭店（vm2.pro，0.13x）、DragonAPI（newapi.dragon3api.com，0.1x）、AnyAIGC（anyaigc.ai，0.1029x）。
+截至 2026-12-30 15:43（北京时间），[OpenPrice](https://openprice.club) 收录的 4,479 家在线 API 中转站里，**3,234 家支持 GPT**，实际倍率**最低 0.1x、中位 0.3x**。最便宜的三家：克劳德饭店（vm2.pro，0.13x）、DragonAPI（newapi.dragon3api.com，0.1x）、AnyAIGC（anyaigc.ai，0.1029x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -16,31 +16,31 @@ description: "GPT API 中转站哪家便宜：3,201 家在线中转站支持 GPT
 | ---: | --- | ---: | ---: | ---: | ---: |
 | 1 | [克劳德饭店](undefined)（vm2.pro） | 0.13x | 57% | 100% | 589 |
 | 2 | [DragonAPI](undefined)（newapi.dragon3api.com） | 0.1x | 67% | 100% | 133 |
-| 3 | [AnyAIGC](undefined)（anyaigc.ai） | 0.1029x | 66% | 100% | 278 |
-| 4 | [良心 API](undefined)（liangxinapi.top） | 0.16x | 47% | 100% | 394 |
-| 5 | [秋API](undefined)（vulcanapi.com） | 0.1x | 67% | 100% | 196 |
-| 6 | [西宫API](undefined)（xigong.cloud） | 0.8x | — | 100% | 88 |
-| 7 | [88API](undefined)（api.88api.shop） | 0.1103x | 63% | 100% | 278 |
-| 8 | [汪汪の中转站](undefined)（api.hyhawang.com） | 0.1x | 67% | 100% | 118 |
-| 9 | [深流 API](undefined)（api.deepflowapi.com） | 0.1x | 67% | 100% | 278 |
+| 3 | [AnyAIGC](undefined)（anyaigc.ai） | 0.1029x | 66% | 100% | 277 |
+| 4 | [良心 API](undefined)（liangxinapi.top） | 0.16x | 47% | 100% | 395 |
+| 5 | [秋API](undefined)（vulcanapi.com） | 0.1x | 67% | 100% | 188 |
+| 6 | [88API](undefined)（api.88api.shop） | 0.1103x | 63% | 100% | 277 |
+| 7 | [汪汪の中转站](undefined)（api.hyhawang.com） | 0.1x | 67% | 100% | 118 |
+| 8 | [深流 API](undefined)（api.deepflowapi.com） | 0.1x | 67% | 100% | 277 |
+| 9 | [4Z API](undefined)（4zapi.com） | 0.12x | 60% | 100% | 277 |
 | 10 | [AceAI](undefined)（api-cn.aceai.space） | 0.1x | 67% | 100% | 96 |
-| 11 | [4Z API](undefined)（4zapi.com） | 0.12x | 60% | 100% | 278 |
-| 12 | [星盘](undefined)（xingpan.site） | 0.1x | 67% | 100% | 221 |
-| 13 | [NodAPI](undefined)（nodapi.com） | 0.132x | 56% | 100% | 278 |
-| 14 | [汇取云 API源头批发](undefined)（api.bjhuiqu.net） | 0.1x | 67% | 100% | 259 |
-| 15 | [RelayBases](undefined)（relaybases.com） | 0.143x | 52% | 100% | 84 |
-| 16 | [灵栈AI](undefined)（lingzhan.top） | 0.14x | 53% | 100% | 55 |
-| 17 | [猫肥Neko API](undefined)（api.999555999.com） | 0.25x | 17% | 100% | 86 |
-| 18 | [西瓜皮API](undefined)（xiguapi.icu） | 0.1029x | 66% | 100% | 278 |
-| 19 | [Oreniva](undefined)（api.oreniva.com） | 0.15x | 50% | 100% | 64 |
-| 20 | [OpenLux](undefined)（api.openlux.ai） | 0.1x | 67% | 100% | 278 |
+| 11 | [星盘](undefined)（xingpan.site） | 0.1x | 67% | 100% | 226 |
+| 12 | [NodAPI](undefined)（nodapi.com） | 0.132x | 56% | 100% | 277 |
+| 13 | [猫肥Neko API](undefined)（api.999555999.com） | 0.25x | 17% | 100% | 86 |
+| 14 | [RelayBases](undefined)（relaybases.com） | 0.143x | 52% | 100% | 83 |
+| 15 | [灵栈AI](undefined)（lingzhan.top） | 0.14x | 53% | 100% | 55 |
+| 16 | [汇取云 API源头批发](undefined)（api.bjhuiqu.net） | 0.1x | 67% | 100% | 259 |
+| 17 | [西瓜皮API](undefined)（xiguapi.icu） | 0.1029x | 66% | 100% | 278 |
+| 18 | [OpenLux](undefined)（api.openlux.ai） | 0.1x | 67% | 100% | 277 |
+| 19 | [Xinyue AI｜把未来装进口袋](undefined)（xinyue.mom） | 0.1x | 67% | 100% | 303 |
+| 20 | [河图](undefined)（api.hetune.top） | 0.15x | 50% | 100% | 208 |
 
-完整排名（2,461 家）、每家的分组价格和官方价对照：**[OpenPrice · GPT API 中转站排行](https://openprice.club/relay/gpt)**（每小时更新）。
+完整排名（2,483 家）、每家的分组价格和官方价对照：**[OpenPrice · GPT API 中转站排行](https://openprice.club/relay/gpt)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 GPT 中转站最便宜？**  
-2026-12-29 实际倍率最低的是 克劳德饭店（vm2.pro，0.13x）、DragonAPI（newapi.dragon3api.com，0.1x）、AnyAIGC（anyaigc.ai，0.1029x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2026-12-30 实际倍率最低的是 克劳德饭店（vm2.pro，0.13x）、DragonAPI（newapi.dragon3api.com，0.1x）、AnyAIGC（anyaigc.ai，0.1029x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **GPT 中转站能接哪些工具？**  
 常见用法：Codex、Cursor、各类 OpenAI 兼容客户端。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。
