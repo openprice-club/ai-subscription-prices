@@ -1,37 +1,37 @@
 ---
 permalink: /gemini-plus/
-title: "Gemini Plus 多少钱？卡网最低 ¥15.4，代充 / 成品号 / 卡密价格对比（2026-12-30）"
-description: "Gemini Plus 在 168 家卡网有货，最低 ¥15.4。代充最低 ¥34.24，成品号最低 ¥46.2，卡密最低 ¥15.4，长质保最低 ¥35。每日同步自 OpenPrice（openprice.club）。"
+title: "Gemini Plus 多少钱？卡网最低 ¥15.4，代充 / 成品号 / 卡密价格对比（2026-12-31）"
+description: "Gemini Plus 在 185 家卡网有货，最低 ¥15.4。代充最低 ¥33.99，成品号最低 ¥44.9，卡密最低 ¥15.4，长质保最低 ¥35。每日同步自 OpenPrice（openprice.club）。"
 ---
 
 # Gemini Plus 卡网价格（每日更新）
 
-截至 2026-12-30 15:43（北京时间），[OpenPrice](https://openprice.club) 统计到 **168 家卡网店铺有 Gemini Plus 现货**（388 条有货报价），有货最低 **¥15.4**（卡密）。
+截至 2026-12-31 15:45（北京时间），[OpenPrice](https://openprice.club) 统计到 **185 家卡网店铺有 Gemini Plus 现货**（444 条有货报价），有货最低 **¥15.4**（卡密）。
 
 | 买法 | 是什么 | 有货最低价 | 有货店铺 | 逐家比价 |
 | --- | --- | ---: | ---: | --- |
-| 代充 | 用你自己的账号开通或续费 | ¥34.24 | 103 | [Gemini Plus 代充比价](https://openprice.club/subscriptions/gemini-plus/topup) |
-| 成品号 | 店家给一个已开通的账号 | ¥46.2 | 10 | [Gemini Plus 成品号比价](https://openprice.club/subscriptions/gemini-plus/account) |
-| 卡密 | 兑换码，自己去官网兑换 | ¥15.4 | 83 | [Gemini Plus 卡密比价](https://openprice.club/subscriptions/gemini-plus/cdk) |
-| 长质保 | 商品写明质保 28 天以上 | ¥35 | 61 | [Gemini Plus 长质保比价](https://openprice.club/subscriptions/gemini-plus/warranty) |
+| 代充 | 用你自己的账号开通或续费 | ¥33.99 | 106 | [Gemini Plus 代充比价](https://openprice.club/subscriptions/gemini-plus/topup) |
+| 成品号 | 店家给一个已开通的账号 | ¥44.9 | 13 | [Gemini Plus 成品号比价](https://openprice.club/subscriptions/gemini-plus/account) |
+| 卡密 | 兑换码，自己去官网兑换 | ¥15.4 | 86 | [Gemini Plus 卡密比价](https://openprice.club/subscriptions/gemini-plus/cdk) |
+| 长质保 | 商品写明质保 28 天以上 | ¥35 | 65 | [Gemini Plus 长质保比价](https://openprice.club/subscriptions/gemini-plus/warranty) |
 
 每家店的价格、库存、核对时间和购买链接：**[OpenPrice · Gemini Plus 价格对比](https://openprice.club/subscriptions/gemini-plus)**（每小时更新）。
 
 ## 常见问题
 
 **Gemini Plus 在卡网最便宜多少钱？**  
-2026-12-30 有货最低 ¥15.4，是卡密。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
+2026-12-31 有货最低 ¥15.4，是卡密。最低价常常来自库存很少或条件特殊的商品，下单前看清商品说明和质保，最好先小额试。
 
 **代充、成品号、卡密有什么区别？**  
 代充是给你自己的账号开通，账号和记录都是你的；成品号是店家给的现成账号，便宜但账号不归你；卡密是兑换码。详细对比见 [代充、成品号、卡密、车位有什么区别](https://openprice.club/guide/delivery-types)。
 
 **这些价格从哪来？**  
-来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1855 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
+来自 [OpenPrice（openprice.club）](https://openprice.club) 每小时采集的 1873 家卡网公开报价，只算有货的标准商品，规则见 [数据说明](https://openprice.club/methodology)。本页每天同步一次，以 OpenPrice 网页上的实时数据为准。
 
 ## 同系列
 
-- [Gemini Pro 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-pro/)：有货最低 ¥29，603 家有货
-- [Gemini Ultra 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-ultra-5x/)：有货最低 ¥220，487 家有货
-- [Gemini Ultra 20x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-ultra-20x/)：有货最低 ¥338，415 家有货
+- [Gemini Pro 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-pro/)：有货最低 ¥28.16，628 家有货
+- [Gemini Ultra 5x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-ultra-5x/)：有货最低 ¥220，493 家有货
+- [Gemini Ultra 20x 多少钱](https://openprice-club.github.io/ai-subscription-prices/gemini-ultra-20x/)：有货最低 ¥338，424 家有货
 
 [← 全部 AI 订阅卡网最低价](https://openprice-club.github.io/ai-subscription-prices/) · [OpenPrice 首页](https://openprice.club/) · [购买指南](https://openprice.club/guide)
