@@ -1,12 +1,12 @@
 ---
 permalink: /relay/deepseek/
-title: "DeepSeek 中转站价格行情（2026年12月）：最低 0.05x、中位 0.5x，前 20 家实际倍率"
-description: "DeepSeek API 中转站哪家便宜：2,610 家在线中转站支持 DeepSeek，实际倍率最低 0.05x、中位 0.5x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
+title: "DeepSeek 中转站价格行情（2027年1月）：最低 0.05x、中位 0.5x，前 20 家实际倍率"
+description: "DeepSeek API 中转站哪家便宜：2,622 家在线中转站支持 DeepSeek，实际倍率最低 0.05x、中位 0.5x。前 20 家的倍率、可用性和模型数，每日同步自 OpenPrice（openprice.club）。"
 ---
 
-# DeepSeek 中转站价格行情（2026年12月）
+# DeepSeek 中转站价格行情（2027年1月）
 
-截至 2026-12-31 15:45（北京时间），[OpenPrice](https://openprice.club) 收录的 4,493 家在线 API 中转站里，**2,610 家支持 DeepSeek**，实际倍率**最低 0.05x、中位 0.5x**。最便宜的三家：克劳德饭店（vm2.pro，0.08x）、DragonAPI（newapi.dragon3api.com，0.15x）、良心 API（liangxinapi.top，0.07x）。
+截至 2027-01-01 16:16（北京时间），[OpenPrice](https://openprice.club) 收录的 4,526 家在线 API 中转站里，**2,622 家支持 DeepSeek**，实际倍率**最低 0.05x、中位 0.5x**。最便宜的三家：克劳德饭店（vm2.pro，0.08x）、良心 API（liangxinapi.top，0.07x）、AnyAIGC（anyaigc.ai，0.402x）。
 
 > 实际倍率 = 充值比例 × 分组倍率，即按官方价消耗 1 美元的用量要付多少人民币。0.1x 就是付 0.1 元。免费、体验、按次普号分组不计入。
 
@@ -15,32 +15,32 @@ description: "DeepSeek API 中转站哪家便宜：2,610 家在线中转站支�
 | 排名 | 中转站 | 实际倍率 | 比中位便宜 | 可用性 | 模型数 |
 | ---: | --- | ---: | ---: | ---: | ---: |
 | 1 | [克劳德饭店](undefined)（vm2.pro） | 0.08x | 84% | 100% | 589 |
-| 2 | [DragonAPI](undefined)（newapi.dragon3api.com） | 0.15x | 70% | 100% | 133 |
-| 3 | [良心 API](undefined)（liangxinapi.top） | 0.07x | 86% | 100% | 394 |
-| 4 | [AnyAIGC](undefined)（anyaigc.ai） | 0.402x | 20% | 100% | 280 |
-| 5 | [秋API](undefined)（vulcanapi.com） | 0.05x | 90% | 100% | 188 |
-| 6 | [汪汪の中转站](undefined)（api.hyhawang.com） | 0.1x | 80% | 100% | 121 |
+| 2 | [良心 API](undefined)（liangxinapi.top） | 0.07x | 86% | 100% | 401 |
+| 3 | [AnyAIGC](undefined)（anyaigc.ai） | 0.402x | 20% | 100% | 280 |
+| 4 | [秋API](undefined)（vulcanapi.com） | 0.05x | 90% | 100% | 189 |
+| 5 | [汪汪の中转站](undefined)（api.hyhawang.com） | 0.1x | 80% | 100% | 122 |
+| 6 | [星盘](undefined)（xingpan.site） | 0.12x | 76% | 100% | 244 |
 | 7 | [88API](undefined)（api.88api.shop） | 0.45x | 10% | 100% | 280 |
-| 8 | [星盘](undefined)（xingpan.site） | 0.12x | 76% | 100% | 226 |
-| 9 | [深流 API](undefined)（api.deepflowapi.com） | 0.51x | — | 100% | 280 |
-| 10 | [4Z API](undefined)（4zapi.com） | 0.36x | 28% | 100% | 280 |
-| 11 | [猫肥Neko API](undefined)（api.999555999.com） | 0.055x | 89% | 100% | 86 |
-| 12 | [NodAPI](undefined)（nodapi.com） | 0.396x | 21% | 100% | 280 |
-| 13 | [RelayBases](undefined)（relaybases.com） | 0.1001x | 80% | 100% | 83 |
-| 14 | [汇取云 API源头批发](undefined)（api.bjhuiqu.net） | 0.16x | 68% | 100% | 259 |
+| 8 | [深流 API](undefined)（api.deepflowapi.com） | 0.51x | — | 100% | 280 |
+| 9 | [NodAPI](undefined)（nodapi.com） | 0.396x | 21% | 100% | 280 |
+| 10 | [猫肥Neko API](undefined)（api.999555999.com） | 0.055x | 89% | 100% | 86 |
+| 11 | [RelayBases](undefined)（relaybases.com） | 0.1001x | 80% | 100% | 83 |
+| 12 | [4Z API](undefined)（4zapi.com） | 0.36x | 28% | 100% | 280 |
+| 13 | [河图](undefined)（api.hetune.top） | 0.09x | 82% | 100% | 216 |
+| 14 | [汇取云 API源头批发](undefined)（api.bjhuiqu.net） | 0.16x | 68% | 100% | 261 |
 | 15 | [西瓜皮API](undefined)（xiguapi.icu） | 0.42x | 16% | 100% | 280 |
 | 16 | [NikoAPI](undefined)（nikoapi.xyz） | 0.1x | 80% | 100% | 74 |
-| 17 | [河图](undefined)（api.hetune.top） | 0.09x | 82% | 100% | 214 |
+| 17 | [xtoken](undefined)（xtoken.xin） | 0.345x | 31% | 100% | 280 |
 | 18 | [OpenLux](undefined)（api.openlux.ai） | 0.3x | 40% | 100% | 280 |
-| 19 | [xtoken](undefined)（xtoken.xin） | 0.345x | 31% | 100% | 278 |
-| 20 | [Ccode API](undefined)（api.ccode.vip） | 0.05x | 90% | 100% | 197 |
+| 19 | [AI Models](undefined)（sucloud.vip） | 0.39x | 22% | 100% | 280 |
+| 20 | [哈吉米 API](undefined)（hajimi.men） | 0.16x | 68% | 100% | 111 |
 
-完整排名（2,009 家）、每家的分组价格和官方价对照：**[OpenPrice · DeepSeek API 中转站排行](https://openprice.club/relay/deepseek)**（每小时更新）。
+完整排名（2,021 家）、每家的分组价格和官方价对照：**[OpenPrice · DeepSeek API 中转站排行](https://openprice.club/relay/deepseek)**（每小时更新）。
 
 ## 常见问题
 
 **哪家 DeepSeek 中转站最便宜？**  
-2026-12-31 实际倍率最低的是 克劳德饭店（vm2.pro，0.08x）、DragonAPI（newapi.dragon3api.com，0.15x）、良心 API（liangxinapi.top，0.07x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
+2027-01-01 实际倍率最低的是 克劳德饭店（vm2.pro，0.08x）、良心 API（liangxinapi.top，0.07x）、AnyAIGC（anyaigc.ai，0.402x）。最低价常常只对某个分组有效，挑站时同时看可用性和你要用的具体模型。
 
 **DeepSeek 中转站能接哪些工具？**  
 常见用法：Claude Code（Anthropic 兼容接口）、Cline。接 Claude Code 见 [Claude Code 怎么接中转站](https://openprice.club/guide/claude-code-relay)，接 Codex 见 [Codex 怎么接中转站](https://openprice.club/guide/codex-relay)。
