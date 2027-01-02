@@ -6,7 +6,7 @@ description: "Codex 用哪家中转站便宜：2,051 家中转站有 GPT-6.2 Sol
 
 # Codex 中转站价格行情（2027年1月）
 
-截至 2027-01-01 16:16（北京时间），**2,051 家中转站有 GPT-6.2 Sol 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥13.4、输出 ¥66.8；中转**最低输入 ¥0.2**、中位 ¥0.5。最便宜的三家：ModelGateway（www.modelgateway.co，输入 ¥0.2）、PearAPI（api.pearapi.ai，输入 ¥0.2）、果菜园子中转（www.guocaiyuanzi.com，输入 ¥0.2）。
+截至 2027-01-02 15:26（北京时间），**2,051 家中转站有 GPT-6.2 Sol 的有效报价**。按每百万词元（token）人民币价格：官方输入 ¥13.4、输出 ¥66.8；中转**最低输入 ¥0.2**、中位 ¥0.5。最便宜的三家：ModelGateway（www.modelgateway.co，输入 ¥0.2）、PearAPI（api.pearapi.ai，输入 ¥0.2）、果菜园子中转（www.guocaiyuanzi.com，输入 ¥0.2）。
 
 ## Codex 中转站前 20 名（GPT-6.2 Sol，元 / 百万词元）
 
@@ -16,7 +16,7 @@ description: "Codex 用哪家中转站便宜：2,051 家中转站有 GPT-6.2 Sol
 | 2 | [PearAPI](undefined)（api.pearapi.ai） | ¥0.2 | ¥0.75 | ¥0.01 | 100% |
 | 3 | [果菜园子中转](undefined)（www.guocaiyuanzi.com） | ¥0.2 | ¥0.75 | ¥0.01 | 100% |
 | 4 | [Pixel API](undefined)（api.ai-pixel.online） | ¥0.2 | ¥0.75 | ¥0.01 | 100% |
-| 5 | [飞速API](undefined)（flyapi.pro） | ¥0.2 | ¥0.75 | ¥0.01 | 98% |
+| 5 | [飞速API](undefined)（flyapi.pro） | ¥0.2 | ¥0.75 | ¥0.01 | 100% |
 | 6 | [热核算力](undefined)（www.codexhot.com） | ¥0.2 | ¥0.8 | ¥0.022 | 100% |
 | 7 | [111016](undefined)（cfsaas-a44b2ccc-b564de6d.111016.xyz） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 8 | [AIGC Pro](undefined)（eo.aigcpro.org） | ¥0.2 | ¥1 | ¥0.01 | 100% |
@@ -27,11 +27,11 @@ description: "Codex 用哪家中转站便宜：2,051 家中转站有 GPT-6.2 Sol
 | 13 | [CCAI](undefined)（www.ccai.plus） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 14 | [CDN-AI](undefined)（reg.cdnai.org） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 | 15 | [cheng](undefined)（api.cheng.pink） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 16 | [codex666ai](undefined)（codex666ai.com） | ¥0.2 | ¥1 | — | 100% |
-| 17 | [CVAPI](undefined)（cvapi.vip） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 18 | [deepkey.top](undefined)（deepkey.top） | ¥0.2 | ¥1 | ¥0.01 | 100% |
-| 19 | [Desuwa小站](undefined)（aiapi.satoharakumi.com） | ¥0.2 | ¥1 | ¥0.25 | 100% |
-| 20 | [DuckCoding](undefined)（www.duckcoding.ai） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 16 | [CVAPI](undefined)（cvapi.vip） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 17 | [deepkey.top](undefined)（deepkey.top） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 18 | [Desuwa小站](undefined)（aiapi.satoharakumi.com） | ¥0.2 | ¥1 | ¥0.25 | 100% |
+| 19 | [DuckCoding](undefined)（www.duckcoding.ai） | ¥0.2 | ¥1 | ¥0.01 | 100% |
+| 20 | [Ely~](undefined)（elysia-and-shadow.cc） | ¥0.2 | ¥1 | ¥0.01 | 100% |
 
 完整排名和第二档模型的价格：**[OpenPrice · Codex 中转站价格榜](https://openprice.club/relay/codex)**（每小时更新）。Codex 的长任务里缓存读取占大部分用量，缓存价比输入价更影响月花费。
 
